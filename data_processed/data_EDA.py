@@ -25,7 +25,7 @@ def data_EDA(filename):
 
     label_num = len(conf.class_list)
     print(f'分类个数：{label_num}')
-    # print(df)
+    print(data)
     # print(class_list)
     # print(label_num) #7
     all_rows = len(data)

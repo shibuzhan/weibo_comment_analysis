@@ -13,3 +13,4 @@ class Config():
             self.class_list = []
             print('分类列表不存在')
 
+        self.balanced_datapath = '../data_processed/balanced_data.csv'
