@@ -1,0 +1,1 @@
+["like", "sadness", "anger", "happiness", "surprise", "disgust", "fear"]
