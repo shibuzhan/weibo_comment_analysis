@@ -6,7 +6,7 @@ from openai import OpenAI
 
 client = OpenAI(
     # api_key=os.environ.get("DEEPSEEK_API_KEY"),
-    api_key='sk-520fe2ab12d84839961d5506a79bcd0e',
+    api_key='sk-979e9c650f2c4515a521a2778f06f9f9',
     base_url="https://api.deepseek.com"
 )
 
@@ -23,7 +23,7 @@ def translate(prompt_input):
     return response.choices[0].message.content.strip()
 
 
-def back_translate(text, min_len=10, max_len=40, max_try=2):
+def back_translate(text, min_len=10, max_len=50, max_try=2):
     """中文 -> 英文 -> 中文，并检查回译后的文本长度。"""
     for i in range(max_try):
         english_text = translate(f"""
@@ -36,7 +36,7 @@ def back_translate(text, min_len=10, max_len=40, max_try=2):
 
         chinese_text = translate(f"""
 请把下面的英文翻译成自然、通顺的中文微博文本。
-保持原本情感和意思，长度在 {min_len} 到 {max_len} 个字符之间。
+保持原本情感和意思，长度在 {min_len+10} 到 {max_len-10} 个字符之间。
 只输出中文译文，不要解释。
 
 英文文本：
@@ -44,7 +44,7 @@ def back_translate(text, min_len=10, max_len=40, max_try=2):
 """)
         chinese_text = "".join(chinese_text.split())
 
-        if min_len-2 <= len(chinese_text) <= max_len+10:
+        if min_len <= len(chinese_text) <= max_len:
             return chinese_text
 
         print(f"第 {i + 1} 次回译长度不合格，重新生成。")
@@ -52,10 +52,10 @@ def back_translate(text, min_len=10, max_len=40, max_try=2):
     return None
 
 
-def generate(label, num, topic=None, min_len=10, max_len=40):
+def generate(label, num, topic=None, min_len=20, max_len=50):
     """一次调用 DeepSeek，生成 num 条指定情感类别的文本并返回列表。"""
     label_descriptions = {
-        "like": "喜欢、欣赏、赞美或支持",
+        "like": "爱、喜欢、欣赏、赞美或支持",
         "sadness": "难过、失落、遗憾或伤感",
         "anger": "生气、愤怒、不满或抱怨",
         "happiness": "开心、快乐、满足或兴奋",
@@ -94,7 +94,7 @@ def generate(label, num, topic=None, min_len=10, max_len=40):
 要求：
 1. 每条都要明确表达“{label}”类别的情感；
 2. 内容必须围绕“{topic if topic else '不限'}”主题；
-3. 每条长度必须在 {min_len} 到 {max_len} 个字符之间；
+3. 每条长度必须在 {min_len+10} 到 {max_len-10} 个字符之间；
 4. 内容自然，像真实用户发布的微博；
 5. 不要解释，不要加编号，不要使用 Markdown；
 6. 只输出 JSON 字符串数组，例如：["文本1", "文本2"]。
@@ -114,7 +114,7 @@ def generate(label, num, topic=None, min_len=10, max_len=40):
     result = []
     for text in text_list:
         text = "".join(str(text).split())
-        if min_len-2 <= len(text) <= max_len+10:
+        if min_len <= len(text) <= max_len:
             result.append(text)
 
     return result

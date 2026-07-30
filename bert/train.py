@@ -45,24 +45,21 @@ def model2train(train_dataloader,dev_dataloader,model:BertClassifier):
             total_item += 1
 
             # 每50步或者批次末尾
-            if total_item % 10 == 0 or total_item_epoch == len(train_dataloader):
-                if total_item_epoch == len(train_dataloader):
-                    avg_loss = total_loss / (total_item_epoch % 15)
-                else:
-                    avg_loss = total_loss / 15
+            if total_item % 10 == 0 or (i+1) == len(train_dataloader):
+                avg_loss = total_loss / total_item_epoch
                 acc = accuracy_score(y_true_list,y_pre_list)
                 f1 = f1_score(y_true_list,y_pre_list,average='weighted')
                 # 打印日志
                 print(f'epoch:{epoch+1},迭代次数：{total_item},loss：{avg_loss:.5f},acc:{acc:.5f},f1:{f1:.5f}')
-                total_loss,y_pre_list,y_true_list = 0,[],[]
+                total_loss,total_item_epoch,y_pre_list,y_true_list = 0,0,[],[]
 
                 with open(conf.log_path,'a',encoding='utf-8') as f:
                     f.write(f'epoch:{epoch + 1},迭代次数：{total_item},loss：{avg_loss:.5f},acc:{acc:.5f},f1:{f1:.5f}\n')
 
-            if total_item % 15 == 0 or total_item_epoch == len(train_dataloader):
+            if total_item % 25 == 0 or (i+1) == len(train_dataloader):
                 acc,precision,recall,f1,report = model2eval(dev_dataloader,model,conf.device)
-                print(
-                    f'模型评估结果:\n acc:{acc:.5f},precision:{precision:.5f},recall:{recall:.5f},f1:{f1:.5f}')
+                # print(
+                #     f'模型评估结果:\n acc:{acc:.5f},precision:{precision:.5f},recall:{recall:.5f},f1:{f1:.5f}')
                 print(f'分类评估报告:\n {report}')
 
                 with open(conf.log_path, 'a', encoding='utf-8') as f:
@@ -73,8 +70,9 @@ def model2train(train_dataloader,dev_dataloader,model:BertClassifier):
                 if f1 > best_score:
                     best_score = f1
                     torch.save(model,conf.bert_best_model_path)
-
+                print(f'best_score: {best_score}')
                 model.train()
+
 
     torch.save(model,conf.bert_last_model_path)
 
@@ -107,7 +105,16 @@ def main():
     train_dataloader,test_dataloader,dev_dataloader = build_dataloader()
     model = BertClassifier().to(conf.device)
     model2train(train_dataloader,dev_dataloader,model)
-    acc,precision,recall,f1,report = model2eval(dev_dataloader, model, conf.device)
+    best_model = torch.load(
+        conf.bert_best_model_path,
+        map_location=conf.device,
+        weights_only=False
+    )
+    best_model = best_model.to(conf.device)
+
+    acc, precision, recall, f1, report = model2eval(
+        test_dataloader, best_model, conf.device
+    )
     print(f'模型评估结果:\n acc:{acc:.5f},precision:{precision:.5f},recall:{recall:.5f},f1:{f1:.5f}')
     print(f'分类评估报告:\n {report}')
 

@@ -16,3 +16,4 @@ print(f'y_pre:{y_pre}, y_prob:{y_prob}')
 
 res = model.test(conf.ft_data_path + '/ft_word_test.txt')
 print(f'测试集准确率:{res[1]}', f'测试集召回率:{res[2]}')
+# 测试集准确率:0.6984126984126984 测试集召回率:0.6984126984126984

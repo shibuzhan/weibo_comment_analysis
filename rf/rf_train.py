@@ -42,3 +42,16 @@ joblib.dump(model,conf.save_model_path+'/rf_model.pkl')
 joblib.dump(TFIDF, conf.save_model_path+'/tfidf.pkl')
 
 
+# precision    recall  f1-score   support
+#
+#            0       0.79      0.59      0.68       375
+#            1       0.63      0.68      0.66       375
+#            2       0.61      0.74      0.67       375
+#            3       0.72      0.69      0.71       375
+#            4       0.82      0.81      0.81       375
+#            5       0.67      0.55      0.60       375
+#            6       0.74      0.90      0.81       375
+#
+#     accuracy                           0.71      2625
+#    macro avg       0.71      0.71      0.70      2625
+# weighted avg       0.71      0.71      0.70      2625

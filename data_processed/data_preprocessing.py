@@ -16,7 +16,7 @@ def generate_balanced_data():
     df = pd.concat([df1,df2],ignore_index=True)
     df.columns = ['label','text']
     df['text_length'] = df['text'].str.len()
-    df = df[(df['text_length'] >= 8) & (df['text_length'] <= 50)]
+    df = df[(df['text_length'] >= 20) & (df['text_length'] <= 40)]
     # result = (df.groupby('label',group_keys=False)
     #           .apply(lambda x:x.sample(n=min(1500,len(x)),random_state=100))
     #           .reset_index(drop=True))
@@ -61,24 +61,24 @@ def generate_balanced_data():
     # fear分类新生成634条数据
 
     for label in conf.class_list:
-        # 样本超过 1500 条时，随机保留 1500 条。
-        if count[label] > 1500:
+        # 样本超过 2500 条时，随机保留 2500 条。
+        if count[label] > 2500:
             label_df = df[df['label'] == label].sample(
-                n=1500,
+                n=2500,
                 random_state=100
             )
             df = df[df['label'] != label]
             df = pd.concat([df, label_df], ignore_index=True)
-            print(f'{label}分类超过1500条，随机保留1500条数据')
+            print(f'{label}分类超过2500条，随机保留2500条数据')
             continue
 
-        if count[label] < 1500:
-            need = 1500 - count[label]
+        if count[label] < 2500:
+            need = 2500 - count[label]
             print(f'{label}分类还需{need}条数据')
 
-            label_df = df[(df['label'] == label) & (df['text_length'] > 10) & (df['text_length'] < 40)]
-            if len(label_df) < 1500*0.6:
-                generate_num = int(1500*0.6 - len(label_df))
+            label_df = df[(df['label'] == label) & (df['text_length'] >= 20) & (df['text_length'] <= 40)]
+            if len(label_df) < 2500*0.6:
+                generate_num = int(2500*0.6 - len(label_df))
                 new_texts = []
                 for i, topic in enumerate(topics):
                     # 每个主题分到的生成数量
@@ -98,7 +98,7 @@ def generate_balanced_data():
 
             # 生成数据加入 df 后，重新计算该类别还缺的数量。
             current_num = len(df[df['label'] == label])
-            need = 1500 - current_num
+            need = 2500 - current_num
             if need <= 0:
                 continue
 

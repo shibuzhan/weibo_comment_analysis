@@ -86,3 +86,19 @@ def build_dataloader():
 
 if __name__ == '__main__':
     build_dataloader()
+#     模型评估结果:
+#  acc:0.84571,precision:0.84818,recall:0.84571,f1:0.84624
+# 分类评估报告:
+#                precision    recall  f1-score   support
+#
+#            0       0.85      0.86      0.85       375
+#            1       0.80      0.86      0.83       375
+#            2       0.81      0.81      0.81       375
+#            3       0.90      0.80      0.85       375
+#            4       0.92      0.88      0.90       375
+#            5       0.72      0.75      0.74       375
+#            6       0.95      0.96      0.95       375
+#
+#     accuracy                           0.85      2625
+#    macro avg       0.85      0.85      0.85      2625
+# weighted avg       0.85      0.85      0.85      2625
