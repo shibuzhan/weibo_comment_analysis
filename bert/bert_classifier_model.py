@@ -1,6 +1,7 @@
 import torch.nn as nn
 import torch
 from transformers import BertModel
+from path_setup import PROJECT_ROOT
 from config import Config
 from utils import build_dataloader
 

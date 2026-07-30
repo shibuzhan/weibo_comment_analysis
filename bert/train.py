@@ -1,5 +1,6 @@
 import torch
 
+from path_setup import PROJECT_ROOT
 from config import Config
 from utils import build_dataloader
 from bert_classifier_model import BertClassifier

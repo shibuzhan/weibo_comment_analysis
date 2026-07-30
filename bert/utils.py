@@ -1,4 +1,5 @@
 import torch
+from path_setup import PROJECT_ROOT
 from config import Config
 from tqdm import tqdm
 from torch.utils.data import DataLoader,Dataset
@@ -69,7 +70,7 @@ def collate_fn(batch):
 # todo 4. 构建数据加载器
 # 函数作用: 构建训练集, 测试集, 验证集的数据加载器, 供模型训练, 评估使用.
 #     :return: 包含3个DataLoader的元组, 顺序为: (train_dataloader, dev_dataloader, test_dataloader)
-def build_dataloader():
+def build_dataloader(batch_size=None):
     train_data = load_row_data(conf.seg_train_data_path)
     test_data = load_row_data(conf.seg_test_data_path)
     dev_data = load_row_data(conf.seg_dev_data_path)
@@ -78,9 +79,10 @@ def build_dataloader():
     test_dataset = TextDataset(test_data)
     dev_dataset = TextDataset(dev_data)
 
-    train_dataloader = DataLoader(train_dataset,batch_size=conf.batch_size,collate_fn=collate_fn,shuffle=True)
-    test_dataloader = DataLoader(test_dataset,batch_size=conf.batch_size,collate_fn=collate_fn,shuffle=True)
-    dev_dataloader = DataLoader(dev_dataset,batch_size=conf.batch_size,collate_fn=collate_fn,shuffle=True)
+    batch_size = conf.batch_size if batch_size is None else batch_size
+    train_dataloader = DataLoader(train_dataset,batch_size=batch_size,collate_fn=collate_fn,shuffle=True)
+    test_dataloader = DataLoader(test_dataset,batch_size=batch_size,collate_fn=collate_fn,shuffle=False)
+    dev_dataloader = DataLoader(dev_dataset,batch_size=batch_size,collate_fn=collate_fn,shuffle=False)
 
     return train_dataloader,test_dataloader,dev_dataloader
 
