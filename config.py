@@ -1,5 +1,9 @@
 import os
 import json
+import torch
+from transformers import BertTokenizer
+import datetime
+
 
 class Config():
     def __init__(self):
@@ -28,5 +32,21 @@ class Config():
         self.stop_data_path = '../data_splited/stopwords.txt'
 
         self.save_model_path = '../save_model'
-
+        #fasttext
         self.ft_data_path = './ft_data'
+        #bert
+        self.bert_path = './bert-base-chinese'
+        self.bert_best_model_path = self.save_model_path+'/bert_best_classifier.pt'
+        self.bert_last_model_path = self.save_model_path+'/bert_last_classifier.pt'
+        self.log_path = f'./log/log_{datetime.datetime.now().strftime("%Y%m%d")}.txt'
+        self.tokenizer = BertTokenizer.from_pretrained(self.bert_path)
+
+        self.bert_hidden_dim = 768
+        self.class_num = len(self.class_list)
+        self.epochs = 10
+        self.batch_size = 256
+        self.max_len = 32
+        self.lr = 5e-5
+        self.device = 'cuda' if torch.cuda.is_available() else 'cpu'
+
+
