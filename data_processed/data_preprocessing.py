@@ -10,9 +10,9 @@ import jieba
 
 conf = Config()
 
-def generate_balance_data():
-    df1 = pd.read_csv(conf.original_datapath+'/Nlpcc2013Train_NoNone.tsv',sep=',',encoding='utf-8')
-    df2 = pd.read_csv(conf.original_datapath+'/Nlpcc2014Train_NoNone.tsv',sep=',',encoding='utf-8')
+def generate_balanced_data():
+    df1 = pd.read_csv(conf.original_data_path+'/Nlpcc2013Train_NoNone.tsv',sep=',',encoding='utf-8')
+    df2 = pd.read_csv(conf.original_data_path+'/Nlpcc2014Train_NoNone.tsv',sep=',',encoding='utf-8')
     df = pd.concat([df1,df2],ignore_index=True)
     df.columns = ['label','text']
     df['text_length'] = df['text'].str.len()
@@ -143,8 +143,8 @@ def generate_balance_data():
     print('\n最终类别数量：')
     print(df['label'].value_counts())
 
-    df.to_csv(conf.balanced_datapath, index=False, encoding='utf-8')
+    df.to_csv(conf.balanced_data_path, index=False, encoding='utf-8')
 
 
 if __name__ == '__main__':
-    generate_balance_data()
+    generate_balanced_data()
