@@ -1,0 +1,1575 @@
+__label__like 希 望 能 够 帮 到 需 要 的 人 ！
+__label__sadness 有 的 时 候 是 有 点 野 了 ， 喜 欢 被 约 的 感 觉 ， 习 惯 半 夜 三 更 睡 觉 ， 今 天 ， 觉 得 冷 气 太 冷 ， 一 个 人 吃 饭 很 没 有 味 道 …
+__label__surprise 新 手 机 一 天 就 没 电 ， 这 续 航 也 太 “ 惊 喜 ” 了 。
+__label__like 我 们 向 他 致 敬 ， 向 所 有 工 作 犬 致 敬 - - - - - - 敬 礼 ！
+__label__happiness 哈 哈 ， 反 正 老 有 人 说 我 越 长 越 像 我 弟 ， 您 就 见 人 如 猫 吧 ！
+__label__surprise 今 天 去 到 北 川 老 县 城 ， 拿 出 5 D 2 ， 打 开 ， 原 来 我 没 带 卡 ！
+__label__happiness [ 冒 个 泡 ] ~ 大 家 兔 年 快 乐 哈 ~ ！ ╭ ( ╯ 3 ╰ ) ╮ [ 兔 子 ]
+__label__anger 他 们 凭 什 么 霸 占 赚 钱 ？
+__label__disgust 最 看 不 惯 质 量 不 咋 地 ， 就 知 道 赚 黑 心 钱 的 生 产 商 了 。
+__label__happiness 来 来 来 我 们 来 跳 舞 ~ 看 你 这 样 我 已 经 忍 不 住 哼 唱 起 来 啦 ! ! !
+__label__sadness 有 时 候 ， 夜 深 人 静 的 时 候 ， 突 然 觉 得 寂 寞 深 入 骨 髓 ；
+__label__fear 我 加 快 脚 步 他 也 跟 的 上 ， 吓 死 人 了 ！ [ 抓 狂 ]
+__label__disgust 还 是 吃 硫 磺 椒 干 炒 避 孕 鳝 好 呢 ？
+__label__surprise 看 翻 车 电 子 墨 水 屏 ， 太 惊 喜 了 ！
+__label__surprise 我 的 上 升 星 座 是 处 女 座 ， 果 然 啊 ， 感 觉 自 己 越 来 越 洁 癖 了 。
+__label__sadness 其 他 流 浪 汉 和 我 ， 一 起 安 静 看 着 这 位 流 浪 者 最 后 的 离 开 ， 在 南 美 巴 西 里 约 热 内 卢 ， 炽 热 的 狂 欢 节 清 晨 。
+__label__surprise 还 有 昨 天 在 中 很 久 没 更 退 特 竟 然 在 昨 天 更 新 了 ！
+__label__fear 工 作 群 没 人 回 我 消 息 ， 是 不 是 被 屏 蔽 了 ？
+__label__surprise 昨 天 改 了 签 名 ， 竟 然 还 能 得 到 回 应 ，
+__label__surprise 突 然 ， 一 群 孩 子 大 声 喊 着 并 互 相 呼 唤 ： 草 泥 马 ！
+__label__surprise 到 吃 饭 的 时 候 才 发 现 工 作 人 员 有 3 0 + ！
+__label__happiness 哀 哟 喂 ， 终 于 到 北 京 了 。
+__label__sadness 还 是 ， 其 实 我 一 直 是 局 外 人 。
+__label__fear 一 个 陌 生 人 在 跟 踪 我 ， 不 知 怎 么 办 。
+__label__surprise 杨 议 的 这 首 歌 真 嗝 儿 啊 ！
+__label__surprise 这 就 叫 真 人 不 露 相 ！ ！ ！
+__label__sadness 5 5 5 5 。 。 。 。
+__label__fear 她 们 二 人 合 作 ， 用 个 磁 性 擦 擦 里 外 一 块 擦 ， 因 为 窗 户 太 厚 ， 擦 擦 总 掉 ， 声 音 很 大 ， 掉 一 次 我 抖 一 次 。 。 。
+__label__fear 风 把 防 盗 网 吹 得 哐 哐 响 ， 根 本 睡 不 着 。
+__label__happiness [ 耶 ] 今 天 三 顿 并 一 顿 了 ， 安 康 客 运 酒 店 性 价 比 不 错 。 [ g o o d ]
+__label__fear 哥 哥 电 话 打 不 通 ， 我 心 里 七 上 八 下
+__label__fear 一 首 歌 从 高 潮 开 始 变 调 ， 我 的 恐 惧 也 到 达 巅 峰 。
+__label__surprise 生 意 好 到 不 用 营 销 了 ？ [ 思 考 ]
+__label__fear 不 知 是 因 为 昨 晚 没 见 还 是 要 出 去 几 天 很 是 惦 记 呀 。 。 。 。
+__label__happiness 嘎 嘎 嘎 嘎 嘎 嘎 。 ( ⌒ ▽ ⌒ ) ( ⌒ ▽ ⌒ ) ( ⌒ ▽ ⌒ )
+__label__surprise （ 幕 都 拉 上 了 ， 俺 以 为 幕 后 面 没 人 了 ， 钻 到 后 面 一 看 ， 火 啊 ！ ！ ！ ）
+__label__surprise 用 微 博 还 不 太 顺 手 ， 想 发 首 小 诗 加 图 没 传 成 ， 太 遗 憾 了 ！
+__label__surprise 走 进 大 厅 ， 震 撼 ！ 四 对 夫 妻 ， 何 必 如 此 隆 重 。
+__label__like 霜 状 的 质 地 刚 摸 上 去 感 觉 稍 稍 有 点 粘 但 是 非 常 好 吸 收
+__label__sadness 撇 开 整 人 不 说 ， 默 默 为 哥 哥 祈 福 ！ [ 祈 祷 ]
+__label__fear 团 购 券 快 过 期 了 ， 队 伍 却 超 长 ， 好 怕 吃 不 上 。
+__label__surprise 意 外 收 到 朋 友 从 美 国 带 回 来 的 礼 物 ，
+__label__happiness o h y e s s s s s ！ ！ ！ ！ ！
+__label__happiness 谁 捡 了 升 哥 行 李 的 简 直 赚 大 啦 ！ ！ ！ ！ [ 嘻 嘻 ]
+__label__happiness 你 选 择 综 合 症 了 哈 哈 话 说 中 间 我 那 张 大 头 也 太 愣 了 吧 挖 哈 哈 吃 的 很 撑 合 照 很 开 心 ~ 期 待 周 5 的 大 聚 会 ~
+__label__fear 外 卖 小 哥 闯 红 灯 差 点 被 撞 ， 看 着 都 心 惊 胆 战
+__label__disgust 虽 然 我 们 全 责 ， 但 希 望 他 能 出 来 道 歉 ！
+__label__anger 天 天 在 群 里 求 所 有 活 动 自 拍 图 节 目 综 艺 高 清 截 图 打 包 的 有 没 有 ！ ！ ！
+__label__anger 买 了 票 跟 国 安 球 迷 一 起 吗 ？
+__label__sadness 你 是 个 很 勇 敢 的 孩 子 ， 姐 姐 很 为 你 心 疼 ！
+__label__surprise 刚 才 那 记 扣 篮 简 直 超 乎 想 象 ， 太 炸 了 ！
+__label__fear 电 脑 风 扇 狂 转 ， 怕 芯 片 烧 了
+__label__anger 人 祸 大 于 天 灾 啊 ！
+__label__like 演 唱 会 非 常 成 功 ， 庆 功 宴 上 小 哥 很 高 兴 ， 小 哥 还 答 应 给 我 下 个 戏 出 演 一 个 角 色 ， 先 在 这 里 感 谢 了 ！
+__label__fear 坐 船 时 风 浪 太 大 ， 吓 得 我 手 心 出 汗
+__label__surprise [ g o o d ] 真 是 到 了 一 个 登 峰 造 极 的 程 度 ， 难 道 大 自 然 就 如 此 神 奇 ？
+__label__like 祝 福 黑 人 和 范 范 …
+__label__sadness 我 怎 么 能 ！ ！ ！ ！ ！ ！ [ 哭 泣 女 ] … …
+__label__like [ 亲 亲 ] 先 生 ~ 你 慢 慢 來 啦 ！
+__label__happiness 都 1 6 天 啦 ~ ~ ~ 总 算 开 买 卖 啦 ~ ~ ~ [ 给 力 ]
+__label__sadness 今 天 是 个 值 得 开 心 和 崩 溃 的 日 子 ～
+__label__happiness 我 很 兴 奋 的 想 到 ， 可 以 用 支 付 宝 还 信 用 卡 哦 ！
+__label__surprise 夏 荷 与 洛 洛 在 2 0 0 1 年 元 旦 正 式 分 手 了 。
+__label__disgust 百 度 公 司 是 不 是 贼 ， 这 不 用 讨 论 了 。
+__label__fear 试 完 我 彻 底 崩 溃 。 。 。 。
+__label__anger [ 抓 狂 ] 事 啊 事 啊 事 啊 …
+__label__fear 我 国 共 有 多 少 核 电 站 ？
+__label__disgust 工 资 2 0 0 非 诚 勿 扰 有 意 向 请 留 言 ( 妈 的 我 是 真 的 没 空 写 这 逼 玩 意 儿 了 啊 ! )
+__label__disgust 我 想 问 下 国 家 除 了 会 征 税 调 控 以 外 还 会 其 他 的 手 段 么 ？
+__label__fear 队 友 秒 选 脆 皮 ， 这 阵 容 看 着 就 悬 。
+__label__happiness 这 个 情 人 节 ， 超 多 诱 惑 啊 ！
+__label__happiness [ 唯 爱 S J 1 3 ] 1 1 0 6 2 8 利 特 T W 更 新 ： 台 湾 排 行 榜 5 6 周 第 1 ! ! ! !
+__label__sadness 再 见 , 我 的 精 灵 般 的 小 鸟 , 你 乖 点 到 另 一 处 , 等 我 来 做 你 的 宠 物 。
+__label__surprise 然 后 他 竟 然 准 时 来 了 ！
+__label__anger 随 着 核 心 业 务 稳 步 增 长 和 经 济 回 暖 ， 银 行 可 以 轻 易 重 建 这 些 业 务 部 门 ！
+__label__happiness 细 想 醒 来 看 到 的 一 直 只 有 你 的 短 信 ， 不 如 我 们 复 合 吧 ， 哈 哈 [ 抓 狂 ]
+__label__disgust 等 我 回 去 后 就 把 电 话 注 销 掉 ， 让 你 们 非 让 我 办 企 业 的 套 餐 ， 贼 贵 的 。 。
+__label__fear 小 侄 子 在 学 校 被 欺 负 了 ， 我 气 得 发 抖 又 怕 他 难 过
+__label__sadness 比 网 上 买 的 贵 多 了 ~ ~ ~ [ 委 屈 ]
+__label__happiness 尤 其 那 是 自 己 崇 敬 的 人 ！
+__label__sadness 悲 催 的 ， 煤 气 炉 打 火 的 电 池 没 电 了 ~ ~ 买 去 吧 ！
+__label__like 希 望 我 们 和 家 人 、 朋 友 ， 在 新 的 一 年 都 能 身 体 健 康 ， 一 切 顺 顺 利 利 ！
+__label__fear 雹 子 猛 砸 车 顶 ， 感 觉 车 快 被 砸 碎 了 。
+__label__happiness 叫 上 七 大 姑 八 大 姨 的 ~ 哈 哈
+__label__anger 剥 夺 我 这 个 做 麻 麻 的 第 一 次 给 宝 宝 喂 辅 食 的 权 利 ！ ！
+__label__sadness 还 有 可 怜 的 U M E 杨 家 坪 店 的 电 影 票 ~ ~
+__label__anger 还 非 得 自 己 去 找 !
+__label__like 焦 急 等 待 上 海 簽 售 ~ ~ ~ ~ ~
+__label__happiness 以 前 看 八 卦 ， 看 的 是 别 人 ， 自 己 是 乐 呵 的 。
+__label__anger 官 员 一 致 认 为 ， 第 五 条 值 得 借 鉴 ！
+__label__sadness 2 0 1 0 年 O 了 ， 纠 结 的 是 ， 这 年 洗 具 不 多 ， 杯 具 不 少 ， 不 给 力 ， 蒜 你 狠 ， 逗 你 玩 的 事 情 太 多 了 ！
+__label__sadness 只 不 过 ， 我 忘 记 了 。
+__label__like 周 笔 畅 ， 我 将 一 路 继 续 就 这 样 ， 爱 着 你 ， 走 下 去 … …
+__label__happiness 哈 哈 哈 ， 今 天 我 终 于 可 以 睡 一 半 的 床 了 ！
+__label__happiness 谢 谢 王 振 耀 先 生 ， 一 场 卫 生 纸 引 发 的 程 序 革 命 。
+__label__anger 一 名 记 者 代 表 了 整 个 亚 洲 ；
+__label__sadness 既 然 大 家 都 咆 哮 ， 我 也 要 低 调 的 咆 哮 我 心 中 长 久 以 来 的 痛 ： 我 是 突 变 有 没 有 ！
+__label__happiness 你 不 知 道 ， 我 那 颗 心 瞬 间 释 放 压 力 5 0 0 万 倍 ！
+__label__anger 回 到 公 司 ， 完 全 没 有 状 态 工 作 ， 会 议 室 被 占 ， 聊 些 什 么 东 西 还 不 让 我 听 。
+__label__disgust 你 说 女 生 天 天 情 伤 情 伤 的 就 算 了 。 。 。
+__label__fear 兔 子 半 夜 抽 搐 了 一 下 ， 我 整 晚 没 睡 好
+__label__sadness 想 减 都 减 不 了 啊 ！ ！ ！ ！
+__label__happiness 虽 然 北 京 已 经 深 夜 ， 感 谢 老 崔 不 辞 辛 劳 ， 越 洋 帮 我 翻 译 和 采 访 。
+__label__sadness 我 妈 妈 1 7 2 ， 爸 爸 1 7 6 ， 我 弟 弟 1 6 岁 1 7 8 ， 我 为 毛 就 1 6 0 ， 我 不 该 是 矮 子 有 没 有 ！ ！ ！ ！
+__label__surprise 合 格 率 如 此 之 高 ， 屁 民 还 有 必 要 为 食 品 安 全 担 心 吗 ？
+__label__happiness / / @ 很 花 的 骨 朵 儿 : 擦 一 屁 股 圆 珠 笔 油 ~ 哈 哈 哈 ~
+__label__anger 北 京 的 车 位 你 停 不 起 啊 ！
+__label__fear 我 走 丢 了 ， 好 害 怕 。
+__label__happiness 。 奶 奶 说 我 瘦 了 ～
+__label__like 这 进 度 还 可 以 但 愿 本 周 末 我 的 方 案 和 合 同 也 能 如 此 顺 畅 - - 为 了 不 是 整 个 周 末 交 给 工 作 我 得 睡 觉 了
+__label__happiness 比 分 落 后 时 他 告 诉 我 不 要 紧 张 ， 拍 拍 胸 脯 说 有 他 在 呢 。
+__label__happiness 巴 塞 果 然 同 巴 黎 一 起 旺 我 ！
+__label__fear 球 员 抱 头 那 瞬 间 我 瘫 进 椅 子 里
+__label__fear 今 天 考 试 ， 我 昨 天 就 开 始 紧 张 ， 现 在 做 梦 梦 到 高 考 还 会 惊 醒 ， 一 辈 子 得 噩 梦 ！ ！ ！
+__label__happiness 终 于 有 夏 天 的 感 觉 了 ！
+__label__anger 如 果 没 有 搞 清 楚 ， 凭 什 么 以 涉 嫌 伪 造 车 牌 名 义 抓 人 ？
+__label__anger 我 的 报 复 是 毁 灭 性 的 !
+__label__happiness 丢 张 清 晰 版 合 影 ， 陈 道 明 蜀 黍 乃 这 表 情 有 多 么 像 顾 绍 棠 啊 ， 何 冰 蜀 黍 偶 还 是 想 念 宋 慈 大 人 啊 ， 哈 哈 哈 ~ ~ ~
+__label__happiness 你 想 在 拥 有 美 观 卫 生 的 宿 舍 同 时 拥 有 丰 厚 的 奖 品 吗 ？
+__label__sadness 快 来 个 妞 来 接 替 我 的 工 作 吧 ~ ~ 啊 啊 啊
+__label__happiness 今 天 休 息 ， 赶 紧 去 跟 诊 刘 师 大 半 天 ， 一 直 忙 到 晚 7 点 多 才 针 完 今 天 所 有 患 者 ， 又 目 睹 了 几 例 奇 迹 发 生 。
+__label__sadness 最 终 留 给 我 的 还 是 疲 惫 与 乏 味 。
+__label__like 龟 梨 和 也 ， 你 知 不 知 道 我 有 多 么 羡 慕 你 ？
+__label__sadness 有 一 瞬 间 我 被 陈 奕 迅 狠 狠 击 中 心 脏 痛 的 无 法 呼 吸 。
+__label__happiness 抓 革 命 促 生 产 的 时 候 到 了 — — 今 天 该 各 种 下 任 务 了 ， 接 好 。
+__label__happiness 付 多 8 元 了 不 起 哦 ~ [ 懒 得 理 你 ]
+__label__disgust 论 不 到 你 们 指 手 画 脚 的 …
+__label__disgust 破 学 校 ， 一 年 交 那 么 多 钱 ， 才 发 几 本 书 ， 不 会 问 老 师 ， 老 师 直 接 还 说 怎 么 那 么 笨 ， 问 同 学 去 。
+__label__like 做 完 各 大 区 的 任 务 计 划 ， 抬 头 一 看 ， 已 经 六 一 了 ~ 各 位 儿 童 节 快 乐 ~ ~ ~ 至 于 部 门 里 的 各 位 同 学 们 ， 嘿 嘿 … …
+__label__surprise 一 出 门 就 被 凶 狗 狂 叫 尾 随 近 4 0 0 米 是 怎 么 回 事 . . . ?
+__label__like 感 谢 红 姐 和 大 红 。
+__label__disgust 卧 槽 人 至 贱 则 无 敌 [ 吐 ] 小 鹿 斑 比 不 是 你 能 学 的 ， 呸
+__label__disgust 但 一 个 煤 矿 工 人 ， 挣 了 8 0 0 0 块 钱 ， 就 不 应 该 收 税 。
+__label__sadness 可 怜 的 孩 子 ， 惨 不 忍 睹 ， 真 心 祝 福 她 ！ ！
+__label__happiness 我 发 现 我 真 是 个 好 娃 ！
+__label__happiness 和 观 众 见 面 前 心 里 十 分 忐 忑 ， 但 看 到 他 们 的 反 应 后 心 里 坦 荡 了 ， 他 们 很 喜 欢 ， 很 开 心 ， 这 对 我 来 说 就 足 够 了 ！
+__label__like 哪 怕 你 终 有 一 天 颜 华 不 再 ， 我 会 一 直 都 在 ！
+__label__happiness 牌 打 的 也 开 心 ， 车 也 顺 畅 ， 我 堂 哥 也 还 是 那 么 三 俗 ， 我 也 如 此 。
+__label__happiness 今 天 刚 刚 做 完 安 徽 电 视 台 九 期 节 目 ， 有 点 累 ， 不 过 很 愉 快 。
+__label__anger 从 早 上 八 点 多 吵 到 中 午 十 二 点 ！
+__label__surprise 发 现 这 样 真 有 效 果 ~ 居 然 不 用 化 妆 品 脸 也 很 软 和 ， 怪 了 ！
+__label__like 确 实 比 以 前 都 强 大 。
+__label__disgust 车 上 有 个 精 力 无 处 发 泄 的 小 孩 真 是 头 疼 。
+__label__happiness 同 事 答 ， 因 为 鹰 吃 了 蛇 ， 老 总 大 笑 ， 说 ， 真 笨 ， 鹰 本 来 就 会 飞 ！
+__label__disgust 要 不 要 这 么 近 距 离 3 d 阿 ！ ！
+__label__disgust 你 丫 用 自 个 儿 的 照 片 当 头 像 我 能 看 不 出 来 么 ！ ！ ！ ！ ！
+__label__like 一 直 都 是 好 姊 妹 ! !
+__label__like 偌 大 的 地 球 上 能 和 你 相 遇 ， 真 的 不 容 易 ， 感 谢 上 天 给 了 我 们 这 次 相 识 相 知 的 缘 份 。
+__label__anger 不 爱 你 时 要 什 么 没 什 么 ！
+__label__surprise 集 体 怀 念 旧 人 来 了 ？
+__label__fear 看 到 那 起 电 梯 坠 落 事 故 ， 我 自 己 坐 电 梯 时 手 心 全 是 汗
+__label__sadness 众 明 星 都 到 了 ， 某 人 还 打 电 话 来 诱 惑 我 去 参 加 酒 会 ， 我 却 得 赶 路 ， 怎 么 办 ， 好 像 看 看 章 子 怡 和 胡 夏 ！
+__label__happiness 要 谢 的 人 太 多 ， 不 细 数 ， 记 在 心 里 ， 心 领 了 …
+__label__sadness 纵 使 发 稿 又 怎 样 ， 朝 令 改 ， 夕 断 肠 。
+__label__happiness 今 儿 个 太 阳 公 公 真 给 力 ！
+__label__like 无 法 形 容 ， 等 视 频 吧 。
+__label__like 不 管 怎 么 样 ， 四 周 年 快 乐 ， 永 远 不 变 的 爱 给 永 远 的 允 在 。
+__label__anger 你 说 你 到 底 在 给 谁 打 电 话 ! ! !
+__label__happiness 跟 帅 哥 一 起 喝 咖 啡 尼 ！
+__label__fear 早 上 发 现 门 没 锁 ， 后 背 一 阵 发 凉 。
+__label__sadness 让 我 再 见 到 你 ， 拿 走 我 的 什 么 都 行 。
+__label__like 明 天 请 做 好 心 里 准 备 , 因 为 会 多 到 你 签 不 完 哦 ~ X D 加 油 加 油 !
+__label__happiness 来 广 州 两 天 都 没 能 织 围 脖 , 一 直 都 在 忙 , 再 加 上 又 感 冒 了 , 好 痛 苦 [ 泪 ] 不 过 广 州 给 我 的 感 觉 灰 常 好 !
+__label__fear 好 热 ， 昨 晚 没 睡 好 ， 做 了 个 噩 梦 ， 还 好 会 醒 过 来 ， 梦 里 痛 苦 挣 扎 ， 以 为 挣 扎 不 过 来 ， 吓 死 我 ！
+__label__happiness 获 得 了 偶 们 店 内 消 费 抽 奖 滴 结 云 披 萨 套 餐 一 份 + 狩 猎 卡 一 张 滴 奖 品 哦 ~ ~
+__label__sadness 保 佑 宝 宝 早 日 脱 离 吐 奶 和 湿 疹 的 困 扰 ！ ！
+__label__disgust 土 地 有 限 ， 能 卖 几 年 ？
+__label__sadness 在 设 计 表 格 时 一 道 数 学 题 做 了 3 0 分 钟 ， 汗 颜 啊 。
+__label__surprise 街 边 小 店 的 酸 辣 粉 居 然 比 老 字 号 还 绝 ， 不 可 思 议 。
+__label__disgust 咱 们 本 地 广 州 人 看 到 你 睡 成 这 样 子 。 。
+__label__happiness （ 记 录 下 来 ， 为 自 己 加 油 ~ ）
+__label__happiness 原 来 只 是 觉 得 开 心 ， 现 在 想 想 是 幸 福 。
+__label__fear 按 错 脚 底 穴 位 会 这 样 吗 ？ ( - _ - ) 像 戒 酒 后 遗 症 ！ ！ ？ ？
+__label__happiness 心 愿 实 现 的 感 觉 真 好 ！
+__label__happiness 这 学 期 最 后 的 一 节 啦 ！
+__label__surprise 居 然 也 喜 欢 打 乒 乓 球 ！
+__label__disgust 是 不 是 我 可 以 理 解 为 ： 以 烟 草 为 名 ， 行 加 税 之 实 呢 ？
+__label__like 献 给 即 将 到 来 的 母 亲 节 。
+__label__surprise 新 郎 震 惊 ， 急 切 地 质 问 ： “ 新 娘 在 哪 ？ ”
+__label__like 古 诗 词 被 唱 得 那 么 好 听 ， 且 贴 近 原 味 的 ，
+__label__like 用 來 配 s m o k y e y e s 或 大 眼 妝 一 流 .
+__label__disgust 这 几 年 后 还 是 要 干 回 开 发 啊 ！ ！ ！
+__label__like 你 是 我 最 在 乎 的 人 ， 除 了 我 ， 谁 都 不 能 欺 负 你 ， 知 道 吗 ？
+__label__happiness 哈 哈 哈 ， 今 天 也 是 我 奶 奶 的 大 寿 ， 老 人 家 过 正 月 初 八 ， 今 年 正 好 跟 我 同 一 天 ！
+__label__anger N N D ， 非 要 逼 得 人 骂 娘
+__label__sadness 看 完 船 长 回 来 了 ， 戴 眼 镜 的 孩 子 看 3 D 你 伤 不 起 啊 ！
+__label__surprise 从 五 点 到 十 一 点 连 过 三 个 峡 [ g o o d ] [ g o o d ] [ g o o d ] [ g o o d ] [ g o o d ] 居 然 客 人 都 要 看 ！
+__label__sadness 画 画 写 字 打 鼓 都 离 不 开 它 啊 啊 啊 啊 …
+__label__anger / / @ l o v e 天 然 5 2 1 : 嗯 嗯 ， 枪 毙 一 百 次 也 不 过 分
+__label__fear 体 温 计 3 7 . 8 度 ， 越 想 越 害 怕 。
+__label__surprise 排 队 三 小 时 看 病 两 分 钟 ？ 我 震 惊 了 ！
+__label__anger [ 抓 狂 ] 我 困 啊 ！
+__label__happiness 有 爸 妈 在 每 天 有 热 饭 热 菜 吃 的 感 觉 真 幸 福 。 。 。
+__label__disgust 还 是 来 杯 氟 化 茶 好 呢 … …
+__label__happiness 亲 爱 的 老 周 ， 生 日 快 乐 [ 太 开 心 ] ！
+__label__surprise 他 说 ： 没 请 假 ， 把 公 司 的 打 卡 机 带 来 了 ， 待 会 儿 九 点 的 时 候 在 饭 店 找 个 插 座 就 可 以 打 卡 下 班 。
+__label__happiness [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] 哈 哈 ， 我 就 是 很 严 肃
+__label__fear 听 说 S p a c e 要 关 了 ， 赶 紧 抢 救 一 下 那 些 年 少 轻 狂 的 回 忆 。
+__label__anger 不 喜 欢 洗 个 鸟 ！ ！ ！
+__label__happiness 又 是 新 的 一 年 了 ， 我 必 须 真 心 的 感 谢 一 下 所 有 支 持 我 的 朋 友 们 ， 谢 谢 ！
+__label__disgust 面 对 一 马 桶 显 得 那 么 如 痴 如 醉 !
+__label__anger 原 来 读 书 把 脑 子 读 坏 了 的 秀 才 哪 国 都 有 ！
+__label__like 赫 宰 少 时 ， s h i n e e 在 排 舞 ， 可 能 是 新 舞 ， 赫 宰 犯 了 小 错 误 ， 超 可 爱 的
+__label__fear 明 天 的 汇 报 还 没 准 备 好 ， 怕 被 骂 。
+__label__happiness 早 安 李 叔 ~ 一 切 顺 利 ~ 表 忘 了 向 你 的 母 亲 你 最 亲 爱 的 恋 人 道 一 声 " [ 3 ] [ 8 ] 嗨 皮 " [ 嘻 嘻 ]
+__label__disgust 天 天 酸 了 吧 唧 的 有 劲 吗 ？
+__label__fear 看 到 红 卡 掏 出 我 冷 汗 都 出 来 了
+__label__fear 看 着 厚 厚 的 书 ， 突 然 想 哭 了 。
+__label__like 因 此 计 划 生 育 是 拯 救 中 国 和 世 界 的 金 钥 匙 ， 不 仅 不 能 动 ， 还 应 作 为 普 世 价 值 在 全 球 推 广
+__label__like 好 爱 你 ！ [ 亲 亲 ] [ 害 羞 ]
+__label__surprise 邻 居 说 楼 上 那 人 是 在 逃 犯 ？ 我 直 接 懵 了 。
+__label__sadness 你 也 寂 寞 ， 世 界 上 每 个 人 都 寂 寞 ， 只 是 大 家 的 寂 寞 都 不 同 。
+__label__surprise 卡 利 斯 托 ， 你 到 底 做 了 什 么 见 不 得 光 的 事 …
+__label__disgust 我 想 不 透 这 学 校 的 学 生 会 干 部 哪 根 筋 搭 错 了 非 要 盯 住 我 两 年 多 ， 以 愚 公 移 山 的 精 神 感 化 我 最 后 答 应 。
+__label__fear 奶 奶 电 话 不 接 ， 我 急 得 一 直 发 抖
+__label__fear 高 空 抛 物 砸 伤 人 的 新 闻 ， 让 我 连 楼 下 都 不 敢 多 走
+__label__anger 向 北 京 人 兴 师 问 罪 质 疑 高 考 分 数 线 不 平 等 ， 真 的 有 些 无 厘 头 ！
+__label__anger 尼 玛 那 还 不 如 去 死 啊 ！ ！ ！
+__label__surprise L V 有 点 过 了 吧 ！
+__label__sadness 我 努 力 想 逃 出 去 、 逃 出 去 ， 遥 想 那 些 遥 远 的 麦 地 、 一 望 无 垠 的 绚 烂 的 金 黄 ， 内 心 充 满 了 宗 教 般 的 忧 伤 。
+__label__surprise 收 到 同 事 荣 升 做 妈 妈 的 短 信 ， 当 时 就 被 雷 到 了 ， 粗 心 的 妈 妈 居 然 把 宝 宝 的 出 生 年 份 写 成 2 1 0 1 年 ， 我 崩 了 个 溃 ！
+__label__disgust 为 啥 每 天 都 要 学 习 ？
+__label__disgust 被 没 解 决 的 作 业 和 D C 的 刷 屏 弄 得 有 点 烦 躁 。
+__label__anger 洗 个 头 之 嘛 还 硬 要 搭 讪 说 我 " 头 很 重 " , 请 问 我 要 怎 么 接 话 ? ?
+__label__surprise 车 技 堪 比 河 南 那 位 逃 数 百 万 高 速 路 过 路 费 的 驾 驶 员 ！
+__label__disgust 这 就 是 在 工 业 文 明 被 中 国 特 色 化 的 一 大 例 证 ， 模 儿 ？
+__label__sadness 每 次 梦 到 你 我 都 在 梦 里 哭 ， 欣 喜 又 悲 伤 ， 一 遍 遍 喊 着 奶 奶 ， 别 走 了 。
+__label__sadness 我 发 誓 我 绝 对 苦 逼 . . .
+__label__sadness 无 生 活 来 源 的 我 ， 至 今 没 有 恢 复 伤 势 ， 向 社 会 各 界 求 救 ， 谁 能 帮 帮 我 。
+__label__anger 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 啊 为 毛 是 哥 三 啊 哥 三 ！ ！ ！ ！ ！ ！
+__label__sadness o ( ︶ ︿ ︶ ) o 唉 ！ ( 4 分 钟 前 )
+__label__sadness 那 个 你 不 爱 的 朴 有 天 ， 是 无 数 人 最 想 守 护 的 。
+__label__surprise 更 让 人 不 可 思 议 的 是 ， 这 些 画 静 静 的 依 在 墙 上 ， 只 有 人 欣 赏 没 人 打 搅
+__label__like 推 荐 一 个 友 有 牌 子 的 泡 椒 笋 ， 超 美 味 ！
+__label__happiness 感 谢 大 家 的 到 来 ， 也 许 由 于 我 能 力 还 不 够 ， 以 致 给 大 家 带 来 不 便 ， 或 者 说 错 了 话 ， 希 望 大 家 能 够 体 谅 。
+__label__surprise 居 然 能 搞 到 某 些 人 的 稿 子 ！ ！
+__label__anger 尼 玛 网 络 社 会 还 禁 对 外 啊 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__sadness 我 以 为 只 要 用 力 握 紧 便 不 会 失 去 ， 我 以 为 即 使 是 刮 风 下 雨 也 能 勇 敢 前 行 ， 我 没 那 么 勇 敢 ， 即 使 告 诉 自 己 我 要 勇 敢 。
+__label__like 建 国 后 ， 他 努 力 为 人 民 谋 幸 福 ， 取 得 了 一 个 个 看 得 见 、 摸 得 着 成 就 谁 也 不 能 抹 杀 ！
+__label__sadness 哎 ， 也 好 ， 辞 掉 旧 的 ， 做 个 全 新 的 自 己 吧 ~ ~ ~ ~ 遗 憾 ！
+__label__fear 过 山 车 我 坐 不 起 啊 。
+__label__anger [ 怒 ] [ 怒 ] [ 怒 ] 有 种 话 我 ， 我 实 指 证 你 ！ ！ ！
+__label__happiness 我 当 时 很 感 动 ， 感 谢 他 们 对 我 的 理 解 和 尊 重 。
+__label__surprise 发 现 里 面 夹 的 单 子 上 有 K R Y 的 F L Y ， 反 面 是 S S 3 外 传 的 宣 传 ， 这 个 外 传 到 底 是 个 神 马 东 西 啊 。 。 。
+__label__fear 深 夜 打 车 遇 司 机 绕 路 ， 满 脑 子 都 是 法 制 新 闻 。
+__label__sadness 最 近 总 是 想 某 人 。
+__label__happiness M S 她 木 有 睡 醒 ， 因 为 葱 毛 还 翘 着 [ 偷 笑 ] 希 望 春 春 能 多 休 息 休 息 吧 。 。
+__label__anger 税 负 越 推 越 高 ， 难 道 政 府 真 的 在 有 意 识 地 消 灭 中 产 阶 级 吗 ？
+__label__happiness 终 于 有 一 天 被 我 知 道 袁 嗲 要 去 给 老 外 讲 课 ， 赶 紧 去 给 他 做 了 个 报 道 并 蹭 了 个 合 影 。
+__label__anger 我 靠 ~ 坐 个 地 铁 都 能 遇 到 麻 匪 ！
+__label__sadness 我 相 信 , 他 在 , 一 直 在 .
+__label__like 本 怕 家 中 事 会 影 响 工 作 ， 没 想 到 工 作 中 的 你 依 旧 帅 气 ， 自 信 ， 给 大 家 带 上 来 欢 乐 ， 加 油 吧 ！
+__label__fear 醒 来 发 现 一 只 大 蜘 蛛 从 手 指 爬 回 天 花 板 角 落 . . .
+__label__surprise 原 来 单 相 思 ， 真 的 会 伤 心 死 ~
+__label__sadness 走 出 小 区 发 觉 小 包 又 么 带 ， 赶 紧 回 家 拿 。
+__label__happiness 妞 啊 嫩 跟 天 动 D D 介 是 干 嘛 捏 哈 哈 哈 怪 不 得 阿 宝 童 鞋 对 你 这 干 农 活 的 节 目 及 其 的 上 心 . . . [ 哈 哈 ]
+__label__anger 三 ， 乡 干 部 以 计 划 生 育 为 由 ， 随 意 把 人 家 怀 胎 几 月 的 妇 女 打 倒 ， 让 人 家 流 产 ，
+__label__disgust 首 先 感 谢 所 有 收 看 「 宫 」 的 朋 友 们 ， 对 于 某 些 自 诩 的 历 史 能 人 提 出 的 问 题 ， 我 只 想 说 一 句 ： 你 们 去 过 清 朝 吗 ？
+__label__anger 请 注 意 拆 天 桥 前 红 绿 灯 的 秒 数 ！
+__label__anger 我 今 天 还 跟 k a s u m i 在 那 附 近 晃 了 很 久 ！ ！ ！ ！ ！
+__label__like 我 相 信 这 是 允 浩 送 的 ！ ！ ！
+__label__surprise 说 好 的 台 风 呢 ？ 结 果 连 风 都 没 刮 ， 不 可 思 议 ！
+__label__sadness g o d b l e s s u ~ ~ [ 心 碎 ]
+__label__happiness [ 思 考 ] [ 思 考 ] 外 也 焦 ， 里 也 焦 [ 偷 笑 ] [ 偷 笑 ] [ 偷 笑 ]
+__label__fear 信 用 卡 的 坏 处 是 只 需 输 入 卡 号 就 完 事 — 太 简 单 了 . . . . . . . . . . . .
+__label__sadness 最 让 我 失 望 的 是 今 天 没 有 青 茶 只 好 点 了 绿 茶 ！
+__label__surprise 谁 能 告 诉 我 这 是 真 的 吗 啊 啊 啊 啊 ， 我 要 疯 了 ~ ~ ~ ~ ~ ~ ~ ~ ~
+__label__fear 最 近 总 刷 到 狗 狗 咬 死 人 的 新 闻 ， 遛 狗 都 不 敢 靠 近 陌 生 人
+__label__disgust 俺 只 想 轻 声 的 说 ： 去 你 大 爷 的 ！
+__label__sadness 在 音 乐 的 搀 扶 下 ， 往 事 前 尘 缓 缓 地 走 来 … …
+__label__surprise 这 十 年 他 心 里 就 只 想 着 她 ？
+__label__surprise 今 天 收 到 了 杏 仁 牛 轧 糖 。 😉
+__label__surprise 2 0 1 1 年 6 月 3 日 一 早 打 开 微 博 ， 全 是 这 天 有 异 相 的 照 片 ！
+__label__sadness 我 们 错 过 了 一 切 惊 险 与 不 惊 险 ， 却 还 要 继 续 错 过 。
+__label__like 我 们 继 ！ 续 ！ 爱 ！ [ 蛋 糕 ]
+__label__sadness 阿 森 纳 败 了 ， 总 体 3 : 4 ， 巴 萨 晋 级 。
+__label__sadness - - - - - - 我 以 为 我 做 的 ， 你 会 明 白 。
+__label__fear 地 图 角 落 有 诡 异 脚 印 ， 我 不 敢 往 前 走 了
+__label__disgust 拜 托 您 搞 清 楚 那 个 主 张 免 除 凶 手 死 刑 的 是 被 害 人 的 母 亲 ， 而 且 是 个 虔 诚 的 基 督 徒 。
+__label__happiness 天 气 真 好 ， 终 于 晴 天 了 。
+__label__sadness 很 和 蔼 的 一 个 老 人 ， 一 路 走 好 [ 蜡 烛 ] [ 蜡 烛 ] [ 蜡 烛 ] [ 蜡 烛 ] [ 蜡 烛 ]
+__label__sadness 时 间 悄 悄 偷 走 了 我 们 的 童 年 ， 顺 便 也 带 走 了 我 们 单 纯 和 稚 气 。
+__label__sadness 也 就 是 所 谓 男 人 的 沧 桑 吧 ！
+__label__anger 难 道 城 乡 永 远 保 持 现 在 格 局 ？
+__label__disgust 不 要 再 拉 了 了 吧 。
+__label__disgust 为 什 么 发 廊 的 人 都 那 么 聒 噪 呢 ?
+__label__like 所 以 不 管 在 人 生 路 上 还 是 考 研 路 上 ， 面 对 逆 境 时 我 们 依 然 要 相 信 自 己 是 无 价 之 宝 、 自 己 是 最 棒 的 。
+__label__sadness 有 时 候 ， 我 真 想 你 能 懂 我 ， 即 使 我 什 么 都 不 说 。
+__label__fear 今 天 随 堂 小 测 ， 紧 张 到 手 冰 凉 。
+__label__fear 就 和 周 会 的 坚 持 一 样 ， 必 须 做 ， 否 则 十 分 危 险 ！
+__label__anger 这 么 个 大 医 院 男 女 混 住 ?
+__label__anger 北 京 的 道 儿 你 走 不 起 啊 ！
+__label__disgust 这 不 是 变 相 的 吃 人 肉 吗 ？
+__label__disgust [ 哼 ] [ 生 病 ] [ 生 病 ] 允 许 我 再 用 一 次 这 张 图 。
+__label__anger 但 是 一 直 至 今 鉴 订 单 子 没 有 一 张 ！
+__label__fear 我 预 感 又 有 灾 难 降 临 ！
+__label__happiness 实 在 找 不 到 更 多 的 词 汇 去 表 达 此 时 的 情 绪 ！
+__label__like 我 也 想 拍 了 ~ ~ ~ ~ ~ ~ ~ 感 觉 好 几 年 么 有 拍 过 大 头 贴 了 [ 可 怜 ]
+__label__disgust 《 新 少 林 寺 》 这 戏 吧 ， 真 是 没 法 看 ， 到 底 该 看 哪 一 张 脸 呢 ？
+__label__like 哇 哇 哇 ~ 香 港 闯 关 生 孩 子 神 马 的 都 逊 毙 了 ， 看 看 台 湾 ， 拥 抱 H E L L O K T ， 妈 妈 们 顿 时 忘 记 疼 痛 了 吧 ？
+__label__surprise 太 牛 了 ， 大 家 都 忘 了 这 茬 … …
+__label__sadness 我 第 一 次 用 还 搓 泥 - - 很 杯 具 啊 。 。 。
+__label__disgust 我 们 去 黎 叙 边 境 村 子 采 访 时 ， 听 当 地 人 介 绍 的 情 况 ， 感 觉 与 半 岛 报 道 有 很 大 出 入
+__label__anger 妈 的 怪 不 得 鸡 肉 这 么 便 宜 ， 各 个 学 校 都 用 鸡 肉 做 菜
+__label__disgust 先 不 说 是 否 劣 质 ， 就 只 长 得 一 模 一 样 这 一 条 ， 就 知 道 中 国 孩 子 有 多 悲 催 ， 为 什 么 要 争 先 恐 后 往 外 跑 。
+__label__anger 别 解 释 ， 解 释 等 于 掩 饰 ， 掩 饰 就 是 有 事 ！
+__label__surprise 还 有 ， 今 天 才 知 道 已 经 五 周 年 了 啊 。 。 。
+__label__anger 现 在 开 始 查 班 机 定 行 程 下 半 年 要 去 看 c o n 的 有 没 有 ！ ！ ！
+__label__fear 警 告 所 有 女 性 ： 别 再 街 上 打 电 话 了 ， 这 些 混 蛋 越 来 越 猖 狂 。
+__label__disgust 讨 厌 讨 厌 [ 抓 狂 ] [ 抓 狂 ]
+__label__anger 本 来 出 台 摇 号 就 是 个 S B 政 策 ， 现 在 准 备 惩 罚 摇 到 号 不 买 车 的 人 ， 这 更 T M D 傻 b o y i
+__label__anger 尼 玛 挂 着 某 吧 的 皮 。 。
+__label__happiness 老 妈 打 电 话 过 来 说 她 在 杭 州 ， 等 下 来 上 海 ， 赶 快 起 床 把 这 破 屋 收 拾 一 下 ， 迎 接 母 后 大 驾 。 。 。
+__label__fear 新 软 件 真 难 用 ， 操 作 错 了 还 会 挨 骂 。
+__label__surprise 那 家 百 年 老 店 说 关 就 关 了 ， 真 的 假 的 啊 ！
+__label__disgust 我 们 则 大 干 快 上 ， 现 在 修 了 害 人 的 三 峡 还 不 罢 休 ， 居 然 又 要 在 上 游 金 沙 江 建 四 座 装 机 容 量 两 倍 于 三 峡 的 电 站 。
+__label__surprise 结 果 发 现 这 货 太 特 么 黑 了 ！ ！
+__label__disgust 在 元 偶 吧 ， 是 你 不 正 常 还 是 我 不 正 常 ？
+__label__surprise [ g o o d ] 简 直 绝 了 ， 大 自 然 真 有 这 么 神 奇 吗 ？
+__label__disgust [ 困 ] 你 想 多 了 ， 根 据 巴 萨 主 场 3 : 1 比 分 恒 定 定 律 得 出 ： 车 车 主 场 2 : 0 巴 萨 ， 客 场 1 : 3 巴 萨 。 [ 懒 得 理 你 ]
+__label__surprise 回 复 @ 猪 蹄 给 托 福 跪 了 : 原 本 以 为 只 有 男 淫 稀 饭 看 。 。
+__label__sadness 我 耽 误 了 一 个 阳 光 明 媚 的 星 期 六 阿
+__label__anger 李 晟 敏 你 的 傻 逼 图 快 把 我 H H P 和 萌 点 戳 爆 戳 烂 了 啊 亲 ！ ！ ！ ！
+__label__happiness [ 大 笑 ] 晚 安 ， 姐 妹 们 ！
+__label__sadness 天 亮 了 ， 照 亮 了 泪 光 泪 干 了 ， 枕 边 地 彷 徨 。
+__label__surprise 其 实 是 他 在 保 护 我 们 啊 !
+__label__sadness 刚 刚 在 床 上 看 到 高 佬 的 微 博 ， 心 情 很 难 过 。
+__label__happiness 收 到 好 多 好 多 好 多 的 祝 福 ！
+__label__disgust 难 怪 那 么 多 人 抢 着 当 呢 ， 真 威 风 !
+__label__surprise 德 国 人 印 度 人 都 纳 闷 。
+__label__surprise 一 大 早 这 样 调 情 真 的 可 以 吗 可 以 吗 可 以 吗 ！ ！ ！ ！
+__label__anger 老 子 要 订 购 函 数 新 专 ， 你 老 不 给 我 付 款 ！
+__label__like 明 年 必 是 财 运 亨 通 ！
+__label__disgust 我 一 向 不 太 欣 赏 芭 莎 ， 不 管 是 杂 志 内 容 还 是 映 照 风 格 都 与 我 口 味 不 合 。
+__label__anger 我 真 的 要 疯 了 ！ ！ ！
+__label__like 但 是 对 于 银 川 的 印 象 很 好 ， 对 银 川 的 富 裕 与 房 价 之 高 印 象 也 颇 深 。
+__label__happiness 晚 餐 后 ， 又 一 起 去 爸 妈 家 ， 陪 亲 爱 的 老 爸 老 妈 搓 了 半 夜 麻 将 呢 。
+__label__fear 今 天 忘 记 回 复 客 户 ， 怕 被 投 诉 。
+__label__sadness 我 是 多 么 会 安 慰 别 人 的 一 个 人 ， 可 对 自 己 呢 ?
+__label__disgust 这 两 口 子 戏 越 演 越 烂 ， 肿 么 发 言 却 日 益 出 位 ， 越 来 越 意 识 形 态 化 ？
+__label__happiness 我 心 理 平 衡 了 噢 耶 ， 我 已 经 跑 到 手 术 室 了 。 。
+__label__surprise 原 来 是 原 B l a c k B e a t 成 员 啊 。
+__label__fear 敬 告 所 有 女 生 ， 以 后 千 万 别 在 路 上 打 电 话 了 ， 这 些 人 渣 太 猖 狂 。
+__label__surprise 私 信 里 ， 不 挺 的 在 接 受 各 类 八 卦 链 接 ， 而 且 发 帖 人 全 不 知 道 自 己 发 过 私 信 了 。
+__label__disgust 咱 多 少 个 部 委 弄 些 假 发 票 ， 假 账 目 ， 骗 取 资 金 ， 中 饱 私 囊 ， 暗 藏 小 金 库 ， 体 外 循 环 ， 哪 会 出 现 预 算 用 尽 的 窘 相 ？
+__label__like 我 都 等 急 死 了 ， 严 宽 一 定 要 演 男 主 啊 。 。 。
+__label__sadness 现 在 想 想 有 点 后 悔 了 。 。
+__label__sadness 只 是 ， 我 们 也 可 以 像 她 那 样 ， 容 颜 老 去 了 ， 眼 神 还 清 澈 ， 心 还 明 净 ， 姿 态 还 优 雅 吗 ？
+__label__happiness 今 天 该 怎 么 说 , 拍 这 张 照 片 是 最 幸 福 的 时 刻 。 。 。
+__label__happiness 加 上 老 妈 靓 汤 ， 此 生 夫 复 何 求 ！ ！
+__label__anger [ 惊 恐 ] [ 愤 怒 ]
+__label__like 而 且 我 会 唱 的 红 歌 还 不 少 呢 ， 都 是 某 年 熏 陶 出 来 的 。
+__label__anger E M S 显 示 6 号 上 午 已 签 收 ， 我 刚 才 去 过 收 发 室 ， 人 家 说 木 有 我 的 包 裹 。
+__label__happiness ＂ 凌 志 环 保 ＂ 夜 很 给 力 啊 ， 一 好 汉 关 键 时 刻 把 额 给 举 了 起 来 ， 使 楼 上 滴 观 众 终 于 握 到 了 额 滴 手 。
+__label__like 宽 广 美 丽 的 土 地 是 我 们 亲 爱 的 家 乡
+__label__fear 景 区 人 太 少 ， 总 觉 得 哪 里 不 对 劲
+__label__anger 跟 你 们 臭 男 人 说 ： 现 在 男 女 都 赚 钱 ， 家 务 不 再 是 女 人 的 事 ， 需 要 双 方 平 摊 着 做 。
+__label__like 翻 页 间 ， 少 时 诱 我 而 至 的 那 个 浪 漫 北 京 竟 迷 人 地 归 来 。
+__label__disgust 这 样 下 去 还 有 谁 看 电 视 呢 ？
+__label__fear 看 完 这 部 电 影 ， 现 在 听 到 警 铃 声 就 心 慌 。
+__label__like 通 过 通 过 ！ ！ ！ ！ ！
+__label__fear 我 吓 了 一 跳 ， 一 看 评 论 时 间 — — 凌 晨 3 : 4 0 … …
+__label__fear 听 到 外 面 有 救 护 车 声 音 ， 想 起 昨 晚 那 起 事 故 就 害 怕
+__label__happiness 日 本 柴 犬 口 耐 的 不 得 了 ！
+__label__happiness 哈 哈 哈 ， 太 怀 念 课 堂 了 么 ~
+__label__like 我 以 前 是 个 超 级 小 瘦 纸 ， 现 在 竟 然 成 了 超 级 大 胖 纸 ， 我 要 由 现 在 的 大 胖 纸 变 回 以 前 的 小 瘦 纸 。
+__label__surprise 每 天 上 班 都 是 相 同 的 路 ， 真 的 想 走 不 一 样 的 路 ， 有 一 天 下 很 大 的 雨 ， 要 绕 路 走 ， 结 果 那 天 迷 了 路 . . . . . .
+__label__like 何 况 ， 日 本 人 确 实 有 些 方 面 做 得 不 错 。
+__label__happiness 星 级 宿 舍 评 比 之 号 角 吹 响 啦 !
+__label__happiness [ 亲 亲 ] 谁 说 的 ， 变 个 发 型 ， 迎 接 不 一 样 的 生 活 ！
+__label__surprise 三 年 后 的 毕 业 考 ， 朋 友 代 这 室 友 去 补 考 ， 交 了 白 卷 。
+__label__sadness 把 盏 暗 夜 的 纵 情 ， 一 一 在 飘 然 而 放 的 桃 花 里 渐 次 渲 染 。
+__label__happiness 辣 到 快 爆 炸 了 ~ 真 真 妹 ， 最 近 很 关 心 我 呢 ~ 心 里 暖 暖 的 。 。 。 。
+__label__surprise 私 信 里 ， 不 挺 的 在 接 受 各 类 八 卦 链 接 ， 而 且 发 帖 人 全 不 知 道 自 己 发 过 私 信 了 。
+__label__anger 百 姓 的 成 长 和 孩 子 的 成 长 都 快 水 生 火 热 了 。
+__label__fear 手 机 欠 费 停 机 了 ， 怕 妈 妈 联 系 不 到 我 。
+__label__sadness 我 们 在 即 将 破 碎 的 结 局 里 ， 脆 弱 的 缅 怀 。
+__label__surprise 看 了 古 剑 的 妹 纸 图 ， 突 然 发 现 妹 纸 们 都 比 少 恭 更 像 继 承 了 长 琴 的 寡 亲 缘 情 缘 的 命 格 ？ ！ ？
+__label__disgust 开 汽 车 吧 ， 碰 上 李 双 江 儿 子 挨 撞 还 挨 打 ； 坐 地 铁 吧 ， 不 是 开 错 方 向 就 是 尼 玛 追 尾 ；
+__label__anger 一 大 早 起 来 把 脚 拉 伤 了 、 下 午 有 个 傻 B 把 我 疯 疯 偷 了 …
+__label__surprise 这 几 天 虫 子 真 多 ， 可 劲 得 往 脸 上 撞 ， 这 时 发 现 近 视 眼 竟 也 有 对 生 活 带 来 方 便 的 地 方 。
+__label__disgust 如 果 连 跳 出 盒 子 的 勇 气 和 能 力 都 没 有 ， 何 谈 创 新 ？
+__label__fear 总 担 心 昨 天 出 门 锁 好 门 窗 没 🤔
+__label__happiness 各 位 童 鞋 盆 友 们 ， 中 秋 节 快 乐 ！ ！ [ 鼓 掌 ] ！ ！
+__label__like 在 天 堂 的 他 ， 最 想 看 到 的 就 是 你 开 开 心 心 的 ， 幸 幸 福 福 的 。
+__label__disgust 刚 刚 才 去 菜 市 场 买 条 活 鱼 回 来 ， 转 头 就 开 始 骂 别 人 对 待 动 物 太 残 忍 ， 不 人 道 ， 这 不 是 自 欺 欺 人 么 ？
+__label__surprise 尼 玛 现 在 小 学 生 就 开 始 被 黄 冈 折 磨 了 啊 ， 真 苦 [ 懒 得 理 你 ]
+__label__anger 他 妈 的 ， 老 娘 每 天 出 门 关 总 闸 ， 查 电 表 。
+__label__anger 希 望 我 国 的 政 府 不 要 走 上 错 误 的 道 路 而 不 自 觉 。
+__label__like 可 是 他 还 是 努 力 的 微 笑 。
+__label__happiness 在 m i e l e 冰 箱 冬 眠 了 整 整 一 个 月 ， 还 很 新 鲜 喔 . . .
+__label__happiness 我 是 整 个 营 销 中 心 最 早 的 …
+__label__surprise 为 毛 大 家 都 希 望 他 追 到 呢 ？
+__label__fear 他 每 叹 一 声 ， 我 的 心 就 狂 跳 — — 怕 他 对 我 失 望 。
+__label__like 演 唱 会 非 常 成 功 ， 庆 功 宴 上 小 哥 很 高 兴 ， 小 哥 还 答 应 给 我 下 个 戏 出 演 一 个 角 色 ， 先 在 这 里 感 谢 了 ！
+__label__happiness 感 谢 小 花 和 英 子 看 滚 石 演 唱 会 ， 兔 子 快 到 了 ， 快 快 啊 ~ ~ ~ 哈 哈 ， 一 家 三 口 ~ ~ ~ ！
+__label__anger 是 不 是 秩 序 井 然 啊 ？ ？
+__label__fear 仓 鼠 肚 子 鼓 鼓 的 ， 怕 是 肿 瘤 。
+__label__like / / @ 赵 孟 2 0 1 0 : 对 南 科 大 充 满 期 待
+__label__anger 尼 玛 直 播 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__like 不 过 去 年 扭 了 脖 子 带 来 了 好 运 气 ， 希 望 这 次 也 是 ！
+__label__fear 他 越 是 对 我 好 ， 我 越 怕 将 来 分 开 会 更 痛 。
+__label__disgust 中 国 的 帝 王 术 干 脆 用 限 制 别 人 发 言 来 改 变 人 人 眼 中 的 现 实 ， 再 也 没 有 比 这 种 解 决 问 题 的 方 式 更 简 单 粗 暴 的 了
+__label__like 感 谢 彬 彬 周 帮 我 想 。 。 。
+__label__like — — 这 才 是 人 生 啊 ！ ！ 。 。 。
+__label__fear 出 门 前 换 了 三 套 衣 服 ， 还 是 担 心 他 觉 得 不 好 看 。
+__label__anger 别 好 像 我 怎 么 着 是 的 ！
+__label__happiness 漂 亮 的 花 带 给 你 .
+__label__fear 不 敢 告 诉 妈 妈 ， 不 敢 说 我 有 去 吃 三 文 鱼 ， 只 能 痛 一 下 就 敲 一 下 自 己 的 脑 袋 [ 抓 狂 ] [ 生 病 ] [ 药 ]
+__label__sadness 公 司 都 是 周 日 休 息 的 ， 周 六 请 假 要 扣 钱 的 啊 ！ ！
+__label__surprise 唯 一 一 次 是 服 务 器 崩 溃 。 这 次 也 一 样 吗 ？
+__label__disgust 还 好 今 天 休 息 修 修 修 发 发 发 [ 抓 狂 ]
+__label__happiness 我 想 回 京 耍 耍 啊 ！
+__label__anger 谁 能 告 诉 我 怎 么 能 让 宅 急 送 把 我 手 机 还 给 我
+__label__anger 非 常 嚣 张 的 拒 载 ！
+__label__sadness 二 者 都 让 人 崩 溃 ， 写 论 文 还 没 到 底
+__label__surprise 西 门 子 居 然 弄 到 了 我 的 电 话 号 ， 一 个 自 称 黄 嬛 的 女 人 说 是 通 过 媒 体 的 朋 友 弄 到 了 我 的 号 码 。
+__label__surprise 这 雨 下 的 ， 直 接 而 又 霸 道 ， 太 震 撼 了 。
+__label__sadness 我 想 给 你 幸 福 ， 却 走 不 进 你 的 世 界 。
+__label__sadness 你 失 去 了 这 样 一 个 人 ， 会 失 落 吗 ？
+__label__disgust 你 已 经 打 着 佛 家 的 旗 号 得 到 了 太 多 你 不 该 有 的 东 西 了 ， 你 说 你 该 戒 的 全 戒 了 ， 如 今 你 也 该 知 道 你 该 犯 的 全 犯 了 ！
+__label__sadness 这 几 天 我 们 之 间 发 现 了 一 些 很 不 愉 快 的 事 ， 这 两 天 我 想 了 很 多 ， 也 明 白
+__label__like G 7 在 速 溶 界 真 是 高 性 价 比 ～
+__label__surprise 明 明 不 是 他 的 错 , 他 竟 然 出 来 道 歉 ， 他 不 想 我 们 为 了 他 吵 架 他 怕 我 们 受 伤 !
+__label__happiness 哈 哈 - - - - 自 己 就 真 的 很 幸 福 了 .
+__label__sadness 可 是 ， 电 话 总 是 关 机 ， 听 不 到 你 的 声 音 时 ， 心 里 却 梗 咽 了 ， 只 会 默 默 的 自 语 一 声 ： 你 还 好 吗 ？
+__label__surprise 飞 屋 被 带 到 了 现 实 中 了 ！
+__label__sadness 我 也 很 想 你 ， 但 不 想 停 下 ， 怕 停 下 再 也 不 想 飞 。
+__label__happiness 哈 哈 [ 嘻 嘻 ] 但 愿 在 车 上 能 让 我 好 好 睡 一 觉 。
+__label__happiness 红 薯 老 板 莞 尔 一 笑 ， 唰 一 张 5 0 递 到 眼 前 。
+__label__sadness 再 这 么 梦 下 去 ， 我 就 要 碎 在 这 里 了 。
+__label__happiness 香 喷 喷 的 一 碗 热 汤 面 让 女 儿 开 心 的 迎 接 新 的 一 天 ！
+__label__surprise 张 律 师 及 吴 英 家 人 对 此 非 常 诧 异 ， 这 到 底 是 为 什 么 呢 ？
+__label__surprise 墨 子 桥 撞 交 警 ， 连 停 未 果 ， 竟 逃 逸 了 … …
+__label__disgust / / @ 王 久 辛 : [ 抓 狂 ] 中 国 的 教 育 为 何 要 这 样 ！
+__label__anger 要 命 ， 回 程 还 是 东 航 …
+__label__happiness 泪 奔 啊 ！ ！ ！ ！ ！ ！
+__label__disgust 有 了 Y Y 还 要 小 布 ， 你 确 定 他 们 是 一 个 类 型 的 ？
+__label__anger 我 想 狠 狠 的 抽 自 己 一 耳 光 ~ ~ ~
+__label__sadness 事 到 如 今 ， 还 是 我 自 己 收 到 了 惩 罚 ， 来 承 担 这 样 的 痛 苦 …
+__label__sadness 痛 苦 的 不 是 过 去 , 而 是 记 忆 ！
+__label__disgust 很 简 单 ， 因 为 一 人 得 道 ， 鸡 犬 升 天 ， 因 为 无 所 畏 惧 ， 所 以 肆 无 忌 惮 。
+__label__sadness 还 有 另 一 个 要 修 改 的 项 目 还 木 有 搞 完 五 分 之 一 ( … … …
+__label__anger 都 还 没 找 到 这 帽 子 T A T ！ ！
+__label__fear 新 买 的 投 影 仪 风 扇 噪 音 像 呻 吟 ， 好 瘆 人
+__label__disgust 但 是 还 是 有 些 人 会 在 你 面 前 说 杰 伦 坏 话 。
+__label__surprise 微 博 ， 是 不 是 出 问 题 了 啊 ？
+__label__like 加 油 加 油 [ 给 力 ] ~
+__label__disgust 回 复 @ 加 利 福 尼 亚 洲 水 郡 : 看 不 懂 人 话 ， 你 可 以 走 了 ！
+__label__surprise 中 午 下 楼 吃 饭 ， 我 妈 乐 滋 滋 跟 我 说 给 宝 宝 喂 粥 了 ， 我 呆 住 ， 她 又 说 还 加 了 点 蛋 黄 。
+__label__sadness 明 天 晚 上 还 要 火 车 ， 没 有 座 啊 没 有 座 …
+__label__fear 宠 物 医 生 严 肃 的 表 情 让 我 直 冒 冷 汗
+__label__anger 从 钱 案 公 开 后 的 舆 论 情 况 看 ， 代 表 政 府 的 媒 体 无 数 次 强 调 这 是 普 交 ， 但 就 是 无 法 平 息 汹 涌 的 质 疑 。
+__label__fear 睡 梦 中 又 地 震 ， 居 然 毫 不 知 情 啊 。
+__label__fear B O S S 最 后 一 点 血 ， 好 怕 团 灭 啊 ！
+__label__anger 一 定 要 让 集 美 二 院 得 到 应 有 的 处 罚 ！ ！ ！ ！ ！
+__label__sadness 为 什 么 不 要 我 回 去 ？ ！
+__label__sadness 对 于 一 个 读 书 人 来 说 ， 这 何 尝 不 是 最 大 的 痛 苦 ？
+__label__like 今 天 的 衣 服 好 帅 ！ ！ ！
+__label__happiness [ 星 光 ] [ 星 光 ] 画 了 好 久 的 ， 终 于 画 好 了 ， 玛 丽 莲 梦 露 。
+__label__fear 朋 友 手 机 被 远 程 锁 了 ， 我 超 担 心 。
+__label__disgust 这 种 行 为 兼 职 就 是 发 指 ！
+__label__sadness 可 谓 叫 天 不 应 ， 叫 地 不 灵 。
+__label__fear 沙 漠 里 手 机 没 信 号 ， 真 的 吓 到 了
+__label__fear 突 发 奇 想 ， 遂 订 明 天 远 行 的 机 票 ， 忐 忑 且 兴 奋 。
+__label__fear 系 统 更 新 后 数 据 全 没 了 ， 吓 得 我 手 抖 。
+__label__disgust 你 们 能 放 过 车 儿 吗 ？
+__label__disgust 我 不 喜 欢 A J · · · · · · ·
+__label__happiness 虽 然 晚 了 一 点 点 ， 可 还 是 让 我 很 感 动 ，
+__label__anger 點 知 發 現 部 舊 噶 手 機 個 充 電 器 壞 左 、 無 埋 ~ ~ 姐 系 算 點 ？ ？ ？
+__label__fear 我 一 直 很 信 任 ， 只 是 很 担 心 。
+__label__happiness 2 0 1 0 年 3 月 9 日 ， 飘 着 雪 的 东 京 ， 熙 熙 攘 攘 的 成 田 ， 转 身 ， 熟 悉 的 味 道 ， 让 我 心 安 。 。
+__label__happiness 这 几 天 过 得 很 精 彩 ， 各 种 精 彩 ～
+__label__fear 我 预 感 又 有 灾 难 降 临 ！
+__label__surprise 查 分 时 手 抖 ， 结 果 竟 然 高 得 惊 人 ！
+__label__surprise 我 明 明 没 有 通 知 他 们 要 看 的 … …
+__label__surprise 竟 然 在 大 街 上 被 人 出 来 了 。 。
+__label__disgust 你 说 说 挺 好 一 辆 大 奔 ， 非 得 在 四 个 轮 毂 上 弄 四 条 红 布 条 子 ， 在 后 挡 风 上 贴 个 对 联 ， 居 然 还 有 横 批 。
+__label__like 这 执 行 力 ， 这 觉 悟 ， 再 接 再 厉 ， 继 续 保 持 ！
+__label__sadness 两 者 不 可 得 兼 ， 我 了 个 去 也 ！
+__label__disgust 这 女 的 这 几 年 每 拍 一 部 戏 都 要 恋 一 次 ， 换 男 友 的 速 度 那 是 杠 杠 滴 ， 说 不 定 人 又 跟 新 戏 男 猪 脚 恋 上 了 呢 。 。 。 。
+__label__happiness 可 惜 什 么 证 件 都 没 带 [ 黑 线 ] 这 么 说 来 莫 非 我 是 变 年 轻 了 ~ ~ ~ [ 嘻 嘻 ]
+__label__sadness 突 然 间 好 想 哭 ， 好 想 时 间 倒 流 ， 好 想 穿 越 回 几 年 前 ， 好 怀 念 以 前 学 校 的 时 光 ， 回 想 那 教 室 ， 那 鲜 艳 的 红 领 巾 。
+__label__sadness 可 惜 ， 前 半 场 已 经 输 了 ！
+__label__surprise 还 大 叫 ： 我 现 在 敲 碎 了 ， 看 你 们 修 不 修 ！
+__label__sadness 整 理 了 一 下 ， 几 个 早 期 画 的 实 在 丑 得 恨 不 得 销 毁 。 。 。 [ 空 ]
+__label__disgust 没 人 不 把 这 当 成 双 汇 的 公 关 秀 。
+__label__fear 才 三 个 月 ， 就 怕 新 鲜 感 已 经 没 了 。
+__label__sadness 在 温 哥 华 房 子 连 续 涨 三 年 的 情 况 下 还 会 亏 本 心 有 不 甘 啊 ！
+__label__like 哦 耶 ~ 谢 谢 大 家 ~ [ 鼓 掌 ]
+__label__surprise 天 哪 ！ 刚 刚 还 是 大 晴 天 ， 瞬 间 就 下 起 了 冰 雹 ！
+__label__fear 婆 担 心 他 的 身 体 。
+__label__happiness 妹 子 们 ， 三 月 上 海 见 ， 一 起 穿 恨 天 高 去 看 阿 笔 吧 ~ ~ ~ ！ ！ ！
+__label__like 见 到 她 我 有 点 儿 动 摇 了 减 肥 的 信 心 。
+__label__anger 今 天 的 微 博 抽 了 ， 真 受 不 了 ， 去 年 的 巡 演 就 这 么 莫 名 的 火 大 了 ～ ～ ～ ～ ～
+__label__disgust 有 没 有 被 2 到 ？ ！ ！ 。 。 。
+__label__disgust 骗 子 如 何 有 工 作 牌 在 行 李 大 厅 里 明 目 张 胆 行 骗 ？
+__label__happiness / / @ B T V 收 藏 秀 : 这 是 我 们 改 版 后 的 新 年 特 别 节 目 ， 节 目 氛 围 很 温 馨 哦 ， 还 有 过 去 四 年 天 下 收 藏 的 回 顾 … …
+__label__sadness 海 赫 还 悄 悄 话 了 刚 才 ， 怎 么 不 是 我 四 千 二 的 时 候 啊 哈 哈 ， 悲 愤 ！
+__label__like 六 一 了 ， 祝 福 你 生 日 快 乐 ！
+__label__anger 我 要 做 尽 诅 咒 之 事 . . .
+__label__happiness 要 什 么 有 什 么 听 什 么 来 什 么 . . . . .
+__label__sadness 希 望 上 天 多 给 我 些 机 会 ， 我 已 明 白 自 己 的 不 是 ， 怎 么 会 忙 到 忘 记 父 母 已 经 老 了 呢 ？
+__label__happiness 阿 希 把 果 冻 护 在 怀 里 说 ： 你 们 不 要 和 我 抢 奥 ！ ~ [ 馋 嘴 ] 吃 货 [ 抓 狂 ] [ 抓 狂 ]
+__label__anger 老 百 姓 可 是 多 过 宫 误 猿 的 妈 的 锄 头 反 铲 拍 你 个 含 家 产 雪 铁 龙
+__label__anger 这 倒 好 ， 颠 倒 算 到 我 们 头 上 来 了 是 吧 … …
+__label__fear 还 有 就 常 看 到 一 只 硕 大 的 手 指 压 向 自 己 ， 就 象 捻 动 一 只 蚂 蚁 。
+__label__anger 此 事 太 典 型 了 ~ 与 " 黄 五 杠 " 一 样 , 必 引 众 怒 @ 遗 憾 的 是 出 在 我 心 爱 的 武 汉 ~ 建 议 立 即 查 办 。
+__label__happiness 来 吧 ， 带 你 们 的 朋 友 ， 爱 人 ， 孩 子 ， 来 现 场 听 风 林 火 山 的 声 音 ！
+__label__fear 主 力 被 担 架 抬 出 去 我 眼 泪 都 快 出 来
+__label__sadness 老 无 所 依 已 经 够 可 怜 了 。
+__label__like 好 想 入 4 8 色 啊 啊 啊 啊 ！
+__label__happiness 本 来 打 算 煲 上 就 睡 个 回 笼 觉 滴 ， 结 果 香 气 把 我 弄 得 倍 儿 兴 奋 。 。 。
+__label__happiness 冬 雨 绵 绵 ， 寒 风 阵 阵 ， 真 庆 幸 我 不 是 从 被 窝 里 被 叫 起 来 的 那 个 [ 偷 笑 ] 我 是 叫 人 起 床 的 那 个 。
+__label__fear 我 最 怕 女 孩 摆 出 一 副 苦 样 。
+__label__sadness 越 是 想 要 的 越 是 得 不 到 ， 我 会 崩 溃 的 … [ 泪 ]
+__label__sadness 繁 华 落 尽 后 ， 我 们 终 究 是 陌 生 人 了 ， 那 漫 天 的 烟 花 ， 终 究 随 着 流 年 远 逝 。
+__label__fear 出 租 车 司 机 一 直 绕 路 ， 心 里 慌 得 不 行
+__label__sadness 我 妈 妈 1 7 2 ， 爸 爸 1 7 6 ， 我 弟 弟 1 6 岁 1 7 8 ， 我 为 毛 就 1 6 0 ， 我 不 该 是 矮 子 有 没 有 ！ ！ ！ ！
+__label__disgust 该 收 场 了 ， 某 些 想 借 电 视 达 到 政 治 目 的 的
+__label__fear 谁 以 后 还 敢 冲 卡 ！
+__label__happiness 顺 便 嘛 ~ 嘿 嘿 ， 你 懂 的 ！
+__label__disgust W e i c o 客 户 端 老 卡 机 。 。 。
+__label__sadness 唉 ， 教 育 ， 政 府 ， 我 们 ， 钱 ， 生 活 … …
+__label__like - - - 我 爱 你 不 是 因 为 你 是 谁 ， 而 是 我 在 你 面 前 可 以 是 谁
+__label__fear 昨 晚 梦 到 好 多 高 中 同 学 、 一 个 二 个 的 都 变 得 好 狰 狞 的 说 ～
+__label__fear 大 雨 滂 沱 ， 路 上 空 无 一 人 ， 好 孤 单 好 怕 。
+__label__disgust 看 着 花 哨 ， 用 起 来 难 受 至 极 。
+__label__surprise 他 为 何 对 家 人 下 此 毒 手 ？
+__label__disgust 学 了 就 忘 ， 考 了 就 放 ， 一 用 就 慌 ， 毕 业 就 晃 ！
+__label__fear 关 键 判 罚 挑 战 时 我 抖 得 坐 不 住
+__label__anger 除 了 这 个 小 小 的 惊 喜 ， 今 天 是 各 种 各 样 的 不 爽 。 。 。 。 。 。
+__label__disgust 连 吵 架 你 也 不 会 。
+__label__disgust 这 叫 人 至 贱 则 无 敌 。
+__label__fear 曾 经 我 的 噩 梦 啊 亲 ！ ！
+__label__fear 在 陌 生 人 的 车 上 睡 着 ， 醒 来 吓 坏 了 。
+__label__surprise 明 明 没 让 他 们 看 啊 …
+__label__happiness 湖 南 卫 视 所 有 卫 生 间 都 将 配 卫 生 纸 了 ！
+__label__fear 约 好 了 一 起 吃 饭 ， 他 却 临 时 爽 约 ， 我 好 怕 他 变 心 。
+__label__like 太 喜 欢 糖 蒜 驾 驶 这 期 节 目 了 。 。
+__label__surprise 只 有 S H 的 m i r a c l e c u e ( 后 面 蓝 瓶 ) 没 有 反 应 !
+__label__anger 国 贸 的 人 保 定 损 真 不 是 个 东 西 ， 说 非 人 保 合 作 单 位 修 车 ， 不 给 定 损 。
+__label__fear 嘿 ！ [ 害 羞 ] [ 害 羞 ] [ 害 羞 ]
+__label__surprise 这 个 破 世 界 纪 录 的 方 式 真 是 不 可 思 议 ！
+__label__fear 总 想 着 最 坏 结 局 ， 好 怕 。
+__label__surprise 他 也 很 吃 惊 ： 你 不 是 不 认 识 字 吗 ？
+__label__like 兔 年 大 吉 本 命 年 的 童 鞋 红 堂 堂 好 运 一 整 年 ！
+__label__sadness 可 我 就 得 在 这 看 着 爪 机 听 消 息 有 木 有 这 样 玩 的 有 木 有 啊 ！ ！ ！ ！ ！ [ 抓 狂 ]
+__label__surprise 原 来 是 原 B l a c k B e a t 成 员 啊 。
+__label__fear 乐 队 的 这 首 曲 子 太 瘆 人 ， 我 中 途 关 掉 了 。
+__label__fear 一 旦 被 拍 的 领 导 陶 醉 在 这 种 气 氛 中 ， 一 定 完 了 ， 比 中 上 了 毒 瘾 还 可 怕 。
+__label__sadness 在 这 店 里 借 了 个 深 秋 的 厚 外 套 穿 上 了 ， 但 是 还 是 觉 得 好 冷 好 冷 ， 南 方 一 阴 天 下 雨 真 是 太 痛 苦 ！
+__label__surprise 怪 事 ： 至 今 无 人 赞 成 童 工 合 法 化 ， 却 有 不 少 人 支 持 儿 童 自 由 乞 讨 。
+__label__anger 敢 不 敢 像 国 外 那 样 ？
+__label__fear 我 忽 略 了 你 们 ， 本 该 花 香 弥 漫 的 水 仙 ， 难 道 都 开 始 进 入 深 冬 眠 期 了 吗 ？
+__label__happiness / / @ 如 果 C C : [ 嘻 嘻 ] 我 马 上 就 到 吼 吼 ~ ~ ~
+__label__disgust 暴 风 ： 一 直 在 流 氓 ， 从 未 被 抓 住 ；
+__label__happiness 叮 嘱 我 一 定 要 好 好 谢 谢 @ 精 品 网 [ 鲜 花 ] 祝 愿 精 品 网 越 办 越 好 ！
+__label__disgust 能 不 能 不 要 再 做 这 么 跌 宕 起 伏 的 梦 了 ？
+__label__happiness 还 有 N O V O V I P 卡 和 礼 品 赠 送 ， 宝 贝 儿 们 明 天 全 部 去 h i 起 来 。
+__label__fear 打 雷 了 ！ ！ ！ ！ ！
+__label__surprise 捡 的 流 浪 猫 居 然 会 开 抽 屉 偷 零 食 ， 太 出 乎 意 料 ！
+__label__sadness 每 晚 灯 火 阑 珊 处 ， 夜 难 寐 ， 加 班 忙 。
+__label__fear 猫 的 眼 睛 有 层 白 膜 ， 我 慌 得 不 知 道 怎 么 办
+__label__anger 9 4 9 4 ， 奶 气 是 一 种 境 界 ， 你 有 吗 你 有 吗 ？
+__label__anger 我 差 点 哭 出 来 [ 泪 ] 平 时 已 经 很 注 意 给 她 灌 输 新 理 念 了 [ 抓 狂 ] 没 和 我 商 量 就 这 么 做 了 ！ ！ ！
+__label__fear 他 抽 筋 倒 地 那 几 秒 安 静 得 吓 人
+__label__happiness 边 走 还 边 发 道 具 ， 别 人 拿 到 的 都 是 带 饼 干 的 铅 笔 盒 ， 只 有 我 的 是 望 远 镜 ～
+__label__anger 镇 长 把 《 宪 法 》 往 桌 子 上 一 摔 ， 说 ， 你 以 为 《 宪 法 》 是 给 你 看 的 吗 ， 这 是 给 联 合 国 看 的 ！
+__label__like 愿 你 们 周 末 愉 快 ！
+__label__sadness 我 曾 经 多 少 的 炽 烈 ， 最 终 还 是 被 你 耗 尽 了 。
+__label__surprise 老 梅 竟 然 当 夜 还 在 讲 鬼 故 事 ， 汗 死 所 有 爷 们 。 [ 晕 ]
+__label__like 重 要 的 是 ， 你 在 我 的 身 边 ！ [ 心 ]
+__label__surprise 不 知 道 为 什 么 鹅 爹 爹 外 形 气 质 都 跟 我 自 己 的 爹 有 像 到 O T L ~ 果 然 是 … …
+__label__sadness 感 觉 快 做 不 下 来 了 。
+__label__happiness 要 的 就 是 这 种 感 觉 ！
+__label__surprise 恐 高 症 的 我 竟 然 一 点 不 害 怕 。
+__label__happiness 哈 哈 我 妈 同 意 我 考 那 个 学 校 咯
+__label__like 大 家 晚 安 了 ， 和 我 一 样 傻 的 橘 子 和 番 茄 ， 明 天 六 级 也 要 加 油 ！
+__label__like 套 用 五 月 天 《 最 重 要 的 小 事 》 的 歌 词 — — 世 界 纷 纷 扰 扰 喧 喧 闹 闹 什 么 是 真 实 ， 为 你 跌 跌 撞 撞 傻 傻 笑 笑 买 一 杯 果 汁 。
+__label__anger 潮 州 亡 羊 , 汕 头 补 牢 未 为 晚 .
+__label__sadness 就 这 样 ， 一 直 纠 结 着 痛 苦 ， 呜 呜
+__label__surprise 我 的 亲 娘 啊 ! ! ! ! ! ! ! !
+__label__disgust 真 理 报 从 来 不 说 真 理 , 解 体 前 后 都 是
+__label__fear 宠 物 医 院 说 要 做 检 查 ， 我 手 心 全 是 汗
+__label__disgust 现 任 老 婆 真 心 实 意 ， 却 怨 恨 男 人 的 不 争 ！
+__label__surprise 我 ~ 上 个 法 学 老 师 考 试 发 糖 ， 这 个 写 作 老 师 考 试 一 边 写 作 文 一 边 做 手 工 ！
+__label__anger 国 家 赔 偿 的 钱 是 不 是 人 民 纳 税 的 钱 ~ ~ ~ ~
+__label__surprise 我 哥 竟 然 还 记 得 我 1 8 岁 许 的 愿 ， 好 意 外 。
+__label__fear 看 到 群 里 @ 全 体 的 通 知 就 害 怕 。
+__label__anger 建 议 活 埋 他 们 ， 让 他 们 吃 屎 ！ ！ ！ ！ ！
+__label__disgust 今 日 ， 伪 丐 帮 重 现 丽 江 小 石 桥 ， 身 着 名 牌 户 外 装 备 ， 只 要 6 元 钱 吃 饭 。
+__label__surprise / / @ 高 清 电 影 院 : 凤 姐 新 作 已 成 功 占 领 日 本 A V 市 场 ！
+__label__anger 我 的 脸 上 不 是 写 着 死 好 人 三 个 字 吗 ? ? ! ! [ 抓 狂 ]
+__label__sadness 为 毛 新 景 - 御 宅 猫 C O S P L A Y 漫 友 会 是 在 周 六 ！ ？ ？ ？
+__label__happiness 她 给 我 们 分 享 了 她 在 丽 江 蓝 月 湖 的 相 片 ， 其 中 包 括 她 艳 遇 的 ， 只 遇 没 艳 的 艳 遇 [ 嘻 嘻 ] 。 。 。
+__label__fear 突 然 暴 瘦 ， 会 不 会 身 体 出 问 题 了 ？
+__label__fear 梦 见 自 己 交 白 卷 ， 吓 醒 了 。
+__label__happiness [ 咬 手 帕 ] 我 就 吐 槽 … …
+__label__disgust 节 日 发 个 微 博 圈 一 圈 开 个 玩 笑 就 捆 绑 就 抱 腿 了 ？
+__label__fear 姐 姐 被 裁 员 了 ， 我 怕 她 心 里 承 受 不 住
+__label__anger 你 怎 么 还 不 检 讨 啊 ！
+__label__like 这 个 不 支 持 ， 还 能 支 持 谁 ？
+__label__anger 一 个 个 下 班 不 走 在 那 边 聊 天 ， 有 什 么 好 聊 的 啊 ！ ！ ！ ！ ！ ！ ！ ！
+__label__like 一 群 陌 生 的 驴 友 ， 这 么 吃 早 餐 ， 有 趣 。
+__label__like 话 说 回 来 ， C h a n e l 棉 靴 确 实 比 羊 毛 靴 做 得 更 精 致 更 秀 气 细 节 感 更 强 ， 有 那 么 一 点 点 动 心 ？
+__label__like 我 最 爱 刘 忻 在 长 沙 唱 区 2 1 进 1 0 那 场 唱 羞 嗒 嗒 的 玫 瑰 静 悄 悄 的 开 的 妆 容 和 造 型 .
+__label__happiness 今 早 是 7 点 到 的 冶 山 为 岳 父 扫 墓 ， 然 后 在 冶 山 玩 到 1 2 ： 3 0 ， 拍 了 很 多 照 片 ， 感 觉 非 常 好 ！
+__label__anger 关 系 到 孩 子 的 健 康 ， 怎 么 能 如 此 忽 视 ？
+__label__sadness 有 些 电 影 为 什 么 总 是 那 么 想 让 人 哭 ， 可 是 却 总 是 哭 不 出 来 ？
+__label__surprise 怎 么 埋 得 这 么 深 啊 ？
+__label__sadness 女 人 是 多 么 的 悲 哀 啊 ， 付 出 的 越 多 伤 害 就 越 是 深 刻 ， 即 使 掏 出 了 一 颗 心 ， 能 珍 惜 你 的 有 几 个 呢 ？
+__label__happiness 今 天 情 景 和 第 一 次 是 如 此 的 相 似 ， 暴 雨 再 次 中 断 考 试 进 程 ， 但 最 终 过 了 ！
+__label__surprise 瞎 蒙 的 难 题 竟 然 蒙 对 了 ！
+__label__surprise 今 天 又 说 要 聘 我 辩 护 ， 这 人 啥 意 思 ？
+__label__happiness 哈 哈 不 知 道 小 盆 友 们 看 着 想 吃 吗 我 先 吃 饭 啦
+__label__fear 窗 外 树 枝 乱 舞 ， 像 魔 鬼 的 手 爪 子 在 抓 。
+__label__disgust 更 是 对 " 义 务 教 育 " 的 严 重 反 动 与 挑 战 ! !
+__label__anger 系 统 竟 然 一 次 又 一 次 甘 删 除 区 。 。 。
+__label__sadness 其 实 ， 殊 不 知 ， 在 踏 入 这 个 音 乐 领 域 前 ， 姐 也 曾 正 常 过 啊 ， 音 乐 毁 人 啊 ！
+__label__sadness 连 妈 妈 都 说 为 什 么 葫 芦 娃 的 结 局 那 么 悲 惨 . . .
+__label__sadness 刚 翻 了 下 照 片 ， 发 现 自 打 中 学 后 就 几 乎 没 和 老 妈 合 照 过 了 … …
+__label__like ， M P 也 加 油 出 新 專 ！
+__label__happiness 她 说 要 给 我 买 耳 钉 和 新 的 隐 形 眼 镜 。
+__label__sadness 可 怜 啊 ， 有 的 领 养 就 带 她 们 走 啦 . . . . . . . . .
+__label__sadness 让 我 哭 一 会 儿 ！ ！ ！ ！
+__label__anger 我 生 气 了 ， 今 天 很 想 吃 昨 天 吃 的 那 家 日 本 店 ， 姑 娘 们 一 个 个 没 有 空 ， 我 要 一 个 人 去 吃 了 ！
+__label__fear 自 助 餐 吃 太 快 ， 胃 突 然 绞 痛 ， 好 怕 出 问 题
+__label__fear 晨 会 被 点 名 批 评 ， 现 在 手 还 在 抖 。
+__label__fear 脖 子 摸 到 个 小 疙 瘩 ， 慌 了 。
+__label__anger 太 不 重 视 大 连 站 了 ， 都 没 唱 几 首 ， 尽 是 嘉 宾 ！
+__label__disgust 奉 劝 再 另 外 找 一 个 更 恰 当 的 词 儿 。
+__label__sadness 说 真 的 这 个 九 月 我 发 生 好 多 事 情 让 我 好 大 压 力 好 不 快 乐 好 难 过 .
+__label__sadness 以 为 ： 只 要 我 闭 上 眼 睛 了 ， 就 可 以 看 不 见 整 个 世 界 。
+__label__disgust 你 就 不 会 良 心 不 安 吗 ？
+__label__fear 他 朋 友 说 我 配 不 上 他 ， 每 次 见 面 我 都 患 得 患 失 。
+__label__fear 今 天 开 会 又 被 点 名 了 ， 心 都 提 到 嗓 子 眼 。
+__label__disgust 这 不 是 民 族 的 节 日 嘛 ？
+__label__like 送 上 童 年 照 一 张 ， 顺 祝 六 一 快 乐 ！ ！ ！
+__label__happiness 他 在 我 面 前 笑 , 好 帅 啊 我 好 激 动 , 全 身 都 在 抖 .
+__label__anger 这 不 是 更 加 边 缘 化 了 ？
+__label__surprise 走 近 一 看 ， 大 为 吃 惊 ， 原 来 是 我 娘 在 晒 做 酒 酿 圆 子 用 的 桂 花 · · · · · · · ·
+__label__fear / / @ 郝 聚 民 : 在 中 国 林 林 总 总 的 问 题 中 , 我 最 担 心 的 是 教 育 .
+__label__like 吾 家 有 儿 初 成 长 婷 婷 玉 立 啊 ~ ~ 0 9 年 你 几 岁 ！ ！
+__label__sadness 但 是 ， 我 错 了 … …
+__label__like 这 里 的 图 书 馆 比 诚 品 美 丽 高 尚 而 没 有 那 么 过 分 的 奢 华 ！
+__label__fear 骨 头 疼 到 整 夜 睡 不 着 ， 不 会 是 得 了 什 么 大 病 吧 ？
+__label__fear 看 了 科 普 帖 说 这 症 状 可 能 是 癌 ， 吓 死 了 。
+__label__fear 真 怕 希 澈 这 次 受 伤 ， 会 连 累 韩 庚 ！
+__label__anger 这 已 经 是 头 条 了 ， 他 们 已 经 做 了 你 们 那 么 久 的 头 条 了 ， 能 不 能 放 过 他 们 这 一 次 ？
+__label__happiness 和 新 娘 比 美 去 咯 ～ [ 春 暖 花 开 ]
+__label__like & a m p ; g t ; 药 ， 谢 谢 你 的 画 陪 伴 我 五 年 。
+__label__fear 闪 电 ！ ！ ！ ！ ！ 哭 了 😭
+__label__disgust 尼 玛 共 和 党 固 然 是 一 肚 子 坏 水 ， 民 主 党 也 不 是 什 么 好 鸟 。
+__label__anger 各 种 觉 得 S M 太 他 妈 的 不 把 E L F 当 回 事 。 。 。 。
+__label__like 售 价 只 要 3 0 9 9 元 ， 太 超 值 了 ！
+__label__sadness 郁 闷 了 不 要 了 这 个 分 区 吗 ?
+__label__fear 比 分 扳 平 后 我 手 一 直 抖 不 敢 看
+__label__sadness 这 边 C P 刚 消 停 那 边 又 奔 哒 起 来 了 ， 还 一 波 接 着 一 波 的 ， 严 重 点 n 派 围 攻 光 明 顶 （ 胡 歌 吧 ） 伤 不 起 啊 …
+__label__anger 你 j b 也 就 是 个 s b , 那 j b 啰 嗦 劳 资 就 不 干 了 还 , 受 你 的 气 我 吃 饱 没 事 干 阿
+__label__surprise 买 了 过 期 巧 克 力 ， 一 咬 全 是 惊 喜 。
+__label__disgust 那 地 方 不 是 吃 饭 的 ， 那 是 没 有 硝 烟 的 战 场 ， 大 家 仿 佛 都 拼 了 命 似 的 。
+__label__like 太 帅 气 了 ， 今 天 登 了 下 q q 音 乐 ， 第 二 ， 第 二 ！
+__label__disgust 作 业 做 死 人 噢 ！ ！ ！ ！ ！ ！ ！
+__label__fear 还 有 比 这 个 更 大 的 事 吗 ？
+__label__anger 不 仅 法 国 大 使 馆 a n t i 我 ， 韩 国 大 使 馆 也 他 妈 的 a n t i 我 ！ ！ ！ ！
+__label__surprise 我 天 啊 ， 时 间 转 瞬 即 逝 。
+__label__disgust 这 宣 传 也 该 有 点 常 识 吧 ！
+__label__disgust 以 后 再 碰 到 当 面 跟 我 应 和 谈 自 由 民 主 ， 背 后 在 复 习 公 务 员 考 试 的 ， 一 律 拉 黑 。
+__label__anger 一 个 个 下 班 不 走 在 那 边 聊 天 ， 有 什 么 好 聊 的 啊 ！ ！ ！ ！ ！ ！ ！ ！
+__label__surprise 冬 天 打 雷 下 暴 雨 ， 这 世 界 是 疯 了 吗 ！
+__label__disgust 看 来 , 广 州 还 真 是 出 淫 才 的 地 方 .
+__label__anger 太 又 桑 啊 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__disgust 有 必 要 在 十 年 寒 窗 之 后 的 高 考 作 文 上 写 这 些 废 话 么 ？ ！ ！
+__label__anger 工 廠 做 貨 沒 理 由 色 差 這 麼 遠 的 吧 。
+__label__anger 我 们 马 上 换 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__anger 如 果 全 国 唱 红 会 是 几 万 亿 ， 为 什 么 不 用 来 搞 医 保 ？ ！
+__label__disgust 焚 烧 秸 秆 、 垃 圾 的 味 道 已 经 持 续 好 几 天 了 ， 最 近 几 天 早 晨 就 在 这 种 味 道 中 醒 来 ， 真 是 令 人 不 爽 。
+__label__sadness 好 像 小 时 候 看 完 的 时 候 还 难 过 了 很 久 [ 泪 ] [ 泪 ] [ 泪 ]
+__label__sadness 明 天 的 我 结 会 引 发 多 少 的 眼 泪 ， 演 播 室 里 哭 成 汪 洋 大 海 ， 还 有 屏 幕 前 所 有 喜 欢 亚 当 的 人 …
+__label__surprise 突 然 发 现 S t a m m y 胸 前 那 两 个 明 显 的 假 体 啊 ！ ！ ！
+__label__like 敢 选 择 就 别 屈 服 于 奖 项 ， 为 了 最 初 的 爱 ， 坚 持 下 去 ， 加 油 ！
+__label__disgust 说 要 求 男 人 节 的 ， 实 在 是 神 经 了 。
+__label__sadness 我 草 我 草 我 草 。 [ 伤 心 ] [ 伤 心 ] [ 伤 心 ]
+__label__anger 你 个 混 蛋 金 希 澈 ！ ！ ！ ！ ！ ！ ！ ！
+__label__happiness 快 点 要 十 二 点 吧 ， 一 刻 都 等 不 了 了 ！
+__label__disgust 我 那 天 要 是 不 用 i p h o n e 了 就 是 因 为 它 ！ ！ ！ ！ ！ ！
+__label__anger 如 果 这 都 不 叫 相 配 ， 你 告 诉 什 么 叫 做 爱 你 就 要 变 成 你 ？ ！
+__label__sadness 有 时 候 ， 我 不 是 不 理 你 ， 只 是 在 等 你 先 开 口 。
+__label__sadness 每 一 份 无 法 言 说 的 爱 ， 背 后 永 远 是 那 无 法 勾 勒 出 的 恨 。
+__label__happiness 感 谢 @ 布 泉 笨 笨 的 餐 馆 提 供 此 顿 美 餐 ， 谢 谢 。
+__label__happiness 话 说 我 省 了 很 大 一 笔 电 费 的 开 销 [ 可 爱 ]
+__label__surprise 我 想 象 着 住 在 楼 下 不 知 是 男 是 女 的 那 位 哥 们 ， 每 天 拿 着 钉 书 机 吭 哧 吭 哧 钉 杯 子 的 画 面 . . . . .
+__label__disgust 这 样 的 愤 青 哪 里 配 当 愤 青 ？
+__label__fear 健 身 房 突 然 胸 闷 ， 吓 得 我 不 敢 再 去 了 。
+__label__surprise 旅 途 中 捡 到 一 只 会 说 话 的 鹦 鹉 ， 太 神 奇 了 ！
+__label__surprise 不 过 ， 这 个 女 的 也 太 生 猛 了 。 。 。 ( @ 瞬 间 乐 翻 你 投 稿 )
+__label__disgust 还 有 两 大 袋 东 西 要 弄 到 楼 下 重 死 了 ！
+__label__anger 维 尼 越 来 越 呈 现 白 热 化 的 程 度 了 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__fear 深 夜 的 机 场 候 机 厅 空 无 一 人 ， 有 点 慌
+__label__anger 他 妈 的 ， 老 娘 每 天 出 门 关 总 闸 ， 查 电 表 。
+__label__happiness 早 起 早 睡 身 体 好 ， 哈 哈 哈 。
+__label__anger 京 东 你 真 的 伤 不 起 啊 ！ ！
+__label__sadness 还 有 一 丝 不 舍 的 离 绪 ， 便 是 我 要 向 所 有 给 予 关 心 和 帮 助 的 领 导 和 同 事 表 达 的 感 恩 之 情 ！
+__label__surprise 原 来 你 喜 欢 这 个 蓝 胖 子 啊 ！
+__label__anger 人 家 完 全 有 可 能 是 在 练 六 脉 神 剑 的 中 冲 剑 呢 ？
+__label__surprise 近 视 后 才 发 现 ， 虫 子 往 脸 上 撞 的 日 子 也 有 好 处 。
+__label__happiness 终 于 闲 下 来 了 ， 不 过 好 像 也 快 下 班 了 ， 今 天 时 间 过 得 特 别 快 。
+__label__fear 商 场 里 孩 子 走 失 的 新 闻 让 我 每 次 带 娃 出 门 都 提 心 吊 胆
+__label__surprise 看 P P S 。 。 。 。 。 。 。 。 。 。 。 [ 汗 ]
+__label__surprise 被 现 在 的 西 甲 积 分 榜 惊 到 了 。
+__label__like 定 期 的 口 腔 检 查 是 保 护 牙 齿 的 基 本 ， 你 有 这 种 意 识 非 常 的 好 的 。
+__label__disgust 中 国 中 央 电 视 台 口 号 ： 做 娱 乐 ， 我 们 更 专 业 。
+__label__sadness 言 毕 ， 我 立 马 泪 奔 去 了 ~ 脸 大 真 吃 亏 亏 亏 亏 亏 亏 亏 亏 ~ ~ ~ ~ ~ ~ ~ ~ [ 熊 猫 ]
+__label__anger 我 就 呸 了 ！ ！ ！ [ 右 哼 哼 ]
+__label__sadness 时 间 是 把 杀 猪 刀 [ 啊 ] [ 啊 ] [ 啊 ] [ 啊 ] ( V I A I L O V E P O P O N N Y )
+__label__surprise 怎 么 我 发 现 除 了 允 浩 俊 秀 ， 其 他 三 枚 出 演 电 视 剧 都 是 本 部 长 → 。
+__label__fear 流 浪 狗 追 我 的 猫 ， 心 差 点 停 跳 。
+__label__sadness 我 现 在 是 想 哭 又 想 笑 的 状 态 … …
+__label__happiness [ 抱 抱 ] 广 州 大 学 纺 织 服 装 学 院 又 出 精 英 了 ！ ！
+__label__surprise 跑 去 看 到 女 孩 竟 然 就 是 高 中 同 桌 ！
+__label__happiness 我 最 萌 的 地 方 是 游 乐 场 那 些 女 孩 叫 着 N K , N K 的 时 候 ， 他 背 过 身 ， 冲 着 女 人 ， 恩 ， 我 放 心 了
+__label__surprise 雾 霾 突 然 消 失 ， 天 空 蓝 得 跟 假 的 一 样 ！
+__label__surprise 这 游 戏 结 局 居 然 是 这 样 ， 彻 底 看 呆 了 ！
+__label__surprise 朋 友 说 这 游 戏 白 送 皮 肤 ， 我 惊 了 ！
+__label__sadness 虽 然 也 是 我 萨 的 荣 誉 ， 但 我 还 是 不 开 心 ， 很 不 开 心 。
+__label__fear 有 人 网 上 看 了 照 片 不 评 不 转 ， 最 后 疯 了 ~ ~ ~
+__label__like 欢 迎 大 家 去 体 验 一 个 原 始 的 山 区 风 情 。
+__label__surprise 那 性 感 的 小 内 内 也 太 小 了 吧 ， 你 的 小 盆 友 不 会 太 难 受 吗 ？
+__label__sadness 我 们 感 觉 特 内 疚 ，
+__label__fear 流 浪 狗 追 我 的 猫 ， 心 差 点 停 跳 。
+__label__anger 在 当 当 买 书 用 网 银 先 把 钱 给 付 了 五 六 天 了 还 没 发 货 …
+__label__happiness 我 们 虽 然 长 大 了 ￢ _ ￢ 但 是 我 们 有 一 颗 童 真 的 心 = = . . . . . . . . . （ 什 么 破 形 容 . . . ）
+__label__surprise 扫 地 机 器 人 端 走 了 我 的 泡 面 ， 离 谱 。
+__label__like 失 心 疯 - 我 最 喜 欢 的 两 句 。
+__label__disgust 外 星 生 物 侵 入 地 球 ， 短 短 几 天 就 从 单 细 胞 生 物 进 化 成 了 恐 龙 、 猿 人 等 等 强 大 物 种 。
+__label__disgust 窦 娥 被 卢 星 宇 毁 了 , 慈 善 被 红 十 字 毁 了 , 存 款 被 通 胀 毁 了 ;
+__label__anger 我 觉 得 金 在 中 从 S M 出 来 以 后 , 现 在 没 人 对 他 进 行 言 论 管 理 , 这 货 开 始 肆 无 忌 惮 了 . . . . . . . . . . . . . .
+__label__surprise 奶 奶 突 然 学 会 手 机 发 红 包 ， 全 家 都 惊 了 。
+__label__like 海 淀 知 春 路 上 有 家 四 联 美 发 ， 这 里 的 师 傅 技 术 不 错 ， 听 说 下 月 搬 迁 至 苏 州 街 地 铁 站 附 近 ， 离 我 家 越 来 越 远 了 。
+__label__like 实 用 就 要 转 啊 ！ ！
+__label__surprise 四 个 人 还 是 坐 一 辆 车 来 的 . . .
+__label__surprise [ 吃 惊 ] / / @ 全 球 精 彩 大 搜 罗 : 草 泥 马 啊 ~ 我 看 着 都 被 吓 死 了 ， 别 说 在 现 场 的 了 ！
+__label__happiness 周 末 ， g o ， g o ， g o ！
+__label__surprise 到 处 都 是 女 人 啊 。
+__label__like （ 不 要 喷 我 ， 我 只 是 怀 念 ）
+__label__sadness 现 在 ， 我 就 是 一 个 文 盲 … …
+__label__disgust 你 们 都 是 一 号 线 早 上 最 美 的 风 景 。
+__label__happiness 我 伸 出 手 他 竟 然 握 着 我 的 手 指 头 ， 然 后 要 抱 抱 ～
+__label__anger 这 条 街 上 真 是 妖 孽 横 生 . . .
+__label__happiness / / @ 有 机 米 团 : 回 复 @ 西 南 证 券 : 没 啥 内 幕 啊 [ 哈 哈 ]
+__label__anger 来 来 回 回 几 次 后 ， 男 的 终 于 怒 了 ： 不 换 了 ， 我 又 不 是 向 日 葵 ！
+__label__happiness 因 为 画 面 会 好 喜 感 。 。
+__label__fear 打 雷 闪 电 最 怕 突 然 断 电 ， 四 周 一 片 漆 黑 。
+__label__happiness 呵 大 家 要 繼 續 活 力 下 去 嘿 ！
+__label__sadness 我 想 了 大 半 天 都 没 想 出 来 。
+__label__like 二 二 首 唱 会 嘉 宾 祝 贺 视 频 里 面 的 崽 子 们 都 好 可 爱 哈 哈 哈 谭 杰 希 你 的 毛 又 变 了 好 好 看 啊 亲
+__label__anger 服 务 质 量 如 此 ， 令 人 费 解 ！
+__label__surprise 为 何 不 向 她 勇 敢 的 表 达 ？
+__label__fear 深 夜 听 邻 居 争 吵 ， 想 起 家 暴 新 闻 里 的 尖 叫 ， 心 慌 。
+__label__disgust 没 网 就 各 种 焦 虑 . . .
+__label__sadness 什 么 样 故 事 ， 怎 样 的 愤 怒 或 哀 伤 ， 那 男 人 与 女 人 ， 和 了 或 凉 了 ， 又 如 何 挨 过 这 长 夜 …
+__label__surprise 暴 雨 没 等 到 ， 竟 然 下 起 了 雪 ， 惊 呆 了 ！
+__label__anger 地 震 是 天 灾 ， 核 泄 漏 是 人 祸 ， 政 府 别 狡 辩 ， 不 修 就 不 会 泄 露 ！
+__label__anger 上 图 ： 英 勇 城 管 再 战 江 湖 ， 广 州 小 贩 血 肉 模 糊 。
+__label__like 感 谢 红 姐 和 大 红 。
+__label__disgust 你 这 样 是 不 对 的 。
+__label__fear 妈 妈 手 术 还 没 出 来 ， 我 一 直 在 哆 嗦 。
+__label__fear 银 行 抢 劫 案 的 细 节 太 吓 人 了 ， 我 现 在 取 钱 都 紧 张
+__label__sadness 你 可 以 对 着 其 他 人 微 笑 , 你 可 以 给 别 人 拥 抱 ,
+__label__sadness 想 减 都 减 不 了 啊 ！ ！ ！ ！
+__label__surprise 我 明 明 没 有 通 知 他 们 要 看 的 … …
+__label__surprise 同 事 居 然 辞 职 去 养 猪 ， 太 不 可 思 议 了
+__label__surprise [ 挖 鼻 屎 ] 虽 然 有 点 不 相 信 是 他 写 的 。 。
+__label__like 喝 着 塑 化 剂 的 芭 乐 果 汁 ， 看 着 老 妈 给 我 准 备 的 一 堆 食 物 ， 恩 纳 ， 继 续 打 鸡 血 熬 下 去 。
+__label__surprise / / @ 徐 小 平 : 这 是 真 的 吗 ？
+__label__anger 便 衣 如 今 都 自 称 流 氓 ， 开 始 动 手 打 人 ！
+__label__fear 哎 哟 哎 哟 ， 放 过 我 吧
+__label__disgust 最 恶 心 的 不 是 屏 幕 ， 是 客 服 ！
+__label__sadness 老 婆 们 找 你 找 得 好 辛 苦 ！
+__label__anger 你 的 下 个 暧 昧 对 象 就 是 艾 滋 女 !
+__label__like 所 以 ， 我 宁 愿 涝 也 不 愿 旱 ， 下 吧 ~ ~ [ 耶 ]
+__label__surprise 怪 了 ， 莫 非 微 博 A N T I 桀 骜 师 兄 ？ ？ ？
+__label__fear 爷 爷 说 他 胸 口 闷 ， 我 手 心 全 是 汗
+__label__fear 哎 ！ [ 害 羞 ] [ 害 羞 ] [ 害 羞 ]
+__label__like 范 冰 冰 的 成 功 ， 绝 非 偶 然 。
+__label__fear 猫 粮 袋 被 撕 开 了 ， 怕 它 吃 多 闹 肚 子 。
+__label__sadness 是 不 是 我 不 够 有 孝 心 …
+__label__like 不 做 任 何 评 论 ， 唯 有 转 发 致 敬 ！
+__label__like 对 着 同 桌 说 了 句 ： 节 日 快 乐 ！ ！ …
+__label__surprise 他 说 ： 没 请 假 ， 把 公 司 的 打 卡 机 带 来 了 ， 待 会 儿 九 点 的 时 候 在 饭 店 找 个 插 座 就 可 以 打 卡 下 班 。
+__label__fear 新 手 机 一 直 自 动 重 启 ， 真 怕 它 突 然 炸 了
+__label__disgust 念 得 我 各 种 烦 躁 … …
+__label__disgust 不 然 肯 定 是 纳 税 人 白 花 冤 枉 钱 。
+__label__like 可 以 时 而 反 省 ， 但 绝 不 能 不 相 信 自 己 哦 ！
+__label__anger 人 渣 ! ! ! ! ! !
+__label__sadness 要 是 在 女 孩 子 面 前 有 这 口 才 .
+__label__anger 物 业 的 死 哪 儿 了 !
+__label__sadness 哭 死 哭 死 ， 花 了 1 0 0 刀 大 洋 申 冤 ， 等 吧 [ 怒 ]
+__label__fear 紧 急 ！ 紧 急 ！ 紧 急 ！
+__label__happiness 真 是 爽 啊 ， 加 油 吧 ， 让 我 们 一 起 享 受 这 样 的 荣 誉 ， 让 我 们 的 房 东 客 户 也 来 享 受 一 下 不 同 的 待 遇 ！
+__label__like 宝 贝 儿 你 太 性 感 了 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__sadness / / @ 妹 莉 十 足 : 泪 流 满 面 的 转 发 ！ ！ ！ ！ ！ ！
+__label__happiness 大 尺 度 啊 [ 哇 哈 哈 ] 今 天 都 是 播 不 了 的 么 [ 偷 笑 ] 坡 姐 ： 肚 子 疼 …
+__label__sadness 妈 妈 的 ， 今 天 去 解 放 碑 找 N O V O 百 货 ， 找 半 天 都 没 找 到 。
+__label__like [ 委 屈 ] 总 有 一 天 我 能 回 到 我 自 己 的 轨 道 ， 必 须 的 。
+__label__surprise 朋 友 从 美 国 带 回 的 礼 物 ， 意 外 惊 喜 。
+__label__happiness 后 天 再 说 呗 ， 吼 吼 ， 吃 饭 也 要 瘦 瘦 瘦 。
+__label__disgust 手 中 有 朱 镕 基 的 新 书 和 普 京 大 传 ， 他 妈 的 却 要 背 课 本 。 。 。
+__label__disgust 今 年 两 会 有 委 员 提 议 将 土 地 收 入 纳 入 财 政 预 算 。
+__label__fear 物 理 公 式 全 忘 了 ， 慌 得 要 命 。
+__label__fear 朋 友 说 他 在 追 别 人 ， 我 听 完 手 抖 了 。
+__label__disgust 何 必 年 年 看 电 影 …
+__label__fear 导 航 一 直 失 灵 ， 真 担 心 自 己 走 丢 了
+__label__sadness 可 是 ， 灿 烂 的 微 笑 也 没 办 法 阻 挡 它 们 走 向 灭 绝 的 步 伐 。
+__label__disgust 百 度 就 没 点 靠 谱 的 东 西 。
+__label__like 再 次 向 所 有 在 2 0 1 1 年 1 月 新 年 伊 始 当 选 的 M V P 表 示 祝 贺 哦 ！
+__label__fear 回 家 ， 紧 张 却 平 静 。
+__label__anger 刚 送 走 心 肝 儿 她 竟 然 说 不 要 让 她 开 门 前 五 天 都 关 门 在 里 面 打 麻 将 就 行 … …
+__label__disgust 我 要 不 要 考 虑 下 降 低 回 家 的 频 率 啊 回 来 一 次 吵 一 次 = = 真 烦 人 ！ ！ ！
+__label__happiness [ 哈 哈 ] 好 开 心 的 一 天 奥 特 曼 · · · · · · · · [ 心 ]
+__label__disgust 我 有 一 个 梦 想 ： 永 远 生 活 在 新 闻 联 播 里 ， 那 里 物 价 基 本 不 涨 ， 交 通 基 本 不 堵 ， 环 境 基 本 改 善 ， 罪 犯 基 本 落 马 。
+__label__anger 今 晚 把 韶 山 客 户 劈 头 盖 脸 臭 骂 一 通 …
+__label__happiness 羡 慕 嫉 妒 恨 的 话 有 本 事 你 也 去 找 个 这 么 好 的 老 婆 啊 ~ ~ ~
+__label__happiness 晚 安 咯 ~ ~ ~ ~ ~ ~
+__label__fear 把 我 吓 出 了 一 身 汗 ， 看 来 千 万 不 要 与 出 租 车 亲 密 接 触 啊 。
+__label__disgust 点 评 : 西 方 国 家 若 遇 到 类 似 的 情 况 ， 会 向 俄 罗 斯 提 出 抗 议 ， 而 我 们 没 吭 声 。
+__label__anger 四 人 团 饭 请 给 我 圆 润 的 滚 去 死 ! ! ! ! ! ! ! ! ! ! ! . . .
+__label__happiness 哈 ~ 还 男 人 放 血 , 我 看 你 是 想 给 我 们 放 血 吧 !
+__label__anger 做 人 不 该 如 此 ， 但 现 今 世 上 绝 大 多 数 人 如 此 ， 世 风 日 下 ！ ！ ！
+__label__like 原 来 有 那 么 多 的 人 跟 我 一 样 超 喜 欢 林 峰 的 呀 。 。 。
+__label__disgust 不 就 是 网 易 出 了 篇 波 尔 蒂 可 能 回 拜 仁 的 无 聊 Y Y 的 报 道 吗 …
+__label__disgust 我 们 国 家 多 么 牛 ！
+__label__surprise 查 分 的 时 候 手 都 在 抖 ， 分 数 居 然 这 么 高 ！
+__label__fear 真 怕 希 澈 这 次 受 伤 连 累 韩 庚 ！
+__label__happiness 老 檀 说 我 是 神 童 诶 ～
+__label__anger 就 忽 悠 吧 ? ? ? ? ? ? ? ? ? ? ? ?
+__label__disgust 现 在 都 称 赞 他 们 ， 但 教 科 书 从 来 不 分 析 他 们 冒 了 多 大 的 危 险 。
+__label__anger 考 ， 不 买 那 不 是 更 好 吗 ？
+__label__surprise 本 · 拉 登 的 英 文 名 字 是 0 s a m a , 奥 巴 马 的 英 文 名 字 是 0 b a m a ， 一 字 之 差 ， 天 壤 之 别 。
+__label__anger 家 里 悄 悄 放 那 么 大 个 拖 车 S B 的 有 木 有 ！
+__label__anger 4 、 有 关 部 门 很 牛 x ， 百 姓 算 个 p ！
+__label__like 3 . 9 是 保 护 母 亲 河 日 ， 欢 迎 大 家 积 极 参 与 其 中 [ 偷 笑 ]
+__label__happiness 好 型 、 好 大 、 好 劲 、 好 T e c 的 风 神 H 3 0 C r o s s 即 将 光 芒 登 场 ！
+__label__fear 我 想 反 对 一 下 ， 怕 哪 位 大 嗓 门 一 怒 把 咖 啡 店 买 下 来
+__label__disgust 家 属 都 不 忍 启 齿 跟 我 说 那 些 肮 脏 下 流 的 细 节 。
+__label__anger [ 怒 ] 而 且 传 完 替 我 还 跟 我 说 神 马 转 码 失 败 ！
+__label__like 一 年 多 了 ， 自 己 真 的 改 变 了 很 多 ， 谢 谢 张 姐 、 谢 谢 玫 瑰 园 ！
+__label__surprise 从 不 进 厨 房 的 老 爸 ， 竟 做 了 一 桌 子 菜 。 太 惊 喜 了 。
+__label__surprise 看 到 这 张 K R Y 照 片 瞬 间 笑 喷 = = " 金 钟 云 ， 你 裤 子 呢 ？ 还 有 金 厉 旭 …
+__label__sadness 不 再 有 人 在 你 电 话 打 不 通 时 坐 立 不 安 而 狂 发 短 信 ， 终 于 打 通 电 话 时 对 你 发 脾 气 ；
+__label__sadness 即 便 能 活 到 8 0 岁 ， 人 的 一 生 也 只 有 2 9 0 0 0 天 。
+__label__surprise 爬 了 三 个 小 时 山 顶 居 然 是 沙 漠 ， 惊 呆 了 ！
+__label__like [ 害 羞 ] 来 跟 你 们 分 享 ！ ！
+__label__anger 在 澳 洲 某 机 场 拍 到 , 令 伦 震 惊 和 气 愤 的 是 , 没 有 别 的 语 种 只 用 中 文 . . .
+__label__like 我 一 吃 迷 你 版 的 奥 利 奥 我 就 爱 上 了 ！
+__label__happiness 苏 苏 跟 天 气 娘 都 太 美 了 嘤 嘤 Q A Q 此 生 无 憾 好 么 ！ ！ ！
+__label__anger 事 实 都 已 经 明 摆 着 了 ， 压 了 人 不 算 ， 还 得 拿 着 刀 子 捅 八 刀 ， 这 得 多 冷 血 多 自 私 多 禽 兽 才 能 干 出 这 样 不 是 人 的 事 啊 。
+__label__happiness 滨 城 的 天 气 就 是 这 样 的 凉 爽 …
+__label__sadness 在 这 个 4 月 1 日 这 个 意 义 重 大 的 日 子 跟 我 暗 恋 的 k a r a 告 个 白 ! ! ! !
+__label__surprise 这 一 幕 我 很 不 理 解 。
+__label__fear 晕 ~ 好 久 没 有 这 样 了 ， 网 络 太 方 便 也 不 是 件 好 事 情 啊 ！ ！ ！ ！ ！ ！ ！
+__label__happiness 能 睡 个 好 觉 了 。 [ 嘻 嘻 ]
+__label__like 但 瑕 不 掩 瑜 ， 还 是 值 得 一 看 的 好 剧 目 [ 电 影 ]
+__label__like 大 曼 城 去 老 特 拉 福 德 挑 战 曼 联 啦 ~ ~ ~ ~ 希 望 曼 城 不 要 丢 分 ！ ！ ！ ！ ！ ！ ！ ！
+__label__like 据 我 所 知 ， 有 几 个 富 有 内 涵 ， 漂 亮 ， 气 质 优 雅 的 知 性 演 员 ， 就 默 默 在 帮 助 那 些 需 要 帮 助 的 人 。
+__label__surprise 我 这 眼 神 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?
+__label__like （ 我 没 用 任 何 制 图 软 件 处 理 ， 播 放 器 截 图 自 动 处 理 成 如 此 ， 赞 ！ ）
+__label__sadness 可 惜 ， 人 到 成 年 ， 每 人 每 天 平 均 只 笑 1 5 次 ， 比 孩 童 时 代 每 天 笑 4 0 0 次 左 右 少 多 了 。
+__label__surprise 可 看 起 来 居 然 很 清 静 整 洁 。
+__label__disgust 写 的 东 西 有 点 起 伏 无 聊 。 。
+__label__anger 请 国 内 外 关 心 人 权 问 题 的 记 者 和 媒 体 给 与 关 注 , 自 谋 职 业 养 家 何 罪 之 有 ! !
+__label__happiness 黄 征 估 计 气 哭 了 哈 哈
+__label__like 最 后 那 句 话 好 有 力 。
+__label__surprise 以 为 必 输 ， 最 后 翻 盘 了 — — 震 惊 ！
+__label__anger 可 是 等 躺 在 床 上 了 ， 就 不 想 睡 啦 ， 旁 边 还 有 同 事 大 姐 的 呼 噜 声 [ 怒 ]
+__label__anger / / @ 妫 夕 缘 : 不 是 说 要 教 育 平 等 吗 ？
+__label__surprise 看 到 昨 晚 湖 南 台 的 神 来 之 笔 吗 ？
+__label__fear 雨 夹 着 冰 粒 打 在 脸 上 ， 感 觉 像 被 针 扎 一 样 。
+__label__anger 气 死 我 了 啊 啊 ！ ！ ！ ！
+__label__fear 哎 哟 哎 哟 ， 放 过 我 吧
+__label__disgust 高 中 ， 他 牵 着 我 的 手 骑 自 行 车 ， 我 甩 开 他 ： 你 烦 不 烦 ！
+__label__fear 宠 物 医 生 说 可 能 要 做 手 术 ， 我 浑 身 发 麻
+__label__sadness 时 间 悄 悄 偷 走 了 我 们 的 童 年 ， 顺 便 也 带 走 了 我 们 单 纯 和 稚 气 。
+__label__fear 连 客 户 投 诉 电 话 都 不 敢 接 。
+__label__like 現 在 出 發 去 甘 肅 山 區 探 訪 ， 參 與 點 滴 是 生 命 愛 心 活 動 ！
+__label__surprise 昨 儿 零 下 五 度 ， 什 么 鬼 天 气 ！
+__label__happiness 哇 咔 咔 ， 终 于 可 以 开 吃 啦 [ 嘻 嘻 ] 不 过 开 动 之 前 要 先 合 照 [ 花 心 ] 设 定 自 拍 功 能 ~ 3 ， 2 ， 1 ~ ！
+__label__sadness 我 也 很 想 你 ， 但 不 想 停 下 ， 怕 停 下 再 也 不 想 飞 。
+__label__anger 尼 玛 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__happiness o h y e a h ~ ~ ~ 学 车 的 过 程 真 的 是 又 痛 苦 又 漫 长 吖 ~ 还 好 都 过 去 啦 ~ ~ 呵 呵 ~ ~
+__label__fear 一 直 信 任 ， 只 是 很 担 心 。
+__label__disgust 一 个 胖 子 喝 了 点 酒 追 了 尾 进 了 监 狱 判 了 刑 有 毛 个 好 写 的 啊 ！
+__label__disgust 我 觉 得 好 笑 的 是 ， 那 女 的 重 复 不 停 的 讲 3 张 5 块 钱 ， 3 张 1 块 钱 。
+__label__disgust 摄 魂 怪 都 在 我 耳 朵 边 吹 气 了 ！
+__label__sadness 如 果 某 一 天 ， 你 耳 边 不 再 有 人 说 烦 ， 讨 厌 ；
+__label__happiness 謝 謝 s f c 的 家 人 們 一 路 上 的 幫 忙 辛 苦 勒 咱 們 下 回 再 見 8 1 8 1
+__label__fear 电 脑 突 然 弹 出 勒 索 弹 窗 ， 手 都 在 抖
+__label__disgust ［ 花 社 视 点 ］ 现 在 有 人 故 意 混 淆 国 家 利 益 与 国 家 体 制 的 区 别 。
+__label__anger 这 特 么 的 就 是 典 型 的 撂 爪 就 忘 好 了 伤 疤 忘 了 疼 的 劣 根 ！
+__label__sadness 不 甘 心 只 是 朋 友 — — 很 多 的 感 情 ， 都 因 为 一 厢 情 愿 ， 最 后 连 朋 友 都 当 不 成 了 。
+__label__disgust 上 海 某 地 产 城 投 公 司 本 月 起 停 止 向 银 行 偿 还 流 动 贷 款 。
+__label__sadness [ 泪 ] [ 泪 ] 今 天 心 情 注 定 不 好 ， 一 早 出 门 竟 然 忘 记 带 钥 匙 ， 想 死 的 心 都 有 了 ！
+__label__anger 是 不 是 个 个 都 他 妈 可 以 去 强 行 拦 截 了 ？ ！
+__label__happiness 截 至 3 月 2 4 日 下 午 六 点 公 布 获 奖 者 ~ 哈 哈 ~ 不 好 意 思 了 G i n a ~ [ 偷 笑 ]
+__label__disgust 记 者 也 就 这 个 利 用 价 值 了 。
+__label__disgust 现 在 的 学 生 叫 老 师 情 何 以 堪 。 。 。
+__label__happiness 我 其 实 同 意 他 的 观 点 ～
+__label__surprise 这 家 店 竟 然 不 收 钱 ， 只 收 故 事 ， 太 意 外 ！
+__label__surprise [ 抓 狂 ] 我 竟 然 被 那 个 考 了 车 牌 几 个 月 但 一 直 没 有 开 过 车 的 老 妈 笑 话 我 笨 ！
+__label__like 可 是 我 就 喜 欢 他 们 。
+__label__sadness 世 界 上 最 遥 远 的 距 离
+__label__like 希 望 能 借 此 发 掘 上 海 好 看 的 小 哥 让 我 们 重 振 一 下 雄 风 ， 重 拾 一 下 对 生 活 的 信 心 … …
+__label__disgust 进 大 学 是 为 了 氛 围 ， 而 在 这 样 朱 门 知 识 臭 的 地 方 ， 氛 围 当 然 好 不 到 哪 儿 去 。
+__label__happiness 哈 哈 哈 哈 ， r o s s 太 诡 了 。 。 。 。 。 。 。
+__label__disgust 当 你 离 开 我 的 世 界 ， 我 也 能 获 得 一 片 安 静 。
+__label__anger 比 如 不 让 农 村 学 生 上 大 学 。 。
+__label__surprise 难 道 真 的 是 像 他 们 说 的 ， 我 太 单 纯 了 吗 ？ ？
+__label__anger 本 可 以 预 想 的 结 果 ， 再 三 的 交 待 ， 然 因 流 程 ， 几 经 被 流 转 后 ， 仍 旧 是 原 先 预 想 的 结 果 。
+__label__happiness 十 月 一 日 了 ， 中 国 生 日 快 乐 ， 现 在 离 臻 骑 五 周 年 还 有 2 8 天 ， 搞 什 么 活 动 呢 ？
+__label__sadness 爸 爸 媽 媽 都 要 回 去 看 望 外 婆 ， 我 也 好 想 要 回 去 看 她 ， 可 是 得 上 班 [ 委 屈 ] [ 委 屈 ] [ 委 屈 ] 去 不 了 ~
+__label__anger 你 是 要 把 欧 尼 饭 阿 举 嘛 饭 们 逼 出 春 心 吗 . . . . . . . . .
+__label__disgust 当 今 的 慈 善 环 境 ： 一 、 不 做 的 比 做 的 叫 得 欢 ； 二 、 闲 呆 着 的 比 忙 的 有 理 ； 三 、 好 事 被 宣 传 就 是 做 秀 ！
+__label__disgust 从 投 行 的 角 度 看 银 行 的 业 务 机 构 不 可 取 ！
+__label__fear 他 总 是 和 前 任 互 动 ， 我 真 的 很 不 安 。
+__label__sadness 对 于 母 亲 我 唯 有 心 痛 的 内 疚 ： 辛 苦 一 生 省 吃 俭 用 还 留 下 这 么 一 笔 钱 给 我 们 ， 我 们 又 为 她 付 出 了 什 么
+__label__anger 换 我 早 一 巴 掌 抽 死 她 了 ， 这 是 毛 啊 ， 太 不 对 了 ， 宣 传 的 神 马 思 想 ， 气 死 我 了 真 又 气 死 我 了
+__label__anger 等 了 2 年 才 审 ， 审 完 就 t m d 这 么 个 结 果 ， 这 j b 活 真 没 法 干 了 ！
+__label__disgust = 您 叶 子 吧 , 还 加 隔 壁 微 博 , 您 老 别 称 自 己 T 行 不 °
+__label__fear 吓 到 死 还 强 装 淡 定 慢 走 …
+__label__sadness 然 而 ， 曾 几 何 时 ， 你 们 回 归 的 城 市 被 拆 那 ， 故 乡 沦 陷 ， 新 一 代 打 工 流 浪 者 已 无 复 归 之 路 。
+__label__fear 台 风 要 来 了 ， 家 里 的 窗 户 一 直 抖 ， 好 害 怕 。
+__label__like 源 海 都 学 愤 怒 鸟 的 声 音 ， 好 像 好 厉 害 …
+__label__surprise 话 说 ， 你 家 洗 衣 粉 的 盒 子 都 跟 我 家 的 一 样 呢 ， 那 个 那 个 ， 它 咋 把 这 个 弄 撒 了 讷 … …
+__label__like [ 亲 亲 ] [ 亲 亲 ] 尤 其 是 键 盘 输 入 切 换 用 起 来 超 级 方 便 [ 思 考 ] 就 是 表 情 少 了 点 ！ ！
+__label__sadness 你 可 以 将 我 的 关 心 , 说 成 让 你 烦 躁 的 原 因 ,
+__label__happiness 明 年 国 漫 我 一 定 要 出 席 嗷 嗷 嗷 嗷
+__label__sadness 明 明 舍 不 得 ， 明 明 放 不 下 ， 还 要 去 放 手 ；
+__label__anger 中 国 政 法 大 学 法 学 院 副 院 长 何 兵 ： 我 不 反 对 唱 红 ， 但 我 反 对 强 制 且 用 纳 税 人 的 钱 唱 红 .
+__label__like 整 体 配 置 非 常 均 衡 ， 对 于 日 常 的 办 公 娱 乐 都 能 胜 任 。
+__label__anger 拜 仁 吧 有 个 N C 就 开 始 狂 喷 波 尔 蒂 … …
+__label__anger 哪 有 狂 砸 们 叫 醒 的 ， 尼 玛 谁 的 指 示 啊 ？
+__label__disgust 我 们 本 来 就 不 是 完 美 无 缺 的 人 ， 所 以 事 事 不 会 做 得 完 美 无 瑕 ，
+__label__fear 真 怕 希 澈 这 次 受 伤 会 连 累 韩 庚 啊 ！
+__label__like 成 年 人 身 上 有 些 孩 子 气 ， 或 者 孩 子 身 上 有 些 成 人 气 ， 都 是 十 分 可 爱 的 元 素 。
+__label__surprise 结 果 却 是 辆 早 已 停 产 的 旧 款 旭 风 电 瓶 车 。
+__label__happiness 祝 贺 的 词 太 俗 气 ， ， 马 莎 ： 生 日 快 乐 ！ [ 太 开 心 ]
+__label__like 大 家 也 来 说 说 两 会 给 我 们 带 来 的 好 处 ， 我 先 说 一 个 ： 路 上 堵 车 少 了 。
+__label__happiness 想 了 半 天 ， 还 是 先 把 几 张 清 晰 的 发 上 来 ， 算 是 给 大 家 的 中 秋 福 利 咯 。
+__label__sadness 曾 经 每 月 的 2 0 0 0 分 钟 你 我 大 都 不 会 剩 下 / 如 今 。 。 。
+__label__like / / @ 醉 翁 : 我 们 还 是 很 给 力 的
+__label__like 回 复 @ A l i c e 张 既 与 : 女 儿 乖 ： ）
+__label__anger 广 州 的 路 ！ [ 怒 骂 ]
+__label__disgust 普 通 人 永 远 是 牺 牲 品 。
+__label__anger 传 说 中 的 还 广 告 导 演 导 你 B 脸
+__label__anger 车 位 在 本 周 五 正 式 发 售 ， 结 果 大 家 的 车 昨 天 夜 里 就 被 砸 了 ！
+__label__surprise [ 汗 ] 真 让 我 意 外 . . .
+__label__surprise 原 来 宝 马 M 3 皮 卡 真 的 来 了 ！
+__label__happiness ~ 建 议 各 位 亲 们 选 择 环 保 出 行 哦 ~ 4 月 2 9 日 ， 我 们 在 武 汉 欢 乐 谷 等 着 你 ~ [ 太 开 心 ]
+__label__fear 清 晨 的 风 像 有 人 在 窗 外 说 话 ， 吓 死 我 了 。
+__label__anger 叼 死 华 师 ， 为 了 你 爆 了 多 少 粗 口 ， 浪 费 了 多 少 精 力 ， 少 打 了 多 少 球 ， 妈 的 ， 还 不 放 假 … …
+__label__disgust 别 说 血 性 , 你 们 能 有 点 幽 默 感 就 算 对 得 起 生 你 们 的 女 人 了 .
+__label__sadness 冷 冷 的 臥 室 ， 我 看 著 天 花 板 ， 一 直 在 等 着 某 某 人 可 以 有 个 电 话 ！
+__label__anger 为 什 么 周 六 我 还 要 上 课 ！
+__label__surprise 我 看 着 都 腿 软 了 ， 还 那 么 有 诗 意 ！
+__label__fear 想 起 来 前 几 天 那 个 火 灾 的 报 道 ， 现 在 都 还 心 有 余 悸
+__label__surprise 新 人 刚 入 职 就 拿 最 佳 员 工 奖 ， 惊 了
+__label__fear 不 要 装 酒 、 油 等 物 质 [ 上 火 ] 我 家 油 瓶 底 下 怎 么 是 1 号 ， 恐 怖
+__label__surprise 一 早 上 就 那 么 惊 讶 地 发 现 掉 钱 了 。
+__label__happiness 后 来 影 展 组 织 两 江 游 我 们 一 起 很 欢 乐 的 去 了 以 及 十 八 梯
+__label__anger [ 抽 耳 光 ] 刚 才 去 学 校 超 市 看 ， 发 现 农 夫 山 泉 居 然 断 货 了 ！
+__label__fear 这 样 没 脸 见 强 强 啊 , 俗 话 说 ： 头 可 断 , 发 型 不 可 乱 ！
+__label__surprise 我 拿 着 给 女 儿 买 的 冰 激 凌 ， 惊 呆 了 ！
+__label__sadness 反 省 啊 ， 以 后 高 速 白 天 最 高 1 1 0 ， 晚 上 不 超 过 1 0 0 ， 三 环 路 不 超 过 8 0 ， 一 定 要 记 住 了
+__label__sadness 我 想 把 你 就 放 在 这 个 地 方 ， 飙 着 泪 不 回 头 一 个 人 往 前 走 ， 却 又 担 心 你 迎 不 住 后 面 刮 来 的 风 ！
+__label__anger 有 点 被 忽 悠 的 感 觉 ！
+__label__happiness 明 早 出 发 ， 开 启 英 伦 古 堡 庄 园 探 秘 之 旅 ， 全 程 直 播 哈 ！ ！ ！
+__label__anger 我 愿 意 打 死 他 也 不 让 他 毒 死 ！ ！
+__label__like 其 实 我 很 爱 唱 红 歌 的 ， 红 歌 照 我 去 上 班 ！
+__label__like 简 直 就 是 神 猫 啊 ！
+__label__happiness Y u a n 姐 ： 周 三 注 定 是 最 开 心 ， 笑 声 最 多 的 一 天 。
+__label__surprise 硬 盘 摔 了 竟 然 还 能 读 — — 真 意 外 。
+__label__happiness 哈 哈 哈 哈 哈 哈 哈 哈 ！
+__label__happiness [ 心 ] [ 心 ] 不 管 年 龄 多 大 有 一 颗 童 心 才 会 更 快 乐 ！
+__label__surprise 啊 啊 啊 日 本 化 妆 照 片 能 改 变 一 切 一 切 一 切 啊 啊 啊 。 。 。 。
+__label__fear 昨 天 半 夜 回 家 ， 差 点 没 被 吓 死 ！ ！ ！
+__label__anger 你 有 必 要 追 着 我 半 个 月 大 清 早 问 我 为 什 么 不 住 吗 ？
+__label__disgust 有 些 歌 不 仅 仅 是 唱 着 不 跑 调 就 行 。
+__label__disgust 说 老 袁 挑 拨 不 如 说 是 你 们 唯 恐 这 件 事 闹 不 大 …
+__label__fear 尼 玛 我 会 不 会 被 投 诉 啊 啊 啊 啊 啊 ？ ？ ？
+__label__sadness 一 个 小 时 看 完 了 某 大 师 的 营 销 专 着 , 发 现 是 本 博 客 文 集 , 大 呼 上 当 。
+__label__sadness 记 忆 的 闸 门 打 开 ， 无 数 的 画 面 涌 来 ， 此 时 此 刻 ， 我 是 多 么 的 想 念 你 们 。
+__label__fear 发 球 失 误 那 一 下 我 猛 地 抖 了 抖
+__label__disgust 他 注 定 只 能 是 一 个 被 唾 弃 的 E X ！ ！ ！ ！
+__label__anger 凭 T M 什 么 ？ ？ ？ ！ ！ ！
+__label__sadness 心 情 又 沉 重 了 ， 不 管 怎 么 样 ， 祝 福 二 人 未 来 一 切 都 好 ！
+__label__disgust 不 是 拿 到 比 赛 录 像 和 战 术 图 纸 的 秘 密 武 器 了 么 。 。
+__label__surprise 居 然 能 搞 到 某 些 人 的 稿 子 ！ ！
+__label__anger 我 只 看 事 实 ， 事 实 是 你 儿 子 把 人 家 一 个 小 B B 的 母 亲 ， 撞 了 之 后 ， 然 后 刺 了 八 刀 ， 刺 死 。
+__label__like 一 群 陌 生 的 驴 友 ， 这 么 吃 早 餐 ， 有 趣 。
+__label__happiness 还 是 不 是 儿 童 无 所 谓 ， 永 远 保 持 一 份 童 心 倒 是 最 重 要 的 ！
+__label__sadness [ 泪 ] 我 就 是 笑 太 早 了 ， 没 能 笑 到 最 后 ， 不 过 现 在 也 没 到 最 后 呢 不 是 么 ？
+__label__disgust 许 多 官 是 钱 买 的 ；
+__label__like 今 天 是 母 亲 节 ， 在 这 祝 两 位 妈 妈 节 日 快 乐 ， 还 有 姑 姑 和 奶 奶 也 节 日 快 乐 ！
+__label__disgust 他 那 个 是 在 玩 命 啊 崔 永 元
+__label__surprise 今 天 才 发 现 ， 已 经 五 年 了 啊 . . .
+__label__sadness 开 了 一 天 的 会 ， 痔 疮 都 坐 出 来 了 ， 到 现 在 还 在 写 E - M A I L 的 人 ， 你 伤 不 起 啊 ！ ！
+__label__disgust 后 来 ， 他 牵 着 我 的 手 回 家 ， 我 甩 开 他 ： 我 是 哥 ！
+__label__disgust 今 年 更 巧 鲜 花 和 牛 粪 正 好 落 一 堆 …
+__label__anger 尼 玛 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__like 他 固 执 ， 心 无 旁 骛 ， 老 牛 拉 车 不 回 头 。
+__label__like 爱 得 地 暗 天 黑 都 已 无 所 谓 ， 是 是 非 非 无 法 决 择 。
+__label__happiness 这 一 天 快 过 完 啦 。
+__label__sadness 阿 森 纳 败 了 ， 总 体 3 : 4 ， 巴 萨 晋 级 。
+__label__surprise 安 徽 台 靠 电 视 剧 竟 然 前 五 了 ～ ～
+__label__surprise 3 0 度 骤 降 到 1 0 度 ， 感 觉 像 穿 越 了 ！
+__label__surprise 世 界 上 最 硬 的 东 西 不 是 金 刚 石 ， 而 是 柯 南 的 命 ！
+__label__surprise 杂 志 里 发 现 这 位 黑 模 ， 朋 友 说 跟 我 超 像 。
+__label__disgust 哪 位 好 心 人 安 慰 我 一 下 ， 告 诉 我 全 世 界 还 有 哪 个 国 家 的 民 航 比 我 们 的 还 烂 ！ ？
+__label__like 生 活 在 这 样 的 城 市 ， 当 然 是 我 们 的 福 气 ， 大 家 臭 美 起 来 ， 杭 州 ~ ~ ~ *
+__label__like / / @ 严 艺 丹 : 哈 哈 ~ 估 计 你 今 晚 得 帅 得 失 眠 吧 ~ [ 偷 笑 ] 真 心 觉 得 你 「 英 俊 」 得 不 得 了 ? ?
+__label__sadness 下 定 决 心 只 能 容 许 自 己 伤 心 到 今 晚 截 止 ！
+__label__like 给 力 的 帽 子 · ·
+__label__sadness 越 看 越 后 悔 没 去 现 场 有 木 有 有 木 有 ！ ！ ！
+__label__sadness 每 当 要 到 生 日 时 因 该 高 兴 才 是 ， 但 我 这 些 年 最 怕 的 是 过 生 日 ， 因 为 只 有 我 们 爷 俩 过 ， 心 会 很 酸 。 。 。
+__label__happiness 深 圳 地 铁 终 于 通 到 机 场 ， 不 过 指 示 标 志 太 少 。
+__label__happiness 突 然 间 被 感 动 到 了 。
+__label__like 感 谢 麒 麟 午 后 红 茶 ， 把 赫 本 带 回 我 们 身 边 。
+__label__happiness 这 次 得 练 练 过 弯 技 巧 了 [ 呵 呵 ]
+__label__happiness 结 果 一 天 看 到 狼 宝 宝 追 一 只 兔 子 啦 ， 父 母 很 欣 慰 。
+__label__happiness 最 近 看 八 卦 ， 看 的 是 自 己 ， 自 己 仍 然 是 乐 呵 的 。
+__label__fear 上 网 一 查 ， 这 叫 动 物 恐 惧 症 。
+__label__like 一 个 月 了 ~ 只 要 无 任 何 意 外 ┭ ┮ ﹏ ┭ ┮ 一 个 月 零 六 天 之 后 就 能 看 到 你 了 ┭ ┮ ﹏ ┭ ┮ 我 等 不 及 了 等 不 及 了 ！
+__label__surprise 现 在 所 有 T 开 头 的 大 佬 都 是 阿 姨 ！
+__label__fear 今 天 有 人 越 狱 ， 东 葛 路 延 长 线 封 锁 ， 现 在 人 还 没 有 找 到 。
+__label__like 只 有 靠 自 己 努 力 生 活 的 漂 亮 的 人 才 是 真 正 美 的 人 ！
+__label__sadness 今 晚 心 情 超 不 爽 ， 然 后 喊 了 几 个 好 兄 弟 陪 我 深 夜 出 去 吃 宵 夜 .
+__label__happiness 老 苗 答 应 老 三 、 老 五 、 老 九 ， 今 天 随 便 你 们 在 阳 台 内 到 处 大 小 便 ， 不 骂 你 们 哈 [ 哈 哈 ]
+__label__sadness 倒 地 大 哭 ！ ！ ！ ！ ！ ！ ！
+__label__surprise 下 午 同 学 说 去 东 门 ~ 刚 出 地 铁 门 ， 我 以 为 自 己 下 错 站 了 ！
+__label__like / / @ 小 慧 影 视 传 媒 : 好 美 的 天 空 啊 · · · · ·
+__label__fear 看 台 上 嘘 声 太 大 我 莫 名 恐 惧
+__label__surprise 原 来 我 的 偶 像 肌 肉 男 霍 华 德 只 比 我 高 一 个 头 啊 。
+__label__surprise 女 林 先 儒 的 图 图 就 能 上 传 ， 桀 骜 师 兄 的 图 就 传 不 上 来 ， 介 么 神 奇 ！ ！ ！ ！
+__label__fear 一 想 到 这 个 点 打 车 去 新 街 口 ， 头 皮 发 麻 菊 花 一 紧 。
+__label__like 我 爱 喝 粥 [ 吐 舌 头 ] [ 吐 舌 头 ]
+__label__surprise L V 有 点 过 了 吧 ！
+__label__fear 路 由 器 密 码 被 改 了 ， 难 道 是 被 人 蹭 网 了
+__label__fear 远 离 专 家 称 近 期 无 大 震 的 地 震 带 了 吗 ？
+__label__sadness 选 择 今 天 出 去 逛 街 真 是 个 错 误 的 决 定 。
+__label__sadness 垂 死 病 中 惊 坐 起 ， 我 连 对 象 都 没 有 ！
+__label__like 张 杰 和 娜 娜 的 魅 力 太 大 了 , 我 就 简 单 的 发 了 一 条 微 博 竟 然 引 起 这 么 多 的 评 论 , 那 我 就 再 说 两 居 室 吧 。
+__label__disgust / / @ 邝 飚 的 新 闻 漫 画 : 回 复 @ 丁 建 疆 : [ 握 手 ]
+__label__surprise 他 又 把 上 衣 脱 下 了 ！
+__label__surprise 宫 城 县 仙 台 市 在 此 次 地 震 后 出 现 怪 异 光 线 ， 目 前 尚 不 清 楚 光 线 发 出 的 源 头 。
+__label__anger 还 T M D 真 以 为 全 世 界 都 是 泡 菜 淫 民 的 啦 ？
+__label__surprise 一 天 内 收 到 导 师 和 教 练 的 双 重 肯 定 ！
+__label__anger 每 次 换 不 同 的 号 码 打 过 来 ， 你 们 太 有 心 机 了 [ 怒 ] [ 怒 ] [ 怒 ]
+__label__like 风 景 还 美 着 ， 想 来 的 要 抓 紧 了 。
+__label__happiness [ 害 羞 ] 素 颜 ， 希 望 看 见 的 人 别 恶 梦 ， 真 心 狠 闲 哪 ( ^ . ^ ) [ 太 开 心 ] 好 啦 。
+__label__fear 吃 了 药 脸 上 起 疹 子 ， 担 心 是 过 敏 休 克 。
+__label__anger 不 除 了 你 们 这 些 所 谓 的 孽 障 我 誓 不 为 人 . . . ! ! ! ! ! ! !
+__label__like 全 世 界 的 J 迷 都 好 给 力 ！ ！
+__label__happiness 晒 一 下 午 太 阳 ， 喝 一 下 午 咖 啡 ， 唠 一 下 午 家 长 里 短 ， 暖 暖 的 ！
+__label__fear 和 毒 队 友 组 队 ， 怕 被 骂 到 沉 默 。
+__label__fear 当 间 谍 真 是 很 危 险 啊 ！
+__label__happiness 好 了 ， 又 完 成 一 个 ， 我 要 回 家 过 节 啦 。
+__label__sadness 这 句 话 或 许 很 乏 味 ， 但 是 我 把 对 你 所 有 的 感 情 都 灌 进 去 了 。
+__label__disgust 几 次 叫 走 冰 结 果 还 是 有 好 多 冰 ！
+__label__sadness 想 了 一 天 还 是 没 什 么 头 绪 ， 几 个 提 案 都 被 否 决 了 ~ 继 续 想 ~ 听 相 声 睡 啦 ！
+__label__like 味 道 真 是 不 错 呢 。
+__label__sadness 为 什 么 我 总 是 被 伤 害 ？
+__label__disgust 我 发 现 很 多 这 样 的 平 板 都 没 有 返 回 ， 主 菜 单 等 按 键 ， 都 是 虚 拟 按 键 在 定 栏 ， 体 验 差 ， 不 建 议 买 。
+__label__anger 你 们 的 大 师 就 是 神 马 错 都 没 有 的 万 能 大 师 就 对 了 。
+__label__like 这 样 的 忙 碌 真 好 。
+__label__surprise 木 卫 四 你 到 底 做 了 些 什 么 见 不 得 人 的 事 … …
+__label__surprise 今 晚 另 一 台 电 脑 上 不 了 Q ！
+__label__surprise 辞 职 后 公 司 突 然 给 了 笔 奖 金 ， 完 全 没 想 到 。
+__label__like 真 心 欢 喜 敏 君 3 0 5 滴 小 狼 奔 ~ 现 在 想 到 还 是 想 掉 眼 泪 的 钟 云 锅 的 非 你 不 可 , 终 于 给 我 们 唱 了 . . .
+__label__like 本 片 预 计 于 明 年 上 映 ， 希 望 大 家 多 多 支 持 啊 ！ [ 嘻 嘻 ] [ 鼓 掌 ]
+__label__happiness 我 惊 讶 + 微 笑 . . .
+__label__surprise 听 说 济 南 最 低 2 4 度 ， 今 天 青 岛 最 高 才 2 1 度 …
+__label__surprise 于 是 ， 我 放 心 的 朝 车 窗 的 方 向 扫 了 一 眼 ， 突 然 发 现 ！
+__label__surprise 寻 晚 坐 车 见 到 隔 离 用 个 噉 噶 嘢 ， 掹 支 天 线 出 来 就 可 以 看 直 播 广 州 了 ， 我 瞬 间 雷 到 了 ， 这 到 底 是 神 马 ？
+__label__sadness 望 着 他 离 去 的 背 影 我 内 牛 满 面 ， 靠 ， 我 的 她 也 T M D 出 差 了 。
+__label__sadness 我 与 忘 年 挚 友 高 山 流 水 ， 昨 日 却 可 能 是 永 别 。
+__label__disgust 环 节 不 紧 密 ， 细 节 疏 漏 ， 人 员 安 排 混 乱 ， 这 样 的 活 动 能 成 功 就 见 鬼 了 ！
+__label__like 各 位 ， 前 途 是 光 明 的 ， 我 们 和 神 起 一 同 踏 上 征 程 ， 一 同 取 得 辉 煌 ！
+__label__anger 半 夜 三 更 的 不 知 道 是 几 楼 的 夫 妻 俩 在 骂 架 !
+__label__disgust / / @ Y u _ T e r r y : 典 型 的 官 僚 。
+__label__fear 蚂 蚁 爬 上 胳 膊 ， 我 吓 得 跳 起 来 。
+__label__anger 冷 漠 是 阳 光 下 的 谋 杀 …
+__label__surprise 日 本 的 节 目 男 女 纠 察 队 奇 跡 の 1 枚 有 兴 趣 的 可 以 看 狠 多 照 片 都 震 惊 死 ！ [ 水 滴 ] [ 水 滴 ] [ 水 滴 ] [ 感 叹 号 ]
+__label__disgust 你 们 就 慢 慢 回 忆 吧 ， 而 你 的 前 女 友 正 在 和 另 一 个 长 的 不 如 你 但 是 钱 多 的 能 砸 死 你 的 男 人 谈 着 她 那 段 操 蛋 的 爱 情
+__label__like 德 国 国 家 队 的 科 研 团 队 是 一 个 多 人 且 高 效 的 团 队 。
+__label__sadness 而 没 能 在 一 起 ， 离 愁 别 绪 让 人 惋 惜 。
+__label__fear 乌 云 压 頂 ， 准 备 暴 雨 一 轮 了 ， 没 带 伞 ， 等 下 谁 来 为 我 撑 伞 ， 我 会 很 感 谢 的 。
+__label__sadness 人 家 轮 回 转 世 好 几 趟 都 碰 不 全 呀 ！
+__label__disgust 被 黑 耍 大 牌 也 能 收 饭 啊 ！ ！ ！ ！ ！
+__label__happiness 这 比 我 个 人 获 单 项 奖 还 高 兴 ！
+__label__disgust 善 良 的 人 们 永 远 无 法 想 象 独 裁 政 权 对 它 的 人 民 有 多 么 的 无 耻 下 流 卑 鄙 。
+__label__fear 舍 友 都 去 图 书 馆 了 ， 我 还 窝 在 宿 舍 。
+__label__like 撒 花 祝 福 这 个 & a m p ; q u o t ; 匿 名 他 & a m p ; q u o t ; 童 鞋 [ 心 ]
+__label__surprise 我 擦 一 大 早 调 情 这 样 好 嘛 好 嘛 好 嘛 ！ ！ ！ ！
+__label__surprise 感 觉 还 不 错 ， 原 来 没 听 说 过 ， 不 过 那 人 原 来 是 G S K 的 S V P 。
+__label__happiness 呵 呵 早 安 各 位 ！
+__label__happiness 六 一 儿 童 节 快 乐 ！
+__label__anger 我 这 就 搞 不 懂 了 ！
+__label__anger 这 不 是 更 加 边 缘 化 了 ？
+__label__happiness 说 到 儿 童 节 ， 最 先 想 到 的 两 个 小 盆 友 就 是 家 强 D D 和 追 宝 啦 ~
+__label__disgust 国 际 足 联 要 扫 赌 打 黑 啊 ， 和 盘 口 一 样 结 果 啊 ， 圣 米 兰 桑 不 起 啊 ， 打 怪 反 被 怪 打 啊 ！
+__label__disgust 你 当 桌 子 是 你 的 床 ， 我 也 不 是 你 同 床 的 人 啊 ！
+__label__sadness 抱 着 你 ， 这 一 刻 你 属 于 我 ， 抱 着 你 ， 不 敢 松 手 ， 因 为 你 心 里 有 个 他 。
+__label__like 我 要 跟 自 己 说 努 力 ， 给 力 。
+__label__anger 大 使 馆 你 是 a n t i 我 吗 ？ ？ ？
+__label__like 最 近 出 了 一 个 小 伙 子 叫 贾 怀 胤 ， 很 不 错 。
+__label__sadness 咦 ~ 花 牌 花 圈 呢 ？
+__label__disgust 但 是 弱 弱 的 问 一 下 ， 媒 体 铺 天 盖 地 的 宣 传 是 否 背 离 了 个 人 的 良 好 愿 望 ？
+__label__like 绝 望 的 孩 子 开 始 做 他 最 喜 欢 的 事 情 ， 他 写 歌 ， 写 啊 写 ， 现 在 人 人 都 跟 在 他 后 面 唱 他 的 歌 ， 他 叫 周 杰 伦 。
+__label__like 我 们 都 不 是 很 完 美 的 人 ， 但 我 们 要 接 受 不 完 美 的 自 己 。
+__label__disgust / / @ 陈 小 北 : 如 果 有 一 天 ， 我 活 得 很 满 意 ， 请 把 我 弄 死 在 ， 新 闻 联 播 里 。
+__label__disgust 明 天 要 去 青 口 ， 星 期 一 就 要 考 刑 诉 ， 纳 闷 了 ， 都 大 学 了 考 毛 的 期 末 考 。
+__label__disgust 结 果 都 是 靠 买 题 作 弊 得 到 的 资 格 。
+__label__happiness 不 认 识 的 全 8 8 喽 。 。
+__label__fear 每 天 量 体 温 怕 发 烧 ， 快 疯 了 。
+__label__happiness 真 滴 ， 给 我 们 戴 红 花 吧 。
+__label__fear 大 家 一 定 要 格 外 小 心 吖 ！
+__label__disgust 自 从 我 过 了 二 十 五 以 后 这 种 聚 会 对 我 的 议 论 从 未 停 止 过 ！
+__label__like 我 家 儿 子 很 坚 强 ， 我 相 信 他 ； 就 像 我 相 信 我 家 儿 婿 很 坚 强 ， 即 使 被 无 端 伤 害 也 能 重 新 笑 起 来 一 样 。
+__label__fear 还 没 上 机 ， 传 来 的 又 是 坏 消 息 。
+__label__like 头 发 扎 起 来 觉 得 还 真 可 爱 ， 今 天 起 了 个 大 早 ， 等 着 黄 同 学 的 短 片 ， 可 惜 她 不 在 线 。
+__label__disgust 信 不 信 由 你 ： 许 多 天 空 是 被 手 遮 住 的 ；
+__label__like 第 三 个 是 家 人 朋 友 身 体 健 康 。
+__label__anger 至 今 愚 蠢 的 封 路 ， 严 防 记 者 采 访 ， 全 州 各 级 要 求 不 许 谈 论 此 事 ， 你 们 真 能 一 手 遮 天 吗 ？
+__label__sadness [ 泪 ] [ 泪 ] [ 泪 ] [ 泪 ] [ 泪 ] 亲 爱 的 ， 马 上 你 就 完 完 全 全 是 张 先 生 的 人 了 。
+__label__disgust 这 球 看 得 真 特 么 闹 心 ， 不 看 了 ， 碎 觉 ！
+__label__disgust 今 天 遇 单 位 公 厕 蹲 式 便 坑 中 一 砣 没 有 冲 走 的 黑 色 大 便 ， 怒 从 心 起 ， 转 念 我 又 心 怀 善 意 地 解 读 ：
+__label__anger 比 如 不 让 农 村 学 生 上 大 学 。 。
+__label__surprise 当 年 我 怎 么 会 写 出 这 么 尬 的 东 西 …
+__label__surprise 杨 毅 的 歌 真 的 太 牛 了 ！
+__label__sadness 我 翻 着 手 机 的 里 仅 仅 3 0 个 人 的 电 话 简 直 想 哭 了 ！ ！
+__label__disgust 我 不 要 古 铜 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?
+__label__sadness 我 怎 么 能 ！ ！ ！ ！ ！ ！ [ 哭 泣 女 ] … …
+__label__surprise 一 觉 醒 来 巴 萨 竟 然 被 淘 汰 了 ， 我 勒 个 去 ， 我 今 年 的 欧 冠 几 乎 怎 么 看 就 已 经 结 束 了 。 。 。
+__label__like 人 很 漂 亮 ， 心 灵 很 干 净 。
+__label__anger 行 啊 ， 打 算 怎 么 着 呢 ？
+__label__surprise 我 听 见 他 喊 “ P i a ! ! ! ”
+__label__disgust 你 为 什 么 讲 的 如 此 艰 辛 好 像 我 占 了 很 大 的 便 宜 啊 ！
+__label__happiness / / @ 李 驰 : 这 样 你 的 面 子 才 大 ， 否 则 怎 么 会 把 书 卖 完 ， 呵 呵 ， 恭 喜 。
+__label__anger 必 须 要 金 华 市 政 府 的 诚 实 和 公 信 力 给 社 会 大 众 一 个 保 证 与 交 代 ！
+__label__like 希 望 国 家 少 一 些 不 开 心 的 事 情 ；
+__label__fear 晚 上 发 现 旅 馆 就 在 坟 场 旁 边
+__label__disgust 老 拿 美 国 日 本 韩 国 的 经 验 来 推 测 中 国 人 家 什 么 政 治 制 度 能 比 吗
+__label__sadness 如 果 我 能 够 忘 记 你 、 我 又 怕 失 去 那 些 美 好 。
+__label__disgust 一 部 分 是 弱 智 ， 大 多 是 怂 包 ， 不 敢 直 面 现 实 ， 不 敢 批 评 造 成 这 一 现 状 的 根 源 。
+__label__fear 半 夜 手 机 突 然 响 铃 ， 吓 得 我 心 怦 怦 跳
+__label__surprise 难 道 他 们 不 知 道 这 词 难 听 吗 ？
+__label__sadness 三 亚 潜 水 腿 被 珊 瑚 刮 破 ； 鼓 浪 屿 日 光 岩 脚 被 划 破 ； 武 夷 山 ， 手 居 然 被 猴 子 抓 破 。 。 。
+__label__sadness 这 日 子 怎 么 过 啊 . . . . . .
+__label__sadness 而 当 我 惊 醒 的 刹 那 ， 我 痛 苦 地 意 识 ， 故 园 已 然 不 在 。
+__label__sadness 随 便 一 双 单 鞋 都 上 千 。
+__label__disgust 说 要 求 男 人 节 的 ， 实 在 是 神 经 了 。
+__label__like 看 到 最 下 边 才 发 现 ， 原 来 衣 襟 做 成 了 流 苏 ， 马 上 就 不 一 样 了 潮 起 来 了 哈 。
+__label__anger 围 观 那 些 以 各 种 招 术 损 害 创 新 和 创 新 者 的 人 ！
+__label__like [ P I E R 3 9 ] 开 门 见 山 ， 这 家 店 一 定 要 去 吃 面 包 汤 ！
+__label__disgust 破 学 校 ， 一 年 交 那 么 多 钱 ， 才 发 几 本 书 ， 不 会 问 老 师 ， 老 师 直 接 还 说 怎 么 那 么 笨 ， 问 同 学 去 。
+__label__disgust 有 些 人 你 真 是 放 过 我 吧 。 。
+__label__fear 妈 妈 做 完 手 术 一 直 说 痛 ， 我 好 不 安
+__label__anger 去 淘 宝 买 移 动 硬 盘 准 备 继 续 存 后 续 舞 台 的 有 没 有 ！ ！ ！
+__label__sadness 但 现 实 往 往 是 狠 残 酷 的 , 我 为 伱 付 出 嫩 么 多 , 却 没 有 的 到 回 报 .
+__label__sadness 路 边 发 传 单 的 美 眉 ， 一 点 都 没 有 考 虑 到 我 的 心 情 ， 什 么 十 天 减 肥 不 反 弹 ？
+__label__fear 在 陌 生 人 的 车 上 睡 着 了 ， 醒 来 好 怕
+__label__surprise 那 个 被 拐 的 孩 子 居 然 自 己 找 回 家 了 ？ 太 不 可 思 议 。
+__label__like ~ 希 望 大 家 在 兔 年 里 顺 顺 利 利 ， 万 事 如 意 ！
+__label__surprise 闺 蜜 说 我 喜 欢 的 人 也 喜 欢 我 ， 这 也 太 突 然 了 吧 ！
+__label__surprise 我 关 注 了 将 近 一 千 人 ， 这 1 0 0 0 人 一 起 沉 默 超 过 2 0 的 概 率 小 过 大 风 吹 过 垃 圾 场 自 动 组 成 一 台 电 视 机 ！
+__label__sadness 头 先 行 出 阳 台 ， 一 闪 电 吓 到 我 用 被 盖 住 自 己 都 悟 敢 郁 ， 明 天 真 的 会 更 好 吗 ？
+__label__surprise 前 男 友 居 然 给 我 点 赞 ， 什 么 情 况 ！
+__label__sadness 如 果 上 天 再 给 我 一 次 机 会 … … [ 咬 手 帕 ]
+__label__happiness 私 信 我 留 下 有 效 联 系 方 式 哦 ， 恭 喜 恭 喜 ！
+__label__disgust 庚 饭 你 们 是 有 多 不 自 信 啊 ， 韩 庚 有 多 好 你 自 己 不 清 楚 ？
+__label__fear 吓 死 了 ， 还 强 装 镇 定 慢 慢 走 …
+__label__fear 新 运 动 手 环 心 率 老 不 准 ， 怕 不 是 身 体 有 问 题 。
+__label__anger 你 咋 不 个 人 切 演 喃 ？
+__label__anger 大 神 一 张 和 理 想 型 姐 姐 的 推 特 照 片 ， 然 后 板 板 都 回 复 希 望 希 猪 勇 敢 去 追 ！
+__label__like 你 的 容 颜 永 远 的 印 在 我 们 心 里 ！
+__label__fear 可 我 就 是 很 害 怕 。
+__label__disgust 体 重 3 位 数 的 女 人 没 有 未 来 ！
+__label__fear 队 友 选 冷 门 角 色 ， 这 局 可 能 又 要 翻 车
+__label__disgust 靠 ， 我 不 得 不 想 ， 这 些 报 纸 的 总 编 编 辑 记 者 们 ， 发 这 种 稿 子 ， 要 么 是 潜 伏 者 ； 要 么 脑 子 全 是 屎 。
+__label__sadness 结 果 ， 现 在 我 傻 了 !
+__label__disgust 你 们 兴 高 采 烈 唱 着 ， 恶 心 不 恶 心 呢 ？
+__label__like 做 好 自 己 该 做 的 就 好 了 ^ ^
+__label__disgust 屏 幕 不 到 两 年 就 坏 ， 还 让 我 自 己 承 担 几 千 块 的 维 修 费 ！
+__label__disgust / / @ 王 久 辛 : [ 抓 狂 ] 中 国 的 教 育 为 何 要 这 样 ！
+__label__sadness 他 们 的 劳 动 强 度 可 想 而 知 。
+__label__happiness 哇 ~ ~ ~ 宝 宝 ~ ~ ~ 所 以 你 也 都 看 见 了 是 么 ？
+__label__fear 猫 摔 下 来 后 一 直 嚎 ， 我 快 崩 溃 了 。
+__label__anger 用 了 人 家 的 狗 就 是 自 己 的 了 ？
+__label__anger 南 丰 镇 副 所 长 也 是 永 联 村 警 务 队 长 ！
+__label__sadness 可 是 ， 纠 结 啊 ， 到 底 放 不 放 出 来 呀 ？ ！
+__label__sadness 我 没 有 想 到 我 的 自 私 和 自 卑 会 让 你 变 成 这 样 ， 没 想 到 会 这 样 完 全 的 失 去 了 你 ！
+__label__like 加 勒 比 海 盗 四 最 喜 欢 的 是 美 人 鱼 那 一 段 。 。 。
+__label__like 这 个 牌 子 貌 似 叫 S A M P A R 欣 蔓 纯 在 丝 芙 兰 非 常 有 名 的 单 品 去 痘 印 快 速 见 效 。 。 。
+__label__sadness 第 一 次 吃 ， 是 老 妈 做 的 ， 我 ， 想 家 了 [ 泪 ]
+__label__happiness 面 试 的 是 学 长 。 。 。
+__label__disgust 党 中 央 的 电 视 台 ， 就 是 牛 奔 ！
+__label__disgust 考 试 的 压 力 太 大 ， 社 会 将 考 试 亿 倍 的 放 大 ，
+__label__happiness 吃 过 晚 饭 忽 然 不 想 动 地 方 了 ， 于 是 愉 快 D 倒 在 沙 发 里 喝 百 利 甜 看 小 说 。
+__label__like 虽 然 不 喜 欢 他 ， 但 喜 欢 听 不 同 类 型 的 歌 曲 。
+__label__anger 尼 康 怎 么 那 么 坑 爹 还 不 粗 ！
+__label__happiness 在 特 奥 会 上 最 有 趣 的 经 历 是 做 ＂ 融 合 运 动 ＂ ， 即 与 特 奥 运 动 员 一 起 搭 档 比 赛 。
+__label__anger 老 纸 的 游 戏 今 天 凌 晨 就 结 束 了 你 现 在 才 讲 你 个 混 蛋 啊 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__disgust 姐 允 许 你 阴 天 ， 但 是 不 可 以 给 我 下 雨 哦 ， 我 最 讨 厌 下 雨 天 了 。
+__label__fear 听 到 狗 子 惨 叫 一 声 跑 过 去 ， 我 哭 出 来 了
+__label__happiness 2 0 1 1 的 开 始 很 幸 福 ， 很 满 足 ， 谢 谢 给 我 那 么 多 爱 的 人 ， 我 相 信 今 后 一 直 会 很 好 ， 也 会 变 的 更 有 定 力 ！
+__label__fear 宠 物 医 院 说 要 检 查 ， 我 手 心 全 是 汗 。
+__label__surprise / / @ 徐 小 芬 愛 囧 团 : 哇 ~
+__label__surprise 身 在 S J 时 痛 ， 离 开 后 为 何 仍 痛 ？
+__label__disgust 哎 , 真 相 怎 会 这 般 无 情 的 扇 人 耳 光 呢 .
+__label__surprise 我 这 眼 神 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?
+__label__disgust 老 班 就 是 个 傻 × ， 2 货 。
+__label__sadness 可 现 在 ， 这 句 话 没 了 ， 因 为 老 师 把 孩 子 又 还 回 来 了 [ 伤 心 ] [ 伤 心 ] [ 伤 心 ] 。
+__label__fear 哥 哥 在 高 速 上 开 车 ， 我 总 担 心 出 车 祸 。
+__label__like 都 不 错 ； 这 些 酒 店 / / @ 陈 宝 存 : 去 年 夏 天 ， 一 个 钢 铁 网 站 组 织 的 论 坛 ， 我 做 了 主 题 演 讲 。
+__label__sadness 邑 大 的 ， 求 转 发 ！ ！ ！
+__label__anger 还 有 那 个 大 摄 影 家 ， 就 从 来 没 睬 过 我 ！
+__label__sadness 天 啊 ， 所 以 老 天 你 每 天 惩 罚 我 看 那 么 多 字 ， 写 得 眼 睛 都 花 了 。 。 。
+__label__disgust 调 音 师 非 常 吃 屎 业 余 中 的 业 余 + 业 余 当 天 所 有 演 出 音 响 效 果 都 非 常 不 理 想
+__label__anger 你 是 要 把 后 宫 饭 们 逼 上 梁 山 吗 . . . . . . .
+__label__fear 我 犹 豫 了 半 天 ， 弱 弱 的 打 了 几 个 字 · · · · · 还 在 么 ？
+__label__disgust 考 虑 的 只 是 自 己 的 乌 纱 帽 而 已 。
+__label__sadness 一 颗 煎 熬 的 心 就 这 样 起 起 落 落 ， 沉 沉 浮 浮 ， 任 疼 痛 灼 伤 ， 任 思 念 蔓 延 ， 任 泪 水 涌 流 。
+__label__sadness 看 来 我 们 的 缘 分 将 尽 。 。 。 。 。 。 。 。 。 。 。 。 。 。 。 。 。
+__label__anger 大 家 看 一 下 这 个 图 片 是 哪 部 电 视 剧 或 者 电 影 里 的 片 段 ， 怎 么 可 以 这 样 丑 化 我 们 的 军 人 ！
+__label__anger 有 多 远 给 我 滚 多 远 ! ! ! ! ! !
+__label__surprise 闺 蜜 随 手 买 的 蛋 糕 切 开 来 竟 是 彩 虹 色 的 ， 太 惊 喜 了 ！
+__label__fear 罚 点 球 时 手 抖 得 坐 不 住 。
+__label__disgust 我 从 来 没 有 吃 过 这 么 难 吃 的 泰 国 菜
+__label__like 谢 谢 文 东 弟 弟 的 药 名 …
+__label__disgust 下 决 心 取 消 了 对 一 些 人 的 关 注 ， 因 为 这 些 逮 谁 骂 谁 的 人 太 脏 眼 。
+__label__fear 陌 生 人 一 直 跟 着 我 ， 不 知 该 怎 么 办
+__label__fear 唉 ~ 网 络 太 方 便 也 不 全 是 好 事 啊 ！ ！
+__label__anger 我 试 问 亲 爱 的 各 大 航 空 公 司 及 空 管 局 ， 咱 们 就 不 能 不 耗 费 自 己 和 大 家 的 资 源 吗 ？
+__label__like 竟 是 词 曲 歌 一 手 包 办 的 才 女 。
+__label__anger 尼 玛 表 达 了 神 马 思 想 感 情 你 去 把 作 者 从 坟 里 挖 出 来 问 啊 ！
+__label__surprise 现 在 居 然 有 位 女 代 表 提 女 性 回 家 的 提 案 ！
+__label__anger 什 么 都 敢 拼 起 来 卖 。 。
+__label__like 又 发 现 个 可 好 的 地 方 ！
+__label__anger 老 人 被 指 杀 人 4 7 年 后 洗 脱 罪 名 获 2 0 万 元 国 家 赔 偿 有 些 人 犯 错 为 什 么 要 国 家 赔 偿 ？
+__label__anger / / @ 曲 径 风 吟 : 悲 剧 ！
+__label__disgust 唐 人 在 如 忆 死 后 的 这 段 戏 处 理 的 很 不 好 ， 包 括 摄 像 剪 辑 ！
+__label__anger M M 发 飙 了 ： 谁 说 我 没 男 人 了 ！ ！ ！
+__label__sadness 后 来 我 因 为 没 系 安 全 带 收 到 了 4 张 罚 单
+__label__disgust 更 是 对 " 义 务 教 育 " 的 严 重 反 动 与 挑 战 ! !
+__label__sadness 不 再 有 人 撒 娇 说 你 坏 ；
+__label__fear 醒 来 黑 暗 处 又 看 到 不 想 看 到 的 东 西 、 看 到 了 o d o u s a n n 、 拼 命 地 跑 掉 …
+__label__disgust 连 国 民 党 都 要 脸 红 呢 ： 小 人 啊 太 落 伍 了 ， 请 换 换 新 罪 名 吧 ！
+__label__disgust 1 、 全 心 全 意 的 为 高 层 做 挡 箭 牌 ， 以 示 我 不 下 地 狱 谁 下 地 狱 之 决 心 。
+__label__happiness 回 来 的 时 候 看 到 一 戴 剪 了 三 个 洞 浴 帽 的 女 士 ， 还 是 挺 欢 乐 的 ~
+__label__disgust 大 蒜 台 这 么 土 ， 真 不 知 道 有 神 马 可 炫 耀 的 → _ →
+__label__anger 这 都 有 人 提 出 来 。 。
+__label__anger 给 城 市 发 展 带 来 了 影 响 吗 ？ ？ ？
+__label__sadness 今 晚 看 各 台 跨 年 晚 会 ， 内 地 竟 找 不 到 一 个 唱 歌 能 打 动 我 的 新 人 男 歌 手 ， 胡 夏 ， 你 别 让 大 家 失 望 ！
+__label__anger 你 们 每 个 律 师 来 见 ， 都 去 核 实 吗 ？
+__label__happiness 外 婆 家 要 旧 房 改 造 了 ， 有 幸 分 到 了 外 婆 出 嫁 时 的 老 家 具 。
+__label__disgust 给 人 民 带 来 实 际 的 温 暖 所 产 生 的 权 威 和 认 同 ， 远 非 这 些 红 歌 和 样 板 戏 可 及 ！ [ 话 筒 ]
+__label__disgust 上 课 时 候 真 很 热 诶 电 扇 不 开 空 调 更 不 用 说 了
+__label__like 有 房 、 有 车 、 有 存 款 、 有 正 当 职 业 的 四 有 新 人 求 私 奔 啊 ！ ！ ！
+__label__sadness 个 税 定 了 3 0 0 0 起 征 点 ， 没 心 思 上 班 ；
+__label__disgust 一 次 正 常 不 过 的 备 降 值 得 这 么 大 肆 渲 染 吗 ？ ！
+__label__sadness 看 样 子 不 是 太 久 ， 否 则 早 没 命 了 。
+__label__like 这 么 看 来 ， 海 盗 比 天 朝 政 府 更 仁 爱 啊 。 。
+__label__sadness 直 到 我 打 开 窗 帘 , 看 到 养 了 多 年 的 虎 皮 鹦 鹉 , 安 静 地 躺 在 笼 子 里 … …
+__label__like 另 外 还 有 下 个 月 就 要 生 宝 宝 的 小 筠 ， 我 和 @ 黄 菡 还 有 所 有 0 1 导 演 班 同 学 祝 你 在 东 京 平 安 ！
+__label__happiness 顺 便 跟 我 的 邻 居 @ e l l a b e e 哈 个 喽 哈 主 要 是 你 老 对 我 回 眸 一 笑 [ 爱 心 发 光 ] 盆 友 们 ， 快 ！
+__label__like 从 编 剧 到 导 演 都 处 理 的 很 流 畅 。
+__label__sadness 想 到 铁 生 曾 经 受 过 的 痛 苦 真 的 太 难 过 了 ， 当 我 们 读 他 的 书 ， 有 谁 想 到 他 是 在 怎 样 的 困 境 中 写 下 的 呢 ？
+__label__fear 自 家 球 门 被 围 攻 我 整 个 人 缩 成 一 团
+__label__fear 深 夜 点 外 卖 ， 总 疑 心 里 面 加 了 奇 怪 的 东 西
+__label__disgust 但 说 了 一 会 我 感 觉 你 就 是 一 智 障 ＋ 白 痴 。
+__label__anger 不 要 怪 我 ， 我 真 是 莫 名 其 妙 受 冤 枉 的 火 大 。
+__label__disgust 尼 玛 坑 爹 呢 ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__fear 中 医 比 西 医 更 不 安 全 ， 太 可 怕 了 。
+__label__happiness 今 天 这 九 个 小 时 是 走 的 我 腰 酸 背 痛 ， 不 过 高 兴 的 是 在 浅 草 寺 求 了 个 上 上 签 ， 哈 哈 好 运 当 头 啊 ！
+__label__sadness 她 说 就 发 条 短 信 吧 ， 突 然 想 起 今 年 母 亲 节 我 也 啥 没 买 发 了 条 短 信 . . . . . . .
+__label__like 上 学 时 读 过 残 雪 ， 去 年 看 到 肖 全 一 本 摄 影 集 上 面 残 雪 的 照 片 ， 很 酷 ， 决 定 再 读 。
+__label__surprise 2 0 1 1 年 6 月 3 日 一 早 刷 微 博 ， 全 是 怪 像 照 片 ！
+__label__fear 新 剧 里 的 雨 声 配 脚 步 声 ， 比 直 接 吓 人 还 难 受 。
+__label__anger 你 们 这 些 狗 官 想 当 短 命 鬼 是 吗 ？ ？ ？ ？ ？ ？ ？ ？ ？ ？ ？ ？
+__label__disgust 只 要 想 想 他 们 是 如 何 否 认 侵 华 战 争 和 南 京 大 屠 杀 的 ， 大 家 就 可 以 更 好 地 理 解 这 次 小 地 震 了 ！
+__label__fear 耳 机 传 来 的 背 景 音 ， 从 头 到 尾 都 在 暗 示 悲 剧 。
+__label__sadness 看 来 我 最 近 有 点 背 当 当 → _ →
+__label__anger 身 为 农 民 ， 安 身 立 命 的 根 本 土 地 被 强 征 ， 代 价 是 区 区 的 人 均 一 万 多 元 ， 甚 至 不 够 一 年 的 花 销 。
+__label__disgust 现 在 亲 人 ， 唱 片 公 司 还 在 靠 他 赚 进 大 把 的 银 子 。 。 。 。
+__label__surprise 以 前 吃 野 菜 是 为 了 求 生 ， 现 在 吃 野 菜 是 为 了 养 生 ！
+__label__anger 哥 要 找 工 作 了 ， 求 降 紫 的 资 本 家 剥 削
+__label__fear 抢 到 好 价 又 怕 卖 家 不 发 货 ， 空 欢 喜 一 场 。
+__label__like 性 感 男 模 ， 现 场 婚 礼 ， 名 模 小 丑 ， 黑 胶 D J ， 给 力 支 持 潮 人 过 情 人 节 ！
+__label__surprise 我 表 哥 话 少 ， 今 儿 却 在 家 族 群 唱 了 歌 ， 惊 到 我 了 。
+__label__surprise 那 性 感 的 小 内 内 也 太 小 了 吧 ， 你 的 小 盆 友 不 会 太 难 受 吗 ？
+__label__like 我 曾 说 ， 晨 是 我 第 一 个 喜 欢 的 明 星 ， 到 现 在 ， 我 敢 说 ， 她 也 是 我 喜 欢 的 最 后 一 个 明 星 …
+__label__happiness 被 你 的 睡 姿 打 败 了 ！
+__label__anger 正 在 吃 美 味 的 米 粉 ， 一 抬 头 一 对 年 轻 小 女 孩 在 我 面 前 公 然 接 吻 ！
+__label__sadness 即 使 爷 爷 奶 奶 带 那 六 一 还 是 不 完 整 ， 起 码 一 家 子 嘛 。
+__label__like 2 0 1 1 第 二 届 中 国 车 市 丽 人 颁 奖 晚 会 结 束 了 ， 留 下 难 忘 的 记 忆 ， 感 动 。
+__label__surprise [ 脸 红 ] [ 脸 红 ] 原 来 新 加 坡 的 潮 州 粥 就 是 深 圳 的 打 冷 ！
+__label__fear 不 要 下 雨 啦 ， 还 下 雨 我 的 游 泳 票 就 浪 费 啦 。
+__label__surprise 乌 龟 居 然 从 鱼 缸 里 爬 出 来 晒 太 阳 ， 太 震 惊 了 ！
+__label__like 就 算 与 麦 当 娜 撞 衫 ， 我 们 依 然 有 兴 趣 聆 听 她 的 声 音
+__label__happiness 男 朋 友 好 体 贴 的 ， 还 会 在 家 用 各 类 谷 物 、 水 果 调 制 各 式 各 样 的 乳 酸 菌 饮 品 ， 我 好 幸 福 呢 ！
+__label__anger 看 你 们 三 个 臭 鸡 巴 偷 电 用 。
+__label__like 宝 宝 你 站 着 就 萌 死 了 。 。
+__label__sadness 你 叹 气 的 时 候 我 不 会 再 去 安 慰 你 ， 你 难 过 的 时 候 我 不 会 再 陪 你 一 起 难 过 ， 你 心 碎 的 时 候 我 不 会 再 去 陪 你 一 起 心 碎 。
+__label__disgust 根 本 就 不 能 保 护 普 通 人 。
+__label__like 为 处 在 悲 惨 命 运 的 孩 子 ， 给 予 我 们 能 够 给 予 的 温 暖 。
+__label__disgust 想 到 近 5 0 的 打 车 费 也 木 得 报 销 ， 决 定 不 要 加 班 还 做 白 工 。
+__label__happiness 小 S a n d y 也 过 三 八 节 哈 ！
+__label__anger 汶 川 地 震 的 时 候 人 家 日 本 派 了 一 大 队 红 十 字 来 援 救 ， 现 在 人 家 民 族 面 对 生 死 存 亡 的 时 候 你 们 却 在 拍 案 叫 好 ？
+__label__like 刀 郎 在 三 小 时 里 激 情 演 唱 3 0 多 首 高 调 金 曲 ， 放 眼 整 个 华 语 歌 坛 ， 恐 怕 再 无 人 能 及 。
+__label__anger 毒 食 大 国 ， 与 美 食 中 国 的 美 称 极 不 相 称 ！
+__label__disgust 那 些 记 者 总 说 我 坏 话 ， 发 钱 太 张 扬 ， 人 家 也 未 必 看 得 上 。
+__label__disgust 但 我 坚 决 抵 制 ， 受 了 那 么 多 年 强 迫 、 毒 害 教 育 ， 如 果 继 续 当 公 务 员 ， 还 像 个 正 常 人 吗 ？
+__label__happiness [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] [ 向 日 葵 ] 合 家 团 圆 [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ] 我 爱 我 的 爸 爸 妈 妈 ！ ！ ！
+__label__happiness 和 自 己 心 爱 的 爱 豆 合 影 是 一 件 多 么 幸 福 的 事 情 ┭ ┮ ﹏ ┭ ┮ 可 爱 的 娃 啊 [ 惊 哭 ] [ 惊 哭 ] [ 惊 哭 ]
+__label__disgust 就 喜 欢 看 着 自 己 喜 欢 的 男 生 被 自 己 厌 恶 的 女 生 抢 走 ？
+__label__like / / @ 胡 椒 蓓 蓓 网 : 固 执 得 喜 欢 以 前 的 … …
+__label__disgust 写 明 手 机 还 买 了 保 险 那 是 新 手 机 我 怀 疑 它 们 给 我 用 了 ！
+__label__fear 滂 沱 大 雨 空 荡 街 头 孤 独 又 害 怕
+__label__sadness 回 家 的 路 该 有 多 么 漫 长 啊 ？
+__label__happiness 晚 风 吹 在 身 上 ， 有 一 丝 凉 意 ， 让 人 觉 得 神 情 清 爽 。
+__label__surprise - - 咂 摸 可 能 - - - - 我 选 择 了 周 五 的 少 量 买 入 ！ [ 吃 惊 ]
+__label__disgust 如 果 法 和 理 事 对 立 的 ， 这 个 法 就 是 错 的 ， 从 根 本 上 就 错 了 ， 以 这 样 的 法 为 依 据 来 治 理 ， 笑 话
+__label__happiness [ 蜷 ] 哎 呀 ， 今 天 的 食 物 有 些 囤 积 过 量 了 啊 ！
+__label__like 白 云 、 蓝 天 、 幸 福 无 边 ！
+__label__fear 早 上 要 去 补 考 ， 半 夜 睡 不 着 。
+__label__anger 尼 玛 一 个 个 是 没 上 过 学 没 受 过 教 育 怎 么 地 ？
+__label__like 这 个 不 支 持 ， 还 能 支 持 谁 ？
+__label__anger 这 怎 么 看 怎 么 不 对 称 是 吧 ！ ！ ！ ！ ！ ！
+__label__fear 还 敢 迎 接 这 样 的 太 阳 的 光 辉 照 耀 吗 ？
+__label__sadness 然 后 ， 这 就 是 所 谓 的 追 忆 似 水 流 年 吧 。
+__label__like 我 认 识 不 认 识 的 只 要 看 到 这 条 微 薄 你 就 会 收 到 我 的 祝 福 ^ ^ .
+__label__sadness [ 泪 ] 饿 死 我 算 了 ！ ！ ！
+__label__like 但 是 他 仍 然 代 表 不 可 代 替 的 过 去 。 [ 月 亮 ]
+__label__like 亏 着 民 警 发 现 问 题 破 获 。
+__label__like 想 要 看 到 他 开 心 的 笑 。
+__label__disgust 大 家 跟 我 説 那 个 厨 师 很 色 ， 于 是 我 去 厨 房 看 ， 的 确 ， 看 人 的 表 情 很 猥 琐 …
+__label__fear 妈 妈 做 C T 前 ， 我 手 心 全 是 冷 汗 。
+__label__fear 突 然 发 现 有 人 远 程 登 我 号 ， 瞬 间 慌 了 。
+__label__disgust 天 气 回 暖 ， 必 须 求 掉 肉 ！ ！ ！ [ 抓 狂 ]
+__label__happiness 明 天 可 以 开 晕 咧 ， 嘿 嘿 ， 不 过 俺 还 是 相 当 有 自 觉 滴 。
+__label__like 我 多 么 希 望 情 人 节 完 工 啊 ！ ！
+__label__surprise 毕 业 照 也 有 P S 的 啊 ？
+__label__surprise 一 次 四 百 ， 包 夜 七 百 。
+__label__sadness 然 后 我 变 成 了 他 们 的 哥 哥 ， 最 终 成 为 他 们 的 叔 叔 的 时 候 ， 我 感 受 到 了 岁 月 ！ ！ ！
+__label__sadness 可 是 到 了 现 在 我 忽 然 发 现 他 们 不 打 架 了 ， 妈 的 。 。
+__label__disgust 还 不 是 山 寨 我 们 学 校 的 l o g o ！
+__label__sadness 第 一 次 在 需 要 上 高 架 的 时 候 不 能 上 高 架 。
+__label__anger 发 现 跟 我 妈 妈 打 电 话 会 被 气 死 。 。 。
+__label__surprise 我 听 到 他 说 “ P i a ” 了 ！ ！ ！
+__label__fear 往 油 锅 扔 蛇 只 抓 到 尾 巴 ， 出 锅 后 男 孩 竟 吃 得 津 津 有 味 。
+__label__anger 你 他 妈 怎 么 不 干 脆 直 接 换 成 两 颗 绒 球 啊 ! ! ! ! ! ! ! ! ! !
+__label__anger 三 个 月 大 的 小 松 狮 ， 不 止 一 次 的 被 赶 出 家 门 ， 然 后 找 回 家 去 ， 然 后 再 被 赶 出 ， 又 找 回 去 ， 。
+__label__fear = = 为 什 么 她 看 过 来 我 有 种 怕 怕 的 感 脚 》 《
+__label__like 女 孩 子 们 也 很 给 力 [ g o o d ]
+__label__fear 跟 闺 蜜 去 网 红 甜 品 店 ， 怕 踩 雷 坏 心 情 。
+__label__like 最 后 希 望 你 ， 你 们 都 健 康 无 比 ！
+__label__happiness 反 正 都 是 那 边 影 楼 老 板 给 报 销 ， 我 是 不 是 应 该 疯 狂 扫 购 一 下 呢 ？ [ 哈 哈 ] [ 猥 琐 ]
+__label__surprise 冬 雷 滚 滚 — — 这 世 道 疯 了 ！
+__label__sadness 还 有 那 么 多 优 秀 的 影 片 呢 ， 为 什 么 都 进 不 了 主 流 影 线 ？
+__label__surprise 一 张 高 数 补 考 卷 上 有 一 道 大 题 空 着 ， 上 面 贴 着 一 张 1 0 0 元 r m b ， 后 面 还 有 空 白 的 大 题 。
+__label__happiness 我 旁 边 一 大 叔 还 说 ， 那 个 五 筒 中 间 要 涂 红 噢 ！
+__label__like 这 才 是 货 真 价 实 的 油 菜 花 ！
+__label__happiness 有 流 量 的 日 子 就 是 不 大 一 样 。
+__label__happiness 刚 才 收 工 去 找 胡 哥 聊 了 一 会 儿 天 ， 真 开 心 ！
+__label__sadness 每 天 都 坚 持 让 自 己 微 笑 ， 以 为 这 样 就 证 明 活 得 很 好 ， 可 是 遗 憾 却 在 心 头 越 压 越 沉 。
+__label__disgust 谁 懂 我 此 刻 有 多 么 担 心 多 么 焦 躁 却 又 发 现 我 只 能 安 静 给 予 信 任 和 等 待 的 心 情 ？
+__label__happiness 依 他 的 性 格 ， 肯 定 憋 着 也 挺 难 受 的 [ 哈 哈 ]
+__label__surprise 小 手 术 竟 不 疼 ， 真 意 外 ！
+__label__fear 闪 电 ！ ！ ！ ！ ！ ！ ！ ！ ！ [ 泪 奔 ]
+__label__like [ 爱 你 ] 为 了 再 转 一 遍 这 条 ， 翻 了 高 晓 松 十 几 页 围 脖 ， 觉 得 他 人 还 真 挺 好 的 歪 。
+__label__disgust 这 女 的 这 几 年 每 拍 一 部 戏 都 要 恋 一 次 ， 换 男 友 的 速 度 那 是 杠 杠 滴 ， 说 不 定 人 又 跟 新 戏 男 猪 脚 恋 上 了 呢 。 。 。 。
+__label__anger 在 体 育 西 疯 狂 找 厕 所 ， 最 后 很 不 情 愿 走 进 了 美 容 美 体 医 院 妇 科 解 决 了 燃 眉 之 急 。
+__label__like 清 晨 的 阳 光 好 暖 和 ！
+__label__like 到 目 前 为 止 ， 所 有 的 字 都 是 对 的 。
+__label__anger 干 嘛 把 亿 改 成 万 ？
+__label__disgust 我 又 不 会 三 头 六 臂 …
+__label__disgust 其 它 的 肉 质 品 企 业 是 否 也 应 该 检 查 ?
+__label__fear 体 检 报 告 上 的 异 常 指 标 让 我 心 慌 。
+__label__anger 更 何 况 你 C C A V 的 全 国 包 邮 哦 亲 ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！ ！
+__label__happiness 有 些 相 笑 翻 了 ! !
+__label__happiness / / @ 小 二 金 光 : 太 可 怕 了 ， 哈 哈 。
+__label__like 我 喜 欢 为 大 家 提 供 娱 乐 。
+__label__anger 咱 不 谈 这 个 词 的 出 处 和 深 意 ， 但 最 起 码 别 让 人 说 话 和 打 群 架 似 的 吧 - - - - 它 叫 羊 驼 ！
+__label__like 窝 在 被 窝 里 看 完 《 恋 人 絮 语 》 ， 不 错 不 错 的 爱 情 电 影 ， 暖 暖 ， 真 实 的 调 调 . . .
+__label__disgust 重 要 的 是 她 们 想 让 我 ＂ 滚 出 地 球 ！ ＂
+__label__happiness 大 武 生 新 出 来 的 海 报 真 好 看 啊 真 好 看 ！
+__label__happiness [ 嘻 嘻 ] 今 天 开 始 一 直 到 明 天 ， 会 把 月 光 森 林 的 吟 游 诗 人 和 2 位 小 熊 b b 拍 摄 完 成 哦 ~ ~
+__label__surprise 农 民 竟 用 工 业 硫 磺 熏 蒸 药 材 ！
+__label__happiness 开 心 的 度 过 每 一 天 ， 肆 意 享 受 活 着 的 温 柔 ， 有 了 太 阳 的 照 耀 ， 让 谁 想 起 你 ， 都 难 免 会 嘴 角 上 扬 的 微 笑 。 （ 午 安 ）
+__label__like 会 吃 的 人 都 知 道 这 家 泡 馍 好 ！
+__label__like 大 概 因 为 在 阅 读 过 程 中 ， 第 三 本 与 之 前 两 本 出 现 了 好 几 个 月 的 断 层 ， 在 思 维 上 出 现 连 接 障 碍 了 。
+__label__anger 尼 玛 ， 我 又 不 娶 汉 朝 姑 娘 ！
+__label__anger 日 你 妈 都 不 够 ! ! ! ! ! ! ! ! ! ! ! ! !
+__label__disgust （ 我 是 有 多 无 聊 啊 弄 了 一 屋 子 的 尔 康 ， 没 奖 竞 猜 图 上 一 共 多 少 个 尔 康 ）
+__label__like 胡 歌 会 演 好 夜 华 的 。
+__label__surprise 亚 西 娅 和 塞 巴 斯 蒂 安 的 成 果 太 惊 人 啦 ！
+__label__fear 暗 恋 的 滋 味 就 是 每 天 都 怕 被 发 现 ， 又 怕 不 被 发 现 。
+__label__fear 我 愣 了 下 ， 看 留 言 时 间 ， 昨 天 凌 晨 3 点 4 0 · · · · · · · · · ·
+__label__happiness 1 ） J Y J M E M O R I E S I N 2 0 1 0 H M V 销 量 冠 军 ！
+__label__fear 老 公 开 车 打 瞌 睡 ， 我 尖 叫 把 他 叫 醒 。
+__label__disgust 弄 个 硫 酸 枪 ， 看 谁 敢 上 前 找 不 自 在 ！
+__label__fear 绩 效 结 果 要 出 来 了 ， 好 怕 不 及 格 。
+__label__surprise 一 不 小 心 被 我 刷 出 了 这 个 ！
+__label__happiness 三 天 满 满 当 当 的 ， 除 了 晚 上 好 像 没 事 儿 ， 谁 在 任 丘 啊 ， 约 我 哇 约 我 哇 ~ ~
+__label__like [ 哈 哈 ] 话 说 ， 幂 坐 的 沙 发 位 置 很 大 哦 ~ [ 偷 笑 ] （ 天 下 女 人 ）
+__label__fear 环 境 污 染 已 经 到 危 险 到 我 们 的 孩 子 了 ! ! !
+__label__surprise 最 狠 的 十 年 复 仇 记 ， 我 见 过 最 硬 核 的 。
+__label__fear 结 果 对 方 说 ： 你 赶 紧 把 车 开 走 吧 ， 一 堆 车 主 打 1 1 0 报 警 说 你 的 车 堵 住 人 家 出 去 路 了 ！
+__label__like 喜 欢 这 种 店 ， 一 切 都 小 小 的 ， 总 共 不 过 六 , 七 桌 。
+__label__sadness 看 来 我 只 有 逛 街 的 命 。
+__label__disgust 晋 江 上 面 的 学 生 写 手 越 来 越 多 了 ， 这 真 不 是 一 个 好 现 象 ， 完 全 一 点 生 活 感 受 都 没 有 ， 就 在 那 里 瞎 编 。 。 。
+__label__surprise 这 则 新 闻 我 第 一 眼 看 到 的 印 象 是 奥 巴 马 被 击 毙 ， 愣 了 一 下 ， 确 认 了 两 次 才 发 现 不 是 奥 巴 马 。 [ 哼 ]
+__label__surprise 新 郎 竟 然 不 是 那 个 每 天 Y O Y O 切 克 闹 Y O Y O 北 鼻 抗 忙 合 唱 的 男 纸 ！ ！ ！
+__label__like 宝 贝 很 不 错 ， 大 家 可 以 去 看 看 ！
+__label__surprise 极 端 女 权 也 不 要 太 双 标 吧
+__label__anger 尼 玛 现 在 回 来 各 种 好 言 好 语 是 要 闹 ！ 哪 ！ 样 ！
+__label__disgust 你 和 楠 姐 姐 有 各 种 签 名 让 人 很 是 嫉 妒 好 嘛 ！
+__label__like 最 喜 欢 看 我 们 的 厨 房 每 天 早 上 浸 泡 在 初 春 的 阳 光 里 ， 让 人 涌 起 一 股 挽 起 袖 子 就 做 饭 的 冲 动 。
+__label__anger 人 家 的 书 关 你 鸡 儿 事 啊 ！
+__label__fear 怕 表 白 之 后 连 朋 友 都 做 不 成 ， 话 到 嘴 边 又 咽 回 去 了 。
+__label__fear 然 后 这 个 读 者 的 头 像 用 一 道 很 沉 重 的 黑 色 斜 着 划 了 一 道 。
+__label__like 早 安 群 众 们 ， 又 是 新 一 天 。 ～
+__label__fear 爸 妈 出 门 两 天 ， 我 担 心 得 要 命 。
+__label__sadness 路 边 发 传 单 的 美 眉 ， 一 点 都 没 有 考 虑 到 我 的 心 情 ， 什 么 十 天 减 肥 不 反 弹 ？
+__label__happiness 感 觉 很 舒 服 [ 心 ]
+__label__anger 皮 尔 卡 丹 ， 你 奶 奶 的 是 卡 尔 屁 蛋 ！ ！ ！ ！
+__label__like 真 喜 欢 这 个 绿 色 。
+__label__sadness 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+__label__sadness 今 日 不 再 发 任 何 微 博 ， 真 心 k u i 求 ， 真 心 恳 求 看 到 此 条 微 博 的 粉 丝 ， 帮 忙 转 发 ， 一 起 寻 求 这 两 个 孩 子 的 地 址 ！
+__label__disgust 这 世 道 真 是 没 有 免 费 的 午 餐 ， 帮 村 民 跑 两 次 路 ， 两 天 就 要 抽 头 1 4 0 0 多 元 ， 真 是 道 貌 岸 然 ！
+__label__surprise 吉 野 家 不 出 意 外 的 果 然 是 丘 比 特 那 个 转 基 因 大 豆 油 做 的 千 岛 酱 。
+__label__anger 那 个 叫 千 宴 的 贱 人 , 昨 晚 踢 我 们 踢 得 爽 么 ?
+__label__surprise 老 头 子 ， 你 真 要 5 0 岁 了 ？ ？ ？ ？ ？
+__label__like [ 哈 哈 ] 话 说 ， 幂 坐 的 沙 发 位 置 很 大 哦 ~ [ 偷 笑 ] （ 天 下 女 人 ）
+__label__disgust 期 望 把 责 任 推 给 一 人 而 让 万 人 骂 之 ， 美 化 自 己 和 千 万 人 ， 瞎 忽 悠 ， 是 民 族 性 。
+__label__fear 考 砸 了 ， 寒 假 就 毁 了 。
+__label__surprise 5 6 0 0 块 . . . .
+__label__fear 公 交 车 开 在 悬 崖 边 ， 我 闭 眼 不 敢 看 。
+__label__disgust 6 、 我 也 工 作 繁 忙 ， 李 总 还 频 繁 来 南 方 ， 重 整 一 个 版 一 周 了 都 没 时 间 弄 完 。
+__label__disgust 2 地 沟 油 符 合 绿 色 环 保 、 循 环 利 用 的 低 碳 经 济 理 念 。
+__label__anger 身 上 的 骨 头 尽 被 打 碎 ， 尸 体 惨 状 无 法 言 喻 。
+__label__disgust 太 诡 异 了 ， 我 渴 望 上 《 走 近 科 学 》 这 个 节 目 。
+__label__like 好 温 馨 呀 ， 各 种 治 愈 呀 ！
+__label__disgust 五 个 月 后 这 里 一 根 鸟 毛 都 没 有 ！
+__label__fear 他 朋 友 说 我 配 不 上 他 ， 我 现 在 见 面 都 自 卑 。
+__label__anger 哼 哼 哼 哼 ！ ！ ！ ！ ！
+__label__fear 新 店 开 业 优 惠 ， 但 担 心 老 板 卷 钱 跑 路
+__label__happiness [ 兔 子 ] 孬 说 : 你 去 参 加 花 儿 朵 朵 吧 ~ ~ [ 懒 得 理 你 ]
+__label__anger 我 这 笔 黑 今 天 就 要 为 周 笔 畅 说 句 话 怎 么 了 ？ ！
+__label__like / / @ M I N I 6 1 3 : 性 价 比 超 高 ！
+__label__happiness 晒 晒 当 年 的 毕 业 照 。
+__label__like 自 强 不 息 、 热 爱 祖 国 、 厚 德 载 物 的 精 神 永 不 过 时 ！
+__label__happiness 好 舒 服 哦 , 准 备 睡 觉 .
+__label__surprise 我 听 见 他 说 “ P i a ” 了 ！ ！ ！
+__label__fear 他 今 天 突 然 这 么 温 柔 ， 我 反 而 很 不 安 。
+__label__surprise 浙 江 稠 州 主 场 D J ， 义 乌 梅 湖 体 育 中 心 竟 放 了 《 菊 花 台 》 …
+__label__fear 暴 力 视 频 太 可 怕 ， 不 敢 点 开 看 。
+__label__happiness 帅 翻 了 [ 心 ] ！ ！ ！
+__label__happiness 庆 幸 能 看 到 这 样 一 部 上 下 集 的 大 片 . . .
+__label__happiness 看 老 板 自 豪 和 严 肃 的 表 情 ， 像 是 说 咱 们 新 世 界 的 酒 真 给 力 [ 给 力 ] ， 旧 世 界 的 要 加 油 啦 [ 酷 ] ！ ！
+__label__fear 扔 蛇 进 油 锅 ， 只 捞 到 尾 巴 ， 谁 知 男 孩 尝 了 说 真 香 。
+__label__surprise 意 外 的 是 当 值 的 大 堂 经 理 非 常 高 兴 地 说 ， 哇 哦 ！
+__label__like 但 瑕 不 掩 瑜 ， 还 是 值 得 一 看 的 好 剧 目 [ 电 影 ]
+__label__like 久 违 的 足 协 杯 ， 好 样 的 国 安 ， 好 样 的 凯 塔 ， 好 样 的 晓 龙 。 [ g o o d ] [ g o o d ] [ 鼓 掌 ] [ 鼓 掌 ]
+__label__like 尽 管 感 情 会 趋 于 平 淡 ， 但 那 份 对 她 的 爱 与 关 心 ， 从 没 有 消 失 过 。
+__label__surprise 在 西 安 ， 每 天 吃 8 顿 ， 顿 顿 往 死 里 吃 ， 几 天 下 来 ， 瘦 好 多 。
+__label__anger 下 达 见 卡 打 死 命 令 的 有 罪 ！
+__label__like 的 所 有 童 鞋 们 ， 辛 苦 辛 苦 了 ， 咱 们 一 起 加 油 ！
+__label__fear 做 题 时 手 一 直 在 抖 ， 控 制 不 住 。
+__label__surprise 后 来 认 识 了 李 宇 春 ， 我 终 于 知 道 ， 哦 ！
+__label__like 写 给 我 热 爱 的 生 命 。
+__label__happiness 今 天 运 气 真 不 赖 。
+__label__happiness 某 人 终 于 出 来 鼓 励 妞 们 了 ~ ！
+__label__fear 我 一 醒 来 ， 那 个 荒 郊 野 外 ， 如 果 不 是 大 日 头 的 ， 我 一 定 以 为 在 演 聊 斋 。
+__label__surprise 图 中 这 些 十 几 块 就 要 十 块 钱 ， 算 开 胃 菜 吗 ？
+__label__sadness 足 总 杯 的 噩 梦 ， 伤 腿 上 的 签 名 …
+__label__fear 听 说 这 次 很 难 ， 我 已 经 在 发 抖 了 。
+__label__disgust 到 处 都 是 转 基 因 ， 防 不 胜 防 啊 ， 昨 天 也 吃 了 些 豆 制 品 。
+__label__disgust 无 聊 无 聊 无 聊 无 聊 无 聊 无 聊 无 聊 无 聊 无 聊 无 聊 的 星 期 六
+__label__like 那 种 小 女 孩 淡 淡 的 喜 欢 , 偷 偷 的 思 念 , 甜 中 带 酸 , 似 近 还 远 ~ ~
+__label__fear 沙 尘 暴 来 了 ， 天 都 黄 了 ， 呼 吸 都 困 难 。
+__label__like 用 我 心 抚 平 你 额 上 的 皱 纹 ， 用 我 的 情 感 染 黑 您 头 上 的 白 发 。
+__label__disgust 各 种 维 尼 文 ， 现 实 的 半 现 实 的 非 现 实 的 现 代 的 古 代 的 神 话 的 穿 越 的 ， 还 有 T M D C O S 文 有 没 有 有 没 有 ！ ！ ！
+__label__surprise 年 会 最 后 一 首 竟 然 是 某 人 的 本 命 曲 《 如 你 》 （ 是 这 名 字 吧 … …
+__label__disgust 政 府 ： 一 直 在 调 控 ， 从 来 没 当 真
+__label__like 昨 天 的 活 动 非 常 有 意 义 。
+__label__disgust 竞 争 压 力 再 大 ， 也 不 能 做 这 样 的 B 事 啊 ！
+__label__happiness 给 予 了 这 个 开 始 的 我 们 亚 洲 圈 得 f a n 们 真 心 感 谢 大 家 ! !
+__label__like 拉 德 ， 你 就 和 麻 子 相 亲 相 爱 一 辈 子 吧 。
+__label__sadness 是 不 是 伤 的 更 重 。
+__label__like 只 是 时 间 问 题 ， 静 静 等 待 ， 默 默 祝 福 。 [ 心 ]
+__label__anger 经 历 2 6 号 4 号 线 头 节 车 厢 打 架 的 ， 有 没 有 那 个 河 南 B 的 照 片 。
+__label__fear 风 沙 肆 虐 ， 让 人 睁 不 开 眼 。
+__label__happiness 哈 哈 哈 ， 回 北 京 真 开 心 ！
+__label__disgust 整 个 社 会 的 利 润 一 大 半 被 金 融 业 赚 走 了 ！
+__label__fear 猫 爪 流 血 了 ， 我 的 手 在 抖 。
+__label__happiness 回 复 @ 陈 柏 君 : 我 们 俩 特 适 合 上 演 恩 爱 戏 码 [ 相 爱 ] 比 如 着 装 登 对 比 如 互 拍 马 屁 [ 偷 笑 ] [ 偷 笑 ]
+__label__like 好 男 人 一 定 找 到 幸 福 的 。
+__label__like 就 像 突 来 的 天 灾 ， 我 为 云 南 祈 福 ， 也 为 日 本 祈 福 ， 为 所 有 不 该 离 去 的 生 命 惋 惜 。 [ 蜡 烛 ]
+__label__anger 在 这 个 时 代 ， 公 开 真 相 越 早 越 维 稳 。
+__label__fear 救 护 车 的 声 音 让 我 浑 身 发 麻 。
+__label__anger 全 部 都 是 咆 哮 帝 了 ！ ！ ！
+__label__disgust 爱 反 反 好 了 ， 拜 托 别 拿 到 公 共 空 间 来 恶 心 人 好 么 ？
+__label__happiness 真 是 大 快 人 心 啊 ！
+__label__surprise 我 很 奇 怪 ， 他 们 连 快 乐 都 感 受 不 到 ， 却 想 追 求 幸 福 。
+__label__happiness 今 儿 个 太 阳 公 公 真 给 力 ！
+__label__anger T T M 想 骂 人 ！ ！ ！
+__label__disgust 马 德 兴 ： 帕 切 科 停 赛 8 场 ， 太 轻 了 ！
+__label__surprise 你 老 人 家 真 的 要 5 0 岁 咯 吗 ？ ？ ？ ？ ？
+__label__surprise 约 会 时 他 拿 出 了 我 半 年 前 提 过 的 书 ， 惊 呆 ！
+__label__surprise 六 点 就 热 得 不 行 ！
+__label__like 我 爱 你 ， 无 须 牵 着 你 的 手 佯 装 幸 福 ， 我 会 在 你 身 后 默 默 地 注 视 ；
+__label__sadness 有 时 候 ， 走 过 熟 悉 的 街 角 ， 看 到 熟 悉 的 背 影 ， 突 然 就 想 起 一 个 人 的 脸 ；
+__label__anger 中 国 还 有 明 天 吗 ？
+__label__happiness 那 年 我 们 1 6 岁 ， 哈 哈 。 。 。
+__label__anger 别 因 为 一 个 贱 货 把 自 己 的 招 牌 砸 了 ！
+__label__like 祝 您 母 亲 节 快 乐 ！
+__label__sadness 目 前 的 效 果 是 ， 以 前 冷 热 敏 感 的 牙 依 旧 ， 刚 补 上 的 那 颗 也 开 始 敏 感 了 ！
+__label__anger 尼 码 、 别 让 我 发 现 你 是 谁 …
+__label__sadness 我 有 种 小 箱 子 根 本 放 不 下 要 换 大 箱 子 的 感 脚 T ^ T
+__label__like 另 外 祝 大 家 新 年 快 乐 健 健 康 康 吧 !
+__label__fear 老 同 学 查 出 癌 症 ， 我 开 始 害 怕 身 上 任 何 痛 。
+__label__happiness 先 把 好 消 息 传 来 ， 请 大 家 放 心 。
+__label__fear 心 口 偶 尔 疼 一 下 ， 我 就 怕 心 脏 有 问 题 。
+__label__sadness 各 路 神 仙 快 快 来 救 我 … …
+__label__happiness 打 开 第 二 个 ， 更 好 了 !
+__label__fear 金 鱼 翻 肚 漂 着 ， 我 不 敢 再 看 第 二 眼
+__label__sadness 感 觉 穿 着 4 0 中 的 裤 子 是 最 适 合 的 [ 兔 子 ] 以 为 一 个 人 能 把 每 天 都 过 得 很 充 足 ， 但 其 实 感 到 那 么 一 点 寂 寞
+__label__anger 夸 漂 亮 就 说 漂 亮 的 整 你 妹 的 容 啊 我 夸 你 年 轻 也 没 说 你 福 尔 马 林 当 水 喝 吧
+__label__surprise 匹 配 到 的 人 竟 是 小 学 同 桌 — — 世 界 真 小 ！
+__label__anger 还 是 会 有 些 气 不 过 。
+__label__like 这 里 的 宝 贝 很 不 错 ， 大 家 可 以 去 看 看 ！
+__label__happiness 咱 的 战 争 结 束 了 。
+__label__anger 我 真 搞 不 懂 。 [ 怒 ]
+__label__like 嗯 哼 ~ 希 望 大 家 越 来 越 喜 欢 缘 聚 袁 居 ~
+__label__happiness - 反 正 他 看 不 到 随 便 吐 槽 哈 哈 [ 嘻 嘻 ]
+__label__happiness 我 伸 出 手 他 竟 然 握 着 我 的 手 指 头 ， 然 后 要 抱 抱 ～
+__label__like 我 希 望 你 快 乐 、 对 家 人 有 责 任 ； 你 幸 福 、 自 己 的 爱 明 白 。
+__label__like 不 过 魏 晨 很 帅 很 美 好 。
+__label__disgust 违 法 征 地 拆 迁 等 引 发 的 社 会 矛 盾 增 多 （ 强 拆 令 人 反 感 也 ） 。
+__label__like 所 谓 高 手 在 民 间 啊 ！
+__label__anger 简 直 就 是 一 派 胡 言 ！ ！ ！
+__label__anger 哥 要 找 工 作 了 ， 求 降 紫 的 资 本 家 剥 削
+__label__like 向 雷 晓 栋 同 学 学 习 ！ [ 鼓 掌 ] [ 鼓 掌 ] [ 鼓 掌 ]
+__label__happiness 刚 参 加 完 朋 友 婚 礼 觉 得 好 浪 漫 好 幸 福 喔 ！
+__label__anger 哪 有 这 样 对 员 工 的 ， 怎 么 说 我 也 是 个 高 级 经 理 ！
+__label__fear 领 导 让 我 写 检 讨 ， 不 知 道 怎 么 写 才 安 全 。
+__label__like — — 我 想 睡 到 （ 中 午 ） 1 2 点 ！
+__label__like 请 你 紧 紧 握 住 他 们 的 手 ， 陪 他 们 慢 慢 地 走 — — 就 像 ， 当 年 他 们 牵 着 你 一 样 … … [ 心 ]
+__label__surprise 晴 天 突 遇 龙 卷 风 — — 太 震 撼 了 ！
+__label__sadness 曾 经 每 月 的 2 0 0 0 分 钟 你 我 大 都 不 会 剩 下 / 如 今 。 。 。
+__label__fear 深 夜 听 到 邻 居 争 吵 声 ， 想 起 家 暴 新 闻 里 那 些 惨 叫 ， 心 都 慌 了
+__label__sadness 在 温 哥 华 房 子 连 续 涨 三 年 的 情 况 下 还 会 亏 本 心 有 不 甘 啊 ！
+__label__like 我 爱 的 童 鞋 们 也 早 点 休 息 啦 ~ [ 睡 觉 ] [ 太 开 心 ] [ 偷 笑 ]
+__label__fear 手 机 屏 幕 摔 裂 了 ， 感 觉 碎 玻 璃 随 时 会 掉 下 来
+__label__fear 在 大 山 里 迷 路 了 ， 天 色 越 来 越 暗
+__label__surprise 2 0 1 1 年 的 第 一 天 ， 快 乐 好 象 突 然 多 起 来 ！
+__label__happiness 总 算 在 湖 南 没 啥 遗 憾 了 …
+__label__surprise 我 断 网 太 久 ， 连 八 卦 都 不 配 吃 了 ？ ！
+__label__disgust 但 是 ， 这 部 里 的 林 云 我 喜 欢 的 ， 被 《 三 体 》 3 里 的 圣 母 女 主 角 给 整 得 太 不 爽 了 … …
+__label__sadness 每 个 月 的 中 欧 读 书 这 四 天 都 感 觉 太 漫 长 了 、 太 辛 苦 了 。
+__label__surprise 乌 龟 居 然 爬 出 晒 台 晒 太 阳 — — 太 意 外 了 ！
+__label__anger 代 表 们 的 想 法 都 很 给 力 啊 ！
+__label__happiness 哈 哈 ， 这 就 是 造 化 ， 也 是 差 距 ！

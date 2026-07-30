@@ -24,3 +24,9 @@ class Config():
         self.seg_train_data_path = '../data_splited/train_data.tsv'
         self.seg_test_data_path = '../data_splited/test_data.tsv'
         self.seg_dev_data_path = '../data_splited/dev_data.tsv'
+
+        self.stop_data_path = '../data_splited/stopwords.txt'
+
+        self.save_model_path = '../save_model'
+
+        self.ft_data_path = './ft_data'

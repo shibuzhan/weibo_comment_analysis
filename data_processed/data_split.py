@@ -28,9 +28,10 @@ def data_split():
     print_data_info(test_df, '测试集')
     print_data_info(dev_df, '验证集')
 
-    train_df.to_csv(conf.train_data_path, index=False, encoding='utf-8')
-    test_df.to_csv(conf.test_data_path, index=False, encoding='utf-8')
-    dev_df.to_csv(conf.dev_data_path, index=False, encoding='utf-8')
+    train_df[['label','text']].to_csv(conf.train_data_path, index=False, encoding='utf-8')
+    test_df[['label','text']].to_csv(conf.test_data_path, index=False, encoding='utf-8')
+    dev_df[['label','text']].to_csv(conf.dev_data_path, index=False, encoding='utf-8')
+
 
 def cut_sentence(s):
     return ' '.join(jieba.lcut(s))
@@ -39,8 +40,9 @@ def get_data_cut(read_path,save_path):
     data = pd.read_csv(read_path, sep=',',encoding='utf-8')
     # apply series的自定义处理函数 会将每一行的元素作为参数传入，返回值作为新的一列
     data['words'] = data['text'].apply(cut_sentence)
+    data['label_id'] = data['label'].apply(lambda label: conf.class_list.index(label))
 
-    data[['label','words']].to_csv(save_path,sep='\t', index=False,encoding='utf-8')
+    data[['text','label_id','words']].to_csv(save_path,sep='\t', index=False,encoding='utf-8')
 
 
 
