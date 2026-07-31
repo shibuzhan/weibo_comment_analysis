@@ -36,7 +36,7 @@ class Config():
 
         self.save_model_path = self.project_dir / 'save_model'
         #fasttext
-        self.ft_data_path = './ft_data'
+        self.ft_data_path = self.project_dir / 'fasttext' / 'ft_data'
         #bert
         self.bert_path = self.bert_dir / 'bert-base-chinese'
         self.tokenizer = BertTokenizer.from_pretrained(self.bert_path)

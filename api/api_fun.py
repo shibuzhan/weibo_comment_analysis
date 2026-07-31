@@ -142,6 +142,21 @@ def _predict_bert(text: str, model_name: str) -> dict[str, str]:
     return _result(text, _sorted_predictions(conf.class_list, probabilities), model_name)
 
 
+def prepare_model(model_name: str) -> None:
+    """Load a local model before timing one prediction request.
+
+    Cached loaders make this a no-op after the first request.  Keeping the
+    loading step separate lets the API report prediction time without model
+    initialization time.
+    """
+    if model_name == "rf":
+        _load_rf()
+    elif model_name.startswith("fasttext"):
+        _load_fasttext(model_name)
+    elif model_name.startswith("bert"):
+        _load_bert(model_name)
+
+
 def predict(data: dict[str, Any], model_name: str = "rf") -> dict[str, Any]:
     """Predict one text using any supported model.
 

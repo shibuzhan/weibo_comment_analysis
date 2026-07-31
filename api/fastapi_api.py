@@ -1,6 +1,7 @@
 """FastAPI service exposing every classifier through a consistent JSON API."""
 
 from pathlib import Path
+from time import perf_counter
 
 from fastapi import FastAPI, HTTPException
 from fastapi.concurrency import run_in_threadpool
@@ -9,7 +10,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 import uvicorn
 
-from api.api_fun import MODEL_NAMES, predict
+from api.api_fun import MODEL_NAMES, predict, prepare_model
 
 
 STATIC_DIR = Path(__file__).resolve().parent / "static"
@@ -40,7 +41,13 @@ def list_models():
 
 async def _call_predict(request: PredictRequest, model_name: str):
     try:
-        return await run_in_threadpool(predict, request.model_dump(), model_name)
+        # 返回首次模型准备时间，让前端从真实请求往返时间中剔除它。
+        load_started_at = perf_counter()
+        await run_in_threadpool(prepare_model, model_name)
+        model_load_time_ms = round((perf_counter() - load_started_at) * 1000, 1)
+        result = await run_in_threadpool(predict, request.model_dump(), model_name)
+        result["model_load_time_ms"] = model_load_time_ms
+        return result
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except FileNotFoundError as exc:

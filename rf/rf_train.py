@@ -38,8 +38,8 @@ y_pre = model.predict(x_test)
 report = classification_report(y_test,y_pre)
 print(report)
 
-joblib.dump(model,conf.save_model_path+'/rf_model.pkl')
-joblib.dump(TFIDF, conf.save_model_path+'/tfidf.pkl')
+joblib.dump(model, conf.save_model_path / 'rf_model.pkl')
+joblib.dump(TFIDF, conf.save_model_path / 'tfidf.pkl')
 
 
 # precision    recall  f1-score   support

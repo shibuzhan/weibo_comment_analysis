@@ -31,11 +31,11 @@ def process(read_path, save_path, is_char_segmentation):
 
 
 if __name__ == '__main__':
-    process(conf.train_data_path,conf.ft_data_path+'/ft_char_train.txt',True)
-    process(conf.test_data_path,conf.ft_data_path+'/ft_char_test.txt',True)
-    process(conf.dev_data_path,conf.ft_data_path+'/ft_char_dev.txt',True)
+    process(conf.train_data_path, conf.ft_data_path / 'ft_char_train.txt', True)
+    process(conf.test_data_path, conf.ft_data_path / 'ft_char_test.txt', True)
+    process(conf.dev_data_path, conf.ft_data_path / 'ft_char_dev.txt', True)
 
-    process(conf.train_data_path,conf.ft_data_path+'/ft_word_train.txt',False)
-    process(conf.test_data_path,conf.ft_data_path+'/ft_word_test.txt',False)
-    process(conf.dev_data_path,conf.ft_data_path+'/ft_word_dev.txt',False)
+    process(conf.train_data_path, conf.ft_data_path / 'ft_word_train.txt', False)
+    process(conf.test_data_path, conf.ft_data_path / 'ft_word_test.txt', False)
+    process(conf.dev_data_path, conf.ft_data_path / 'ft_word_dev.txt', False)
 

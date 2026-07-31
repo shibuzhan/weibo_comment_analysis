@@ -3,8 +3,8 @@ import joblib
 from config import Config
 
 conf = Config()
-model = joblib.load(conf.save_model_path+'/rf_model.pkl')
-TFIDF = joblib.load(conf.save_model_path+'/tfidf.pkl')
+model = joblib.load(conf.save_model_path / 'rf_model.pkl')
+TFIDF = joblib.load(conf.save_model_path / 'tfidf.pkl')
 
 data = pd.read_csv(conf.seg_dev_data_path,sep='\t')
 data_words = data['words']

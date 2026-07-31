@@ -5,8 +5,8 @@ from config import Config
 
 conf = Config()
 
-model = joblib.load(conf.save_model_path+"/rf_model.pkl")
-TFIDF = joblib.load(conf.save_model_path+"/tfidf.pkl")
+model = joblib.load(conf.save_model_path / 'rf_model.pkl')
+TFIDF = joblib.load(conf.save_model_path / 'tfidf.pkl')
 
 def predict(data:dict):
     words = ' '.join(jieba.lcut(data['text']))

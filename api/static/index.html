@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
     <title>微评 · 情绪洞察</title>
     <style>
       :root {
@@ -124,13 +125,14 @@
       const labelNames = {like: '喜爱', sadness: '悲伤', anger: '愤怒', happiness: '开心', surprise: '惊喜', disgust: '厌恶', fear: '害怕'};
       text.addEventListener('input', () => count.textContent = `${text.value.length} / 200`);
       function pct(value) { return `${(value * 100).toFixed(1)}%`; }
+      function requestTime(value) { return typeof value === 'number' ? `${value.toFixed(1)} ms` : '—'; }
       function render(data) {
         const qualifying = data.predictions.filter(item => item.probability > threshold);
         const items = qualifying.length ? qualifying : data.predictions.slice(0, 1);
         const rows = items.map(item => `<div class="prob-row"><div class="prob-title"><b>${labelNames[item.label] || item.label}</b><span>${pct(item.probability)}</span></div><div class="bar"><i style="width:${Math.max(item.probability * 100, 3)}%"></i></div></div>`).join('');
         const notice = qualifying.length ? '' : '<div class="no-match">没有其他标签超过 30%，已展示可能性最高的结果。</div>';
         result.className = '';
-        result.innerHTML = `<p class="result-quote">“${data.text.replaceAll('<', '&lt;').replaceAll('>', '&gt;')}”</p><div class="result-caption"><span>由 ${model.options[model.selectedIndex].text} 预测</span><span>高 → 低</span></div>${rows}${notice}`;
+        result.innerHTML = `<p class="result-quote">“${data.text.replaceAll('<', '&lt;').replaceAll('>', '&gt;')}”</p><div class="result-caption"><span>由 ${model.options[model.selectedIndex].text} 预测</span><span>请求耗时 ${requestTime(data.request_time_ms)}</span></div>${rows}${notice}`;
         modelNote.textContent = `已返回 ${data.predictions.length} 个情绪标签，按可能性从高到低排序。`;
       }
       async function analyze() {
@@ -139,9 +141,14 @@
         button.disabled = true; button.textContent = '分析中…';
         result.className = 'result-empty'; result.textContent = '模型正在阅读这条评论…';
         try {
+          const requestStartedAt = performance.now();
           const response = await fetch(`/predict/${model.value}`, { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: content}) });
           const data = await response.json();
           if (!response.ok) throw new Error(data.detail || '服务暂时不可用');
+          data.request_time_ms = Math.max(
+            performance.now() - requestStartedAt - (data.model_load_time_ms || 0),
+            0,
+          );
           render(data);
         } catch (error) {
           result.className = 'result-empty'; result.textContent = `暂时无法完成预测：${error.message}`;

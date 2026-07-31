@@ -11,8 +11,8 @@ import jieba
 conf = Config()
 
 def generate_balanced_data():
-    df1 = pd.read_csv(conf.original_data_path+'/Nlpcc2013Train_NoNone.tsv',sep=',',encoding='utf-8')
-    df2 = pd.read_csv(conf.original_data_path+'/Nlpcc2014Train_NoNone.tsv',sep=',',encoding='utf-8')
+    df1 = pd.read_csv(conf.original_data_path / 'Nlpcc2013Train_NoNone.tsv', sep=',', encoding='utf-8')
+    df2 = pd.read_csv(conf.original_data_path / 'Nlpcc2014Train_NoNone.tsv', sep=',', encoding='utf-8')
     df = pd.concat([df1,df2],ignore_index=True)
     df.columns = ['label','text']
     df['text_length'] = df['text'].str.len()
