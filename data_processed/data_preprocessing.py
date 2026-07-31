@@ -29,8 +29,8 @@ def generate_balanced_data():
 # happiness    2733
 # sadness      2641
 # anger        2142
-# surprise      887
-# fear          327
+# surprise      1379
+# fear          887
 # Name: count, dtype: int64
     topics = [
         '日常生活',

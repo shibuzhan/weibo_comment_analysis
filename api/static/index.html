@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>微评 · 情绪洞察</title>
+    <style>
+      :root {
+        --ink: #17233d;
+        --muted: #8490a8;
+        --line: #edf0f6;
+        --blue: #326bff;
+        --violet: #8467ff;
+        --mint: #ecfff6;
+        --paper: #ffffff;
+        --canvas: #f5f7fc;
+        --shadow: 0 14px 38px rgba(38, 56, 104, .08);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: radial-gradient(circle at 8% 0%, #e7f0ff 0, transparent 26rem), var(--canvas);
+        font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      }
+      button, textarea, select { font: inherit; }
+      .topbar {
+        position: sticky; top: 0; z-index: 5; height: 72px;
+        display: flex; align-items: center; justify-content: space-between;
+        padding: 0 max(24px, calc((100% - 1160px) / 2));
+        background: rgba(255,255,255,.87); backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(229,233,242,.85);
+      }
+      .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: -.4px; }
+      .brand-mark {
+        width: 34px; height: 34px; border-radius: 12px; display: grid; place-items: center;
+        color: white; font-size: 19px; background: linear-gradient(135deg, #ff8a3d, #ff476d 58%, #925dfd);
+        box-shadow: 0 6px 14px rgba(255,81,102,.26);
+      }
+      .brand small { display: block; margin-top: 2px; color: #909aae; font-size: 10px; letter-spacing: 1.4px; }
+      .model-picker { display: flex; align-items: center; gap: 9px; font-size: 13px; color: #69758d; }
+      .model-picker select {
+        border: 1px solid #e1e6f1; border-radius: 11px; padding: 9px 30px 9px 12px;
+        background: white; color: var(--ink); outline: none; font-weight: 650;
+      }
+      .shell { width: min(1160px, calc(100% - 34px)); margin: 28px auto 60px; display: grid; grid-template-columns: 1fr 330px; gap: 24px; }
+      .hero, .composer, .feed, .side-card { background: rgba(255,255,255,.93); border: 1px solid rgba(229,233,242,.9); box-shadow: var(--shadow); }
+      .hero { position: relative; overflow: hidden; padding: 29px 30px; border-radius: 22px; background: linear-gradient(120deg, #273f9e, #5578ed 53%, #9267f8); color: white; }
+      .hero::after { content: ""; position: absolute; width: 310px; height: 310px; border: 38px solid rgba(255,255,255,.1); border-radius: 50%; right: -104px; top: -182px; }
+      .eyebrow { margin: 0 0 9px; opacity: .75; font-size: 12px; letter-spacing: 1.7px; font-weight: 700; }
+      h1 { position: relative; z-index: 1; margin: 0; max-width: 600px; font-size: clamp(25px, 3vw, 35px); line-height: 1.2; letter-spacing: -1.2px; }
+      .hero p { position: relative; z-index: 1; margin: 13px 0 0; max-width: 580px; opacity: .82; line-height: 1.7; font-size: 14px; }
+      .composer { margin-top: 18px; padding: 20px; border-radius: 18px; }
+      .composer-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+      .composer-head strong { font-size: 15px; }
+      .composer-head span { color: var(--muted); font-size: 12px; }
+      textarea { width: 100%; min-height: 92px; resize: vertical; padding: 14px; border: 1px solid #e4e8f0; border-radius: 12px; outline: none; color: var(--ink); background: #fbfcff; line-height: 1.55; }
+      textarea:focus { border-color: #8ca9ff; box-shadow: 0 0 0 4px rgba(71,118,255,.1); background: white; }
+      .action-row { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+      .tip { color: #8c97aa; font-size: 12px; }
+      .analyze { border: 0; border-radius: 11px; padding: 10px 17px; cursor: pointer; font-weight: 750; color: white; background: linear-gradient(110deg, var(--blue), var(--violet)); box-shadow: 0 8px 16px rgba(74,96,230,.25); transition: transform .18s, box-shadow .18s; }
+      .analyze:hover { transform: translateY(-1px); box-shadow: 0 10px 19px rgba(74,96,230,.34); }
+      .analyze:disabled { cursor: wait; opacity: .67; transform: none; }
+      .feed { margin-top: 18px; padding: 3px 20px; border-radius: 18px; }
+      .feed-title { display: flex; justify-content: space-between; align-items: center; padding: 18px 0 14px; border-bottom: 1px solid var(--line); }
+      .feed-title strong { font-size: 16px; } .feed-title span { color: var(--muted); font-size: 12px; }
+      .comment { display: grid; grid-template-columns: 42px 1fr; gap: 11px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+      .comment:last-child { border-bottom: 0; }
+      .avatar { width: 42px; height: 42px; border-radius: 15px; display: grid; place-items: center; color: white; font-size: 13px; font-weight: 800; }
+      .a1 { background: linear-gradient(135deg, #f7a87c, #ec6a78); } .a2 { background: linear-gradient(135deg, #8d8ffc, #5863e9); } .a3 { background: linear-gradient(135deg, #55cbb0, #4c9fbd); } .a4 { background: linear-gradient(135deg, #b080ee, #ed8cc4); }
+      .meta { display: flex; align-items: center; gap: 8px; } .name { font-size: 13px; font-weight: 750; } .time { color: #a1aaba; font-size: 11px; }
+      .comment p { margin: 7px 0 0; color: #3f4b63; font-size: 14px; line-height: 1.65; }
+      .comment-foot { margin-top: 9px; color: #a2acbb; font-size: 12px; }
+      .side-card { border-radius: 18px; padding: 19px; margin-bottom: 18px; }
+      .side-card h2 { margin: 0; font-size: 15px; } .side-card > p { margin: 8px 0 15px; color: var(--muted); font-size: 12px; line-height: 1.55; }
+      .result-empty { padding: 23px 6px 7px; text-align: center; color: #a0a9ba; font-size: 13px; line-height: 1.65; }
+      .result-quote { margin: 0 0 16px; padding: 11px 12px; border-radius: 11px; background: #f6f8fd; color: #657086; font-size: 12px; line-height: 1.55; }
+      .result-caption { display: flex; justify-content: space-between; margin-bottom: 12px; color: #7b869b; font-size: 12px; }
+      .prob-row { margin: 0 0 14px; }
+      .prob-title { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px; font-size: 13px; }
+      .prob-title b { color: #34415b; } .prob-title span { color: #63708a; font-variant-numeric: tabular-nums; font-weight: 750; }
+      .bar { height: 7px; overflow: hidden; border-radius: 8px; background: #edf0f6; } .bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #4c83ff, #9a71ff); }
+      .no-match { padding: 11px; border-radius: 10px; background: #fff7eb; color: #bd7b1a; font-size: 12px; line-height: 1.5; }
+      .trend { display: flex; gap: 9px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--line); } .trend:last-child { border-bottom: 0; }
+      .trend b { width: 22px; height: 22px; display: grid; place-items: center; border-radius: 8px; color: var(--blue); background: #edf2ff; font-size: 11px; }
+      .trend span { flex: 1; color: #46526b; font-size: 13px; } .trend em { color: #98a2b3; font-size: 11px; font-style: normal; }
+      @media (max-width: 860px) { .shell { grid-template-columns: 1fr; } .sidebar { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .side-card { margin: 0; } }
+      @media (max-width: 590px) { .topbar { height: 64px; padding: 0 15px; } .model-picker label { display: none; } .model-picker select { max-width: 154px; } .shell { width: min(100% - 22px, 620px); margin-top: 15px; } .hero { padding: 23px 20px; } .composer, .feed { padding-left: 15px; padding-right: 15px; } .sidebar { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">◉</div><div>微评<small>MOOD INSIGHT</small></div></div>
+      <div class="model-picker"><label for="model">当前模型</label><select id="model" aria-label="选择预测模型"><option value="rf">随机森林 · TF-IDF</option><option value="fasttext-char">FastText · 字级</option><option value="fasttext-word">FastText · 词级</option><option value="bert">原始 BERT</option><option value="bert-distill">蒸馏 BiLSTM</option><option value="bert-pruned">剪枝 BERT</option><option value="bert-quantized">量化 BERT</option><option value="llm-deepseek">DeepSeek · 大语言模型</option></select></div>
+    </header>
+    <main class="shell">
+      <section>
+        <div class="hero"><p class="eyebrow">COMMENT INTELLIGENCE</p><h1>让每一条评论，都有被看见的情绪。</h1><p>从热评里捕捉真实心情，使用不同模型，观察同一句话的情绪倾向。</p></div>
+        <section class="composer" aria-label="评论情绪预测">
+          <div class="composer-head"><strong>发布一条想分析的评论</strong><span id="count">0 / 200</span></div>
+          <textarea id="text" maxlength="200" placeholder="写下你的评论，看看情绪会告诉你什么…"></textarea>
+          <div class="action-row"><span class="tip">仅展示可能性高于 30% 的情绪标签</span><button id="analyze" class="analyze">分析情绪</button></div>
+        </section>
+        <section class="feed"><div class="feed-title"><strong>热门评论</strong><span>实时讨论中</span></div>
+          <article class="comment"><div class="avatar a1">晓风</div><div><div class="meta"><span class="name">晓风同学</span><span class="time">刚刚</span></div><p>这个功能真的太贴心了！每一步都很顺畅，已经分享给朋友们啦。</p><div class="comment-foot">♡ 128　⌁ 19　↗ 分享</div></div></article>
+          <article class="comment"><div class="avatar a2">远山</div><div><div class="meta"><span class="name">远山有雾</span><span class="time">8 分钟前</span></div><p>等了很久终于上线，结果体验比想象中更惊喜，今天心情直接拉满。</p><div class="comment-foot">♡ 96　⌁ 11　↗ 分享</div></div></article>
+          <article class="comment"><div class="avatar a3">小满</div><div><div class="meta"><span class="name">小满的日常</span><span class="time">23 分钟前</span></div><p>页面有点卡，不过客服回复得很快，希望后续可以再优化一下。</p><div class="comment-foot">♡ 42　⌁ 7　↗ 分享</div></div></article>
+          <article class="comment"><div class="avatar a4">橘子</div><div><div class="meta"><span class="name">橘子汽水</span><span class="time">42 分钟前</span></div><p>居然抽到了限定周边，今天也太幸运了吧！</p><div class="comment-foot">♡ 205　⌁ 31　↗ 分享</div></div></article>
+        </section>
+      </section>
+      <aside class="sidebar">
+        <section class="side-card"><h2>情绪可能性</h2><p id="model-note">选择模型并输入评论后，查看排序结果。</p><div id="result" class="result-empty">此处会展示大于 30% 的情绪标签<br />与各自的预测可能性。</div></section>
+        <section class="side-card"><h2>正在讨论</h2><p>今天的热门情绪关键词</p><div class="trend"><b>01</b><span>夏日限定</span><em>12.8 万</em></div><div class="trend"><b>02</b><span>下班快乐</span><em>8.6 万</em></div><div class="trend"><b>03</b><span>生活碎片</span><em>5.1 万</em></div></section>
+      </aside>
+    </main>
+    <script>
+      const text = document.querySelector('#text');
+      const button = document.querySelector('#analyze');
+      const result = document.querySelector('#result');
+      const model = document.querySelector('#model');
+      const count = document.querySelector('#count');
+      const modelNote = document.querySelector('#model-note');
+      const threshold = 0.3;
+      const labelNames = {like: '喜爱', sadness: '悲伤', anger: '愤怒', happiness: '开心', surprise: '惊喜', disgust: '厌恶', fear: '害怕'};
+      text.addEventListener('input', () => count.textContent = `${text.value.length} / 200`);
+      function pct(value) { return `${(value * 100).toFixed(1)}%`; }
+      function render(data) {
+        const qualifying = data.predictions.filter(item => item.probability > threshold);
+        const items = qualifying.length ? qualifying : data.predictions.slice(0, 1);
+        const rows = items.map(item => `<div class="prob-row"><div class="prob-title"><b>${labelNames[item.label] || item.label}</b><span>${pct(item.probability)}</span></div><div class="bar"><i style="width:${Math.max(item.probability * 100, 3)}%"></i></div></div>`).join('');
+        const notice = qualifying.length ? '' : '<div class="no-match">没有其他标签超过 30%，已展示可能性最高的结果。</div>';
+        result.className = '';
+        result.innerHTML = `<p class="result-quote">“${data.text.replaceAll('<', '&lt;').replaceAll('>', '&gt;')}”</p><div class="result-caption"><span>由 ${model.options[model.selectedIndex].text} 预测</span><span>高 → 低</span></div>${rows}${notice}`;
+        modelNote.textContent = `已返回 ${data.predictions.length} 个情绪标签，按可能性从高到低排序。`;
+      }
+      async function analyze() {
+        const content = text.value.trim();
+        if (!content) { text.focus(); return; }
+        button.disabled = true; button.textContent = '分析中…';
+        result.className = 'result-empty'; result.textContent = '模型正在阅读这条评论…';
+        try {
+          const response = await fetch(`/predict/${model.value}`, { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: content}) });
+          const data = await response.json();
+          if (!response.ok) throw new Error(data.detail || '服务暂时不可用');
+          render(data);
+        } catch (error) {
+          result.className = 'result-empty'; result.textContent = `暂时无法完成预测：${error.message}`;
+          modelNote.textContent = '请确认预测服务已经启动后重试。';
+        } finally { button.disabled = false; button.textContent = '分析情绪'; }
+      }
+      button.addEventListener('click', analyze);
+      text.addEventListener('keydown', event => { if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') analyze(); });
+    </script>
+  </body>
+</html>
